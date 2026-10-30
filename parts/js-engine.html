@@ -28,6 +28,7 @@ el.innerHTML=t[key];
 }
 });
 document.documentElement.lang=lang==='uz'?'uz':lang==='ru'?'ru':lang==='fr'?'fr':lang==='es'?'es':'en';
+document.dispatchEvent(new CustomEvent('site:languagechange',{detail:{lang}}));
 }
 document.querySelectorAll('.lang-btn').forEach(b=>{b.addEventListener('click',()=>setLang(b.dataset.lang))});
 const stored_lang=localStorage.getItem('lang')||'en';
