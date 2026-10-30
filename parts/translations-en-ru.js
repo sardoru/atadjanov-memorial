@@ -17,7 +17,7 @@ const T = {
     bio_title: "Life and Career",
     bio_p1: "Alikhan Rakhmatovich Atadjanov was born on September 29, 1938 in Tashkent, Uzbek SSR. After graduating from the Central Asian Polytechnic Institute in 1960 with an engineering degree, he began his career as an engineer at Tashgaz, quickly rising through the ranks of Uzbekistan's nascent gas industry. He joined the Communist Party of the Soviet Union in 1963, a step that would open the door to decades of public service at the highest levels of government.",
     bio_p2: "Throughout the 1960s, Atadjanov gained deep expertise in gas infrastructure and distribution, advancing from Tashgaz to leadership roles within Uzbekgaz. In 1975 he completed the Higher Party School under the CPSU Central Committee by correspondence, and in 1983 he defended his dissertation to earn the degree of Candidate of Economic Sciences — a testament to his commitment to combining practical industry knowledge with rigorous academic study.",
-    bio_p3: "Over a career spanning more than three decades in government, Atadjanov held a remarkable range of positions — from heading the republic's gasification efforts to serving as Deputy Prime Minister and First Secretary of one of Uzbekistan's most important regions. He passed away quietly on April 22, 2023, his death largely unnoticed by the media.",
+    bio_p3: "Over a career spanning more than three decades in government, Atadjanov held a remarkable range of positions — from heading the republic's gasification efforts to serving as Deputy Prime Minister and First Secretary of one of Uzbekistan's most important regions. He passed away quietly on April 20, 2023, his death largely unnoticed by the media.",
 
     label_gas: "Gas Industry",
     gas_title: "Pioneer of Uzbek Gas Infrastructure",
@@ -43,7 +43,7 @@ const T = {
 
     label_legacy: "Legacy",
     legacy_title: "A Life of Quiet Service",
-    legacy_p1: "Alikhan Atadjanov passed away on April 22, 2023 at the age of 84. His death went largely unnoticed by the media — a quiet departure befitting a man who spent his career building infrastructure rather than seeking headlines. Yet the pipelines he built still carry gas, the institutions he shaped still function, and the decisions he made continue to influence Uzbekistan's energy landscape.",
+    legacy_p1: "Alikhan Atadjanov passed away on April 20, 2023 at the age of 84. His death went largely unnoticed by the media — a quiet departure befitting a man who spent his career building infrastructure rather than seeking headlines. Yet the pipelines he built still carry gas, the institutions he shaped still function, and the decisions he made continue to influence Uzbekistan's energy landscape.",
     legacy_p2: "His trajectory — from engineer to Deputy Prime Minister, from regional party leader to international energy diplomat — traces the arc of an entire era. He was a product of the Soviet system who successfully navigated the transition to independence, and then to the global stage. Few figures in Uzbek history can claim such a breadth of experience across industry, government, and international affairs.",
     legacy_quote: "\"He built the pipelines that warmed a nation, led through times of change, and served quietly until the very end.\"",
 
@@ -63,7 +63,7 @@ const T = {
     ib_born: "Born",
     ib_born_v: "September 29, 1938, Tashkent, Uzbek SSR",
     ib_died: "Died",
-    ib_died_v: "April 22, 2023 (aged 84)",
+    ib_died_v: "April 20, 2023 (aged 84)",
     ib_nationality: "Nationality",
     ib_nationality_v: "Uzbek SSR → Uzbekistan",
     ib_party: "Party",
@@ -105,7 +105,7 @@ const T = {
     bio_title: "Жизнь и карьера",
     bio_p1: "Алихан Рахматович Атаджанов родился 29 сентября 1938 года в Ташкенте, Узбекская ССР. После окончания Среднеазиатского политехнического института в 1960 году по инженерной специальности он начал карьеру инженером в «Ташгазе», быстро продвигаясь по служебной лестнице в зарождающейся газовой отрасли Узбекистана. В 1963 году он вступил в КПСС — шаг, открывший путь к десятилетиям государственной службы на высшем уровне.",
     bio_p2: "На протяжении 1960-х годов Атаджанов приобрёл глубокие знания в области газовой инфраструктуры и газоснабжения, продвигаясь от «Ташгаза» к руководящим должностям в «Узбекгазе». В 1975 году он окончил заочное отделение Высшей партийной школы при ЦК КПСС, а в 1983 году защитил диссертацию и получил степень кандидата экономических наук — свидетельство его стремления сочетать практический опыт с серьёзной академической подготовкой.",
-    bio_p3: "За более чем тридцатилетнюю карьеру на государственной службе Атаджанов занимал поразительное множество должностей — от руководства газификацией республики до заместителя председателя Совета Министров и первого секретаря одной из важнейших областей Узбекистана. Он тихо скончался 22 апреля 2023 года, и его уход остался практически незамеченным средствами массовой информации.",
+    bio_p3: "За более чем тридцатилетнюю карьеру на государственной службе Атаджанов занимал поразительное множество должностей — от руководства газификацией республики до заместителя председателя Совета Министров и первого секретаря одной из важнейших областей Узбекистана. Он тихо скончался 20 апреля 2023 года, и его уход остался практически незамеченным средствами массовой информации.",
 
     label_gas: "Газовая отрасль",
     gas_title: "Пионер газовой инфраструктуры Узбекистана",
@@ -131,7 +131,7 @@ const T = {
 
     label_legacy: "Наследие",
     legacy_title: "Жизнь тихого служения",
-    legacy_p1: "Алихан Атаджанов скончался 22 апреля 2023 года в возрасте 84 лет. Его уход остался практически незамеченным СМИ — тихий финал, достойный человека, который всю карьеру строил инфраструктуру, а не гнался за заголовками. И всё же газопроводы, которые он построил, продолжают работать, институты, которые он формировал, продолжают функционировать, а решения, которые он принимал, по-прежнему влияют на энергетический ландшафт Узбекистана.",
+    legacy_p1: "Алихан Атаджанов скончался 20 апреля 2023 года в возрасте 84 лет. Его уход остался практически незамеченным СМИ — тихий финал, достойный человека, который всю карьеру строил инфраструктуру, а не гнался за заголовками. И всё же газопроводы, которые он построил, продолжают работать, институты, которые он формировал, продолжают функционировать, а решения, которые он принимал, по-прежнему влияют на энергетический ландшафт Узбекистана.",
     legacy_p2: "Его путь — от инженера до заместителя премьер-министра, от регионального партийного лидера до международного энергетического дипломата — прочерчивает дугу целой эпохи. Он был порождением советской системы, успешно прошедшим через переход к независимости, а затем — на мировую арену. Немногие фигуры в истории Узбекистана могут похвастаться таким широким опытом в промышленности, государственном управлении и международных делах.",
     legacy_quote: "«Он строил газопроводы, согревавшие целую страну, руководил в эпоху перемен и тихо служил до самого конца.»",
 
@@ -151,7 +151,7 @@ const T = {
     ib_born: "Дата рождения",
     ib_born_v: "29 сентября 1938, Ташкент, Узбекская ССР",
     ib_died: "Дата смерти",
-    ib_died_v: "22 апреля 2023 (84 года)",
+    ib_died_v: "20 апреля 2023 (84 года)",
     ib_nationality: "Гражданство",
     ib_nationality_v: "Узбекская ССР → Узбекистан",
     ib_party: "Партия",
