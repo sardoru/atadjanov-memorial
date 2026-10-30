@@ -1,6 +1,6 @@
 # Alikhan Rakhmatovich Atadjanov (1938–2023)
 
-**Architect of Uzbekistan's Gas Industry · Deputy Prime Minister · Nord Stream Pioneer**
+**Architect of Uzbekistan's Gas Industry · Deputy Prime Minister**
 
 🌐 **Live:** [alikhan-atadjanov.com](https://alikhan-atadjanov.com) · [atadjanov-memorial.vercel.app](https://atadjanov-memorial.vercel.app)
 
@@ -17,7 +17,7 @@ A memorial biography of **Alikhan Rakhmatovich Atadjanov** (Алихан Рах�
 - **Chairman of Gosplan**, Uzbek SSR (1989)
 - **First Secretary, Kashkadarya Oblast** — directly succeeding Islam Karimov
 - **Deputy Prime Minister & Minister of Labour** of independent Uzbekistan (1991–1995)
-- **Gazprom representative in Germany** — helped plan the Nord Stream pipeline route
+- **Berlin / Gazprom, 1990s** — family recollections, presented alongside contemporary records of DITGAS industrial cooperation; no independently established company title or pipeline assignment
 - **Candidate of Economic Sciences** (1983)
 - Awarded the **Order of the Red Banner of Labour**
 
