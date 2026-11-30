@@ -4,69 +4,103 @@
   if (!root) return;
   const video = root.querySelector('video');
   const direct = root.querySelector('[data-documentary-direct]');
+  const pageLink = root.querySelector('[data-documentary-page]');
+  const copyBtn = root.querySelector('[data-documentary-copy]');
+  const copyLabel = root.querySelector('[data-documentary-copy-label]');
   const status = root.querySelector('[data-documentary-status]');
   const buttons = [...root.querySelectorAll('[data-film-lang]')];
   const editions = {
     en: {
       src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/50c4b9ff-a54f-467c-81ee-fd42f9287060.mp4',
       poster: '/posters/blue-fuel-en.jpg',
-      title: 'Blue Fuel — English documentary',
+      title: 'The Blue Fuel — English documentary',
+      path: '/film/en/',
     },
     ru: {
       src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/af67f1c4-349d-422e-b8cc-baf021a32cbf.mp4',
       poster: '/posters/blue-fuel-ru.jpg',
       title: 'Голубое топливо — документальный фильм на русском языке',
+      path: '/film/ru/',
     },
   };
   const labels = {
     en: {
-      kicker: 'The documentary', title: 'Blue Fuel',
+      kicker: 'The documentary', title: 'The Blue Fuel',
       intro: 'The life and work of Alikhan Rakhmatovich Atadjanov, told through family photographs, archival documents and the history of Uzbekistan’s gas industry.',
-      editions: 'Film language', en: 'English', ru: 'Русский',
-      selectedEn: 'English narration · Full documentary', selectedRu: 'Russian narration · Full documentary',
+      editions: 'Film language', en: 'English · 22 min', ru: 'Русский · 24 мин',
+      selectedEn: 'English narration · 22 min · Full documentary', selectedRu: 'Russian narration · 24 min · Full documentary',
       credit: 'A documentary film by Alida & Sardor Umarov.',
-      directEn: 'Open the English film ↗', directRu: 'Open the Russian film ↗',
+      openPage: 'Chapters & synchronized transcript',
+      copyLink: 'Copy shareable link',
+      copied: 'Link copied',
+      directEn: 'Direct video file (EN) ↗', directRu: 'Direct video file (RU) ↗',
       error: 'If the player cannot load the film, open it using the link above.',
     },
     ru: {
       kicker: 'Документальный фильм', title: 'Голубое топливо',
       intro: 'Жизнь и дело Алихана Рахматовича Атаджанова — в семейных фотографиях, архивных документах и истории газовой отрасли Узбекистана.',
-      editions: 'Язык фильма', en: 'English', ru: 'Русский',
-      selectedEn: 'Английская версия · Полный фильм', selectedRu: 'Русская версия · Полный фильм',
+      editions: 'Язык фильма', en: 'English · 22 min', ru: 'Русский · 24 мин',
+      selectedEn: 'Английская версия · 22 мин · Полный фильм', selectedRu: 'Русская версия · 24 мин · Полный фильм',
       credit: 'Документальный фильм Алиды и Сардора Умаровых.',
-      directEn: 'Открыть фильм на английском ↗', directRu: 'Открыть фильм на русском ↗',
+      openPage: 'Главы и синхронная стенограмма',
+      copyLink: 'Копировать ссылку',
+      copied: 'Ссылка скопирована',
+      directEn: 'Видеофайл (EN) ↗', directRu: 'Видеофайл (RU) ↗',
       error: 'Если фильм не загружается в проигрывателе, откройте его по ссылке выше.',
     },
     uz: {
       kicker: 'Hujjatli film', title: 'Moviy yoqilg‘i',
       intro: 'Alixon Rahmatovich Atajonovning hayoti va faoliyati: oilaviy suratlar, arxiv hujjatlari va O‘zbekiston gaz sanoati tarixi. Film ingliz va rus tillarida taqdim etiladi.',
-      editions: 'Film tili', en: 'English', ru: 'Русский',
-      selectedEn: 'Ingliz tilidagi to‘liq film', selectedRu: 'Rus tilidagi to‘liq film',
+      editions: 'Film tili', en: 'English · 22 min', ru: 'Русский · 24 мин',
+      selectedEn: 'Ingliz tilidagi to‘liq film · 22 daqiqa', selectedRu: 'Rus tilidagi to‘liq film · 24 daqiqa',
       credit: 'Alida va Sardor Umarovning hujjatli filmi.',
-      directEn: 'Ingliz tilidagi filmni ochish ↗', directRu: 'Rus tilidagi filmni ochish ↗',
+      openPage: 'Boblar va sinxron matn',
+      copyLink: 'Film havolasini nusxalash',
+      copied: 'Havola nusxalandi',
+      directEn: 'Video fayl (EN) ↗', directRu: 'Video fayl (RU) ↗',
       error: 'Film yuklanmasa, uni yuqoridagi havola orqali oching.',
     },
     fr: {
       kicker: 'Le documentaire', title: 'L’Or bleu',
       intro: 'La vie et l’œuvre d’Alikhan Rakhmatovitch Atadjanov, à travers les photographies de famille, les archives et l’histoire de l’industrie gazière ouzbèke. Film disponible en anglais et en russe.',
-      editions: 'Langue du film', en: 'English', ru: 'Русский',
-      selectedEn: 'Version anglaise · Film intégral', selectedRu: 'Version russe · Film intégral',
+      editions: 'Langue du film', en: 'English · 22 min', ru: 'Русский · 24 мин',
+      selectedEn: 'Version anglaise · 22 min · Film intégral', selectedRu: 'Version russe · 24 min · Film intégral',
       credit: 'Un documentaire d’Alida et Sardor Umarov.',
-      directEn: 'Ouvrir le film en anglais ↗', directRu: 'Ouvrir le film en russe ↗',
+      openPage: 'Chapitres et transcription synchronisée',
+      copyLink: 'Copier le lien du film',
+      copied: 'Lien copié',
+      directEn: 'Fichier vidéo (EN) ↗', directRu: 'Fichier vidéo (RU) ↗',
       error: 'Si le lecteur ne charge pas le film, ouvrez-le avec le lien ci-dessus.',
     },
     es: {
       kicker: 'El documental', title: 'Combustible azul',
       intro: 'La vida y la obra de Alikhan Rajmátovich Atadjánov, a través de fotografías familiares, documentos de archivo y la historia de la industria gasística de Uzbekistán. Disponible en inglés y ruso.',
-      editions: 'Idioma del documental', en: 'English', ru: 'Русский',
-      selectedEn: 'Versión inglesa · Documental completo', selectedRu: 'Versión rusa · Documental completo',
+      editions: 'Idioma del documental', en: 'English · 22 min', ru: 'Русский · 24 мин',
+      selectedEn: 'Versión inglesa · 22 min · Documental completo', selectedRu: 'Versión rusa · 24 min · Documental completo',
       credit: 'Un documental de Alida y Sardor Umarov.',
-      directEn: 'Abrir el documental en inglés ↗', directRu: 'Abrir el documental en ruso ↗',
+      openPage: 'Capítulos y transcripción sincronizada',
+      copyLink: 'Copiar enlace del documental',
+      copied: 'Enlace copiado',
+      directEn: 'Archivo de video (EN) ↗', directRu: 'Archivo de video (RU) ↗',
       error: 'Si el reproductor no carga el documental, ábralo con el enlace de arriba.',
     },
   };
   let pageLanguage = 'en';
   let filmLanguage = 'en';
+  let copyTimer = 0;
+
+  function fallbackCopy(txt) {
+    const ta = document.createElement('textarea');
+    ta.value = txt;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch {}
+    ta.remove();
+  }
+
   function renderLabels() {
     const text = labels[pageLanguage] || labels.en;
     root.querySelectorAll('[data-documentary-label]').forEach(el => {
@@ -78,7 +112,10 @@
       button.setAttribute('aria-pressed', String(button.dataset.filmLang === filmLanguage));
     });
     root.querySelector('[data-documentary-selected]').textContent = filmLanguage === 'ru' ? text.selectedRu : text.selectedEn;
-    direct.textContent = filmLanguage === 'ru' ? text.directRu : text.directEn;
+    if (direct) direct.textContent = filmLanguage === 'ru' ? text.directRu : text.directEn;
+    if (copyLabel && (!copyBtn || !copyBtn.classList.contains('is-copied'))) {
+      copyLabel.textContent = text.copyLink;
+    }
   }
   function selectFilm(lang) {
     filmLanguage = lang === 'ru' ? 'ru' : 'en';
@@ -86,8 +123,14 @@
     video.setAttribute('aria-label', edition.title);
     video.setAttribute('lang', filmLanguage);
     video.setAttribute('poster', edition.poster);
-    direct.href = edition.src;
-    direct.hreflang = filmLanguage;
+    if (direct) {
+      direct.href = edition.src;
+      direct.hreflang = filmLanguage;
+    }
+    if (pageLink) {
+      pageLink.href = edition.path;
+      pageLink.hreflang = filmLanguage;
+    }
     status.textContent = '';
     if (video.getAttribute('src') !== edition.src) {
       video.pause();
@@ -101,6 +144,27 @@
     selectFilm(pageLanguage === 'ru' ? 'ru' : 'en');
   }
   buttons.forEach(button => button.addEventListener('click', () => selectFilm(button.dataset.filmLang)));
+  if (copyBtn) {
+    copyBtn.addEventListener('click', () => {
+      const url = `${location.origin}${editions[filmLanguage].path}`;
+      const done = () => {
+        const text = labels[pageLanguage] || labels.en;
+        copyBtn.classList.add('is-copied');
+        if (copyLabel) copyLabel.textContent = text.copied;
+        clearTimeout(copyTimer);
+        copyTimer = setTimeout(() => {
+          copyBtn.classList.remove('is-copied');
+          if (copyLabel) copyLabel.textContent = (labels[pageLanguage] || labels.en).copyLink;
+        }, 1800);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(done).catch(() => { fallbackCopy(url); done(); });
+      } else {
+        fallbackCopy(url);
+        done();
+      }
+    });
+  }
   document.addEventListener('site:languagechange', event => syncPageLanguage(event.detail.lang));
   video.addEventListener('error', () => { status.textContent = (labels[pageLanguage] || labels.en).error; });
   syncPageLanguage(document.documentElement.getAttribute('data-lang') || 'en');

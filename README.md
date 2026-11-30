@@ -24,6 +24,7 @@ A memorial biography of **Alikhan Rakhmatovich Atadjanov** (Алихан Рах�
 ## Features
 
 - Single-page HTML, no build step (~80KB)
+- Dedicated documentary screening pages (`/film/en/` and `/film/ru/`) with shareable URLs (`?t=` timestamp deep-linking), clickable chapters, WebVTT subtitles, and word-by-word synchronized transcripts
 - 5 languages: English, Russian, Uzbek, French, Spanish
 - Dark / light theme toggle
 - 6 archival photographs with lightbox gallery
