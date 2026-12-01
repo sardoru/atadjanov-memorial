@@ -1,351 +1,2263 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light" data-lang="en">
+<html lang="en" data-theme="dark" data-lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Alikhan Atadjanov — Architect of Uzbekistan's Gas Industry (1938–2023)</title>
-<meta name="description" content="Memorial to Alikhan Rakhmatovich Atadjanov (1938–2023), a leader of Uzbekistan's gas industry and Deputy Prime Minister.">
+<meta name="description" content="Memorial monograph to Alikhan Rakhmatovich Atadjanov (1938–2023), architect of Uzbekistan's gas industry, Head of Soyuzuzbekgazprom, and Deputy Prime Minister.">
 <meta property="og:title" content="Alikhan Atadjanov — Architect of Uzbekistan's Gas Industry (1938–2023)">
-<meta property="og:description" content="From gas engineer to Deputy Prime Minister. Memorial to Alikhan Rakhmatovich Atadjanov.">
+<meta property="og:description" content="From gas engineer to Deputy Prime Minister. Archival monograph, photographs, and documentary film.">
 <meta property="og:image" content="/og-image.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Alikhan Atadjanov — Architect of Uzbekistan's Gas Industry (1938–2023)">
-<meta name="twitter:description" content="From gas engineer to Deputy Prime Minister. Memorial to Alikhan Rakhmatovich Atadjanov.">
+<meta name="twitter:description" content="From gas engineer to Deputy Prime Minister. Archival monograph, photographs, and documentary film.">
 <meta name="twitter:image" content="/og-image.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
 <script>
+  (function () {
+    try {
+      var saved = localStorage.getItem('theme');
+      var theme = (saved === 'light' || saved === 'dark') ? saved : 'dark';
+      document.documentElement.setAttribute('data-theme', theme);
+    } catch (e) {}
+  })();
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
---clr-crimson:#1A4480;--clr-crimson-light:#2563A0;--clr-gold:#C5A053;--clr-gold-light:#D4B76A;
---clr-navy:#1B2A4A;--clr-ivory:#FAF6F0;--clr-ivory-warm:#F5EFE5;
---fs-xs:clamp(.72rem,0.65rem + 0.3vw,.8rem);
---fs-sm:clamp(.8rem,0.75rem + 0.35vw,.9rem);
---fs-base:clamp(.95rem,0.85rem + 0.45vw,1.1rem);
---fs-lg:clamp(1.15rem,1rem + 0.6vw,1.35rem);
---fs-xl:clamp(1.4rem,1.1rem + 1vw,1.8rem);
---fs-2xl:clamp(1.8rem,1.3rem + 1.5vw,2.5rem);
---fs-3xl:clamp(2.2rem,1.5rem + 2.2vw,3.2rem);
---radius:8px;--radius-lg:16px;
---transition:0.3s ease;
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-[data-theme="light"]{
---bg:#FAF6F0;--bg-alt:#F0EAE0;--bg-card:#FFFFFF;
---text:#2C2420;--text-muted:#6B5E54;--text-heading:#1B2A4A;
---border:#D8CCBC;--border-light:#E8DED2;
---shadow:0 4px 20px rgba(43,30,20,0.12);--shadow-lg:0 8px 40px rgba(43,30,20,0.18);
---accent:var(--clr-crimson);--accent-light:var(--clr-crimson-light);
---gold:var(--clr-gold);--gold-light:var(--clr-gold-light);
---hero-bg:linear-gradient(135deg,#1B2A4A 0%,#1A2D4A 50%,#1B2A4A 100%);
---infobox-bg:#FDFCFA;--infobox-header:var(--clr-navy);
---nav-bg:rgba(250,246,240,0.92);
+
+:root {
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Literata', Georgia, 'Times New Roman', serif;
+  --font-ui: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.92rem;
+  --fs-base: clamp(1rem, 0.96rem + 0.22vw, 1.09rem);
+  --fs-lg: clamp(1.2rem, 1.08rem + 0.45vw, 1.42rem);
+  --fs-xl: clamp(1.65rem, 1.35rem + 1.15vw, 2.3rem);
+  --fs-2xl: clamp(2.1rem, 1.55rem + 1.8vw, 3.1rem);
+
+  --navy-deep: #0B111C;
+  --navy-surface: #111927;
+  --navy-elev: #162134;
+  --blueprint-dark: #0F2344;
+  --blueprint-mid: #163361;
+  --blueprint-line: #4C7AB0;
+  --cobalt: #1A4480;
+  --cobalt-light: #3B72B3;
+  --gold: #C5A053;
+  --gold-light: #DEC281;
+  --ivory-mat: #F0E9D8;
+  --ivory-inner: #DDD2BC;
+  --parchment: #FAF6F0;
+
+  --transition: 0.24s ease;
 }
-[data-theme="dark"]{
---bg:#0A0A0C;--bg-alt:#111115;--bg-card:rgba(255,255,255,0.04);
---text:#D8D2CC;--text-muted:#8A8078;--text-heading:#E8E2DA;
---border:rgba(255,255,255,0.08);--border-light:rgba(255,255,255,0.05);
---shadow:0 4px 20px rgba(0,0,0,0.4);--shadow-lg:0 8px 40px rgba(0,0,0,0.6);
---accent:#5B8DB8;--accent-light:#7BA8CC;
---gold:#D4B76A;--gold-light:#E0C880;
---hero-bg:linear-gradient(135deg,#0D1520 0%,#0E1A2A 50%,#0D1520 100%);
---infobox-bg:rgba(255,255,255,0.03);--infobox-header:#1A2540;
---nav-bg:rgba(10,10,12,0.92);
+
+[data-theme="dark"] {
+  --bg: #0B111C;
+  --bg-alt: #0E1624;
+  --bg-elev: #121C2D;
+  --bg-film-band: #0E1726;
+  --bg-dossier: #101928;
+  --bg-plate: #101A2B;
+  --text: #DBD6CC;
+  --text-muted: #A1AAB8;
+  --text-heading: #F2EDE4;
+  --accent: #6A9ED4;
+  --accent-strong: #8CB8E6;
+  --gold: #C5A053;
+  --gold-light: #E0C585;
+  --gold-text: #D9BA74;
+  --border: rgba(215, 224, 238, 0.11);
+  --border-strong: rgba(215, 224, 238, 0.2);
+  --border-brass: rgba(197, 160, 83, 0.34);
+  --nav-bg: rgba(11, 17, 28, 0.9);
+  --shadow-sm: 0 4px 18px rgba(4, 8, 15, 0.34);
+  --shadow-lg: 0 18px 48px rgba(3, 7, 14, 0.58);
+  --scrollbar-track: #0B111C;
+  --scrollbar-thumb: #24334C;
+  --chart-bar: #3A6DA8;
+  --chart-bar-peak: #C5A053;
+  --chart-grid: rgba(215, 224, 238, 0.1);
 }
-html{scroll-behavior:smooth}
-body{font-family:'Georgia','Times New Roman',serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:var(--fs-base);transition:background var(--transition),color var(--transition)}
-h1,h2,h3,h4{font-family:'Georgia',serif;color:var(--text-heading);line-height:1.3}
-a{color:var(--accent);text-decoration:none;transition:color var(--transition)}
-a:hover{color:var(--accent-light)}
-img{max-width:100%;height:auto;display:block}
 
-/* NAV */
-.nav{position:sticky;top:0;z-index:100;background:var(--nav-bg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.6rem 1.2rem;transition:background var(--transition)}
-.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-.nav-brand{font-size:var(--fs-sm);font-weight:700;color:var(--text-heading);white-space:nowrap;letter-spacing:0.02em}
-.nav-links{display:flex;gap:.3rem;flex-wrap:wrap;flex:1;justify-content:center}
-.nav-links a{font-size:var(--fs-xs);padding:.35rem .55rem;border-radius:var(--radius);color:var(--text-muted);transition:all var(--transition);min-height:44px;display:inline-flex;align-items:center}
-.nav-links a:hover{color:var(--accent);background:var(--bg-alt)}
-.nav-controls{display:flex;align-items:center;gap:.5rem;margin-left:auto}
-.lang-switcher{display:flex;gap:2px;background:var(--bg-alt);border-radius:var(--radius);padding:2px}
-.lang-btn{background:none;border:none;padding:.3rem .5rem;font-size:var(--fs-xs);color:var(--text-muted);cursor:pointer;border-radius:6px;transition:all var(--transition);font-family:inherit;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}
-.lang-btn.active{background:var(--accent);color:#fff;font-weight:700}
-.theme-toggle{background:none;border:1px solid var(--border);border-radius:var(--radius);padding:.35rem .6rem;cursor:pointer;font-size:var(--fs-sm);color:var(--text);transition:all var(--transition);min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}
-.theme-toggle:hover{border-color:var(--gold)}
+[data-theme="light"] {
+  --bg: #FAF6F0;
+  --bg-alt: #F2ECE1;
+  --bg-elev: #FBF8F3;
+  --bg-film-band: #F3EDE2;
+  --bg-dossier: #F5EFE4;
+  --bg-plate: #F4EEE3;
+  --text: #272932;
+  --text-muted: #565B68;
+  --text-heading: #121E33;
+  --accent: #1A4480;
+  --accent-strong: #133463;
+  --gold: #A78234;
+  --gold-light: #C5A053;
+  --gold-text: #7D5E1E;
+  --border: rgba(27, 42, 74, 0.14);
+  --border-strong: rgba(27, 42, 74, 0.26);
+  --border-brass: rgba(167, 130, 52, 0.42);
+  --nav-bg: rgba(250, 246, 240, 0.93);
+  --shadow-sm: 0 4px 18px rgba(18, 30, 51, 0.08);
+  --shadow-lg: 0 18px 44px rgba(18, 30, 51, 0.14);
+  --scrollbar-track: #F2ECE1;
+  --scrollbar-thumb: #C8BDA8;
+  --chart-bar: #1A4480;
+  --chart-bar-peak: #9E782B;
+  --chart-grid: rgba(27, 42, 74, 0.11);
+}
 
-/* HERO */
-.hero{background:var(--hero-bg);color:#E8E2DA;padding:clamp(3rem,6vw,6rem) 1.5rem;text-align:center;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23C5A053' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")}
-.hero-content{position:relative;z-index:1;max-width:800px;margin:0 auto}
-.hero h1{font-size:var(--fs-3xl);margin-bottom:.3rem;color:#fff;letter-spacing:0.01em}
-.hero .hero-name-ru{font-size:var(--fs-xl);color:var(--gold-light);margin-bottom:1rem;font-style:italic}
-.hero .hero-dates{font-size:var(--fs-lg);color:rgba(255,255,255,0.7);margin-bottom:1.2rem;letter-spacing:0.1em}
-.hero .hero-titles{font-size:var(--fs-sm);color:rgba(255,255,255,0.55);line-height:1.8;letter-spacing:0.03em;text-transform:uppercase}
-.hero-divider{width:80px;height:2px;background:var(--gold);margin:1.5rem auto;opacity:0.6}
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  scrollbar-width: thin;
+}
 
-/* MAIN LAYOUT */
-.main-content{max-width:1200px;margin:0 auto;padding:2rem 1.2rem;display:grid;grid-template-columns:1fr 320px;gap:2.5rem;align-items:start}
-@media(max-width:900px){.main-content{grid-template-columns:1fr;gap:1.5rem}}
+html[data-theme="light"] {
+  color-scheme: light;
+}
 
-/* INFOBOX */
-.infobox{background:var(--infobox-bg);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow);position:sticky;top:80px;transition:all var(--transition)}
-@media(max-width:900px){.infobox{position:static;order:-1}}
-.infobox-header{background:var(--infobox-header);color:#fff;padding:1rem;text-align:center;font-size:var(--fs-lg);font-weight:700}
-.infobox-header small{display:block;font-size:var(--fs-xs);color:rgba(255,255,255,0.6);font-weight:400;margin-top:.2rem}
-.infobox table{width:100%;border-collapse:collapse}
-.infobox tr{border-bottom:1px solid var(--border-light)}
-.infobox th{text-align:left;padding:.55rem .8rem;font-size:var(--fs-xs);color:var(--text-muted);font-weight:600;width:38%;vertical-align:top;text-transform:uppercase;letter-spacing:.04em}
-.infobox td{padding:.55rem .8rem;font-size:var(--fs-sm);color:var(--text)}
-.infobox td ul{list-style:none;padding:0;margin:0}
-.infobox td li{padding:.15rem 0;font-size:var(--fs-xs);line-height:1.5}
-.infobox td li::before{content:'•';color:var(--gold);margin-right:.4rem}
-.infobox-positions{padding:.8rem}
-.infobox-positions h4{font-size:var(--fs-sm);color:var(--accent);margin-bottom:.5rem}
-.infobox-positions ul{list-style:none;padding:0;margin:0}
-.infobox-positions li{padding:.3rem 0;font-size:var(--fs-xs);line-height:1.5;border-bottom:1px solid var(--border-light)}
-.infobox-positions li::before{content:'▸';color:var(--gold);margin-right:.4rem}
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 999px;
+  border: 2px solid var(--scrollbar-track);
+}
 
-/* SECTIONS */
-.article{min-width:0}
-.section{margin-bottom:3rem;opacity:1;transform:translateY(0);transition:opacity 0.6s ease,transform 0.6s ease}
-@media(prefers-reduced-motion:no-preference){.section.animate{opacity:0;transform:translateY(20px)}.section.animate.visible{opacity:1;transform:translateY(0)}}
-.section.visible{opacity:1;transform:translateY(0)}
-.section-label{font-size:var(--fs-xs);text-transform:uppercase;letter-spacing:.15em;color:var(--gold);font-weight:700;margin-bottom:.3rem}
-.section h2{font-size:var(--fs-xl);margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid var(--border)}
-.section h3{font-size:var(--fs-lg);margin:1.5rem 0 .6rem;color:var(--accent)}
-.section p{margin-bottom:1rem;text-align:justify;hyphens:auto}
-.section ul{margin:0 0 1rem 1.5rem}
-.section li{margin-bottom:.4rem}
+::selection {
+  background: rgba(197, 160, 83, 0.32);
+  color: var(--text-heading);
+}
 
-.highlight-box{background:var(--bg-alt);border-left:4px solid var(--gold);padding:1rem 1.2rem;margin:1.5rem 0;border-radius:0 var(--radius) var(--radius) 0;font-style:italic;color:var(--text-muted)}
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  font-size: var(--fs-base);
+  line-height: 1.76;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background var(--transition), color var(--transition);
+  overflow-x: clip;
+}
 
-.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin:1.5rem 0}
-.stat-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1rem;text-align:center;box-shadow:var(--shadow);transition:all var(--transition)}
-.stat-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
-.stat-number{font-size:var(--fs-xl);font-weight:700;color:var(--accent);display:block}
-.stat-label{font-size:var(--fs-xs);color:var(--text-muted);margin-top:.2rem}
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
 
-.awards-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.8rem;list-style:none;margin:1rem 0;padding:0}
-.awards-list li{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:.8rem 1rem;font-size:var(--fs-sm);display:flex;align-items:center;gap:.5rem;box-shadow:var(--shadow)}
-.award-icon{font-size:1.3rem}
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+a:hover {
+  color: var(--gold-text);
+}
 
-.family-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1rem;margin-bottom:.8rem;box-shadow:var(--shadow)}
-.family-card strong{color:var(--text-heading)}
-.family-card .years{font-size:var(--fs-xs);color:var(--text-muted)}
-.family-card .role{font-size:var(--fs-sm);color:var(--text-muted);margin-top:.2rem}
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
 
-/* PHOTO GALLERY */
-.gallery-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem;margin:1.5rem 0}
-.gallery-item{position:relative;overflow:hidden;border-radius:var(--radius);border:1px solid var(--border);cursor:pointer;aspect-ratio:4/3;background:var(--bg-alt);box-shadow:var(--shadow);transition:all var(--transition)}
-.gallery-item:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
-.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform 0.4s ease}
-.gallery-item:hover img{transform:scale(1.05)}
-.gallery-caption{position:absolute;bottom:0;left:0;right:0;padding:.6rem .8rem;background:linear-gradient(transparent,rgba(0,0,0,0.8));color:#fff;font-size:var(--fs-xs);line-height:1.4}
-.gallery-item.portrait{aspect-ratio:3/4}
-.lightbox{display:none;position:fixed;inset:0;z-index:200;background:rgba(0,0,0,0.92);align-items:center;justify-content:center;padding:1rem;cursor:pointer}
-.lightbox.active{display:flex}
-.lightbox img{max-width:90vw;max-height:85vh;object-fit:contain;border-radius:var(--radius);box-shadow:0 0 60px rgba(0,0,0,0.5)}
-.lightbox-caption{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%);color:#fff;font-size:var(--fs-sm);text-align:center;max-width:600px;opacity:0.85}
-.lightbox-close{position:fixed;top:1rem;right:1.5rem;color:#fff;font-size:2rem;cursor:pointer;opacity:0.7;transition:opacity var(--transition);background:none;border:none;z-index:201}
-.lightbox-close:hover{opacity:1}
-.lightbox-nav{position:fixed;top:50%;transform:translateY(-50%);color:#fff;font-size:2.5rem;cursor:pointer;opacity:0.6;transition:opacity var(--transition);background:none;border:none;z-index:201;padding:1rem}
-.lightbox-nav:hover{opacity:1}
-.lightbox-nav.prev{left:.5rem}
-.lightbox-nav.next{right:.5rem}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
 
-.international-sources{font-size:var(--fs-sm);color:var(--text-muted);line-height:1.7}
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 1rem;
+  z-index: 999;
+  padding: 0.6rem 1.1rem;
+  background: var(--gold);
+  color: #0B111C;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 600;
+  border-radius: 6px;
+}
+.skip-link:focus {
+  top: 0.8rem;
+}
 
-/* FOOTER */
-footer{background:var(--bg-alt);border-top:1px solid var(--border);padding:2rem 1.5rem;text-align:center;font-size:var(--fs-sm);color:var(--text-muted)}
-footer a{color:var(--gold)}
-footer .footer-links{margin-top:.8rem;display:flex;justify-content:center;gap:1.5rem;flex-wrap:wrap}
+/* ===== NAVIGATION ===== */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 120;
+  background: var(--nav-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  transition: background var(--transition), border-color var(--transition);
+}
 
-/* MOBILE */
-@media(max-width:480px){
-.nav-links{display:none}
-.hero{padding:2rem 1rem}
-.main-content{padding:1rem .8rem}
+.nav-inner {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 2.5vw, 2rem);
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.72rem;
+  color: var(--text-heading);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.nav-brand:hover {
+  color: var(--gold-text);
+}
+
+.brand-seal {
+  width: 38px;
+  height: 38px;
+  flex: none;
+}
+
+.nav-brand-text {
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.2rem, 0.8vw, 0.6rem);
+  list-style: none;
+}
+
+.nav-links a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.35rem 0.65rem;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  white-space: nowrap;
+  transition: color var(--transition);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0.65rem;
+  right: 0.65rem;
+  bottom: 8px;
+  height: 1px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.24s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.is-active {
+  color: var(--text-heading);
+}
+.nav-links a.is-active::after,
+.nav-links a:hover::after {
+  transform: scaleX(1);
+}
+
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-shrink: 0;
+}
+
+/* Compact language menu */
+.lang-menu-wrap {
+  position: relative;
+}
+
+.lang-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  min-height: 38px;
+  padding: 0.35rem 0.78rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text-heading);
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: border-color var(--transition), background var(--transition);
+}
+.lang-trigger:hover {
+  border-color: var(--gold);
+  background: var(--bg-elev);
+}
+.lang-trigger svg {
+  width: 13px;
+  height: 13px;
+  color: var(--text-muted);
+  transition: transform 0.2s ease;
+}
+.lang-trigger[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+.lang-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 158px;
+  padding: 0.35rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elev);
+  box-shadow: var(--shadow-lg);
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 160;
+}
+.lang-dropdown.open {
+  display: flex;
+}
+
+.lang-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 38px;
+  padding: 0.42rem 0.72rem;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.16s ease, color 0.16s ease;
+}
+.lang-btn:hover {
+  background: var(--bg-alt);
+  color: var(--text-heading);
+}
+.lang-btn.active {
+  background: rgba(197, 160, 83, 0.18);
+  color: var(--gold-text);
+  font-weight: 600;
+}
+.lang-code {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  opacity: 0.72;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text-heading);
+  cursor: pointer;
+  transition: border-color var(--transition), background var(--transition), color var(--transition);
+}
+.theme-toggle:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: var(--bg-elev);
+}
+.theme-toggle svg {
+  width: 17px;
+  height: 17px;
+}
+
+.nav-chapters {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 38px;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-brass);
+  background: rgba(197, 160, 83, 0.09);
+  color: var(--text-heading);
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background var(--transition), border-color var(--transition), color var(--transition);
+}
+.nav-chapters:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #0B111C;
+}
+.nav-chapters svg {
+  width: 14px;
+  height: 14px;
+  color: var(--gold);
+  transition: color var(--transition);
+}
+.nav-chapters:hover svg {
+  color: #0B111C;
+}
+
+.nav-burger {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--text-heading);
+  cursor: pointer;
+}
+.nav-burger svg {
+  width: 20px;
+  height: 20px;
+}
+
+.mobile-drawer {
+  display: none;
+  border-top: 1px solid var(--border);
+  background: var(--bg-alt);
+  padding: 0.75rem 1.25rem 1.15rem;
+}
+.mobile-drawer.open {
+  display: block;
+}
+.mobile-drawer-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.25rem 0.75rem;
+  list-style: none;
+}
+.mobile-drawer-links a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.4rem 0.25rem;
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+.mobile-drawer-links a:hover {
+  color: var(--gold-text);
+}
+
+/* ===== HERO: THE PIPELINE MONOGRAPH SPLIT SPINE ===== */
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: clamp(610px, calc(100svh - 68px), 840px);
+  background: #0B111C;
+  color: #EFECE6;
+  overflow: hidden;
+}
+
+/* Left 31% Cobalt Blueprint Cartographic Spine */
+.hero-blueprint {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 31%;
+  background:
+    radial-gradient(120% 90% at 30% 25%, rgba(44, 102, 179, 0.28) 0%, rgba(15, 35, 68, 0.96) 72%),
+    linear-gradient(180deg, #11284D 0%, #0D1F3D 55%, #0B1933 100%);
+  border-right: 1px solid rgba(120, 170, 230, 0.22);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero-blueprint-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Subtle dark atmospheric tone on the right 69% navy side */
+.hero-navy-glow {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 31%;
+  right: 0;
+  background:
+    radial-gradient(65% 75% at 72% 38%, rgba(30, 62, 112, 0.22) 0%, rgba(11, 17, 28, 0) 70%),
+    linear-gradient(90deg, rgba(8, 13, 22, 0.55) 0%, rgba(11, 17, 28, 0) 24%);
+  pointer-events: none;
+}
+
+.hero-stage {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1380px;
+  margin: auto;
+  padding: clamp(2.5rem, 5vh, 4rem) clamp(3.5rem, 5.5vw, 5.5rem) clamp(2rem, 4vh, 3.25rem) clamp(1.5rem, 6vw, 5rem);
+  display: grid;
+  grid-template-columns: minmax(290px, 385px) minmax(0, 1fr);
+  gap: clamp(2.25rem, 4.8vw, 5rem);
+  align-items: center;
+}
+
+/* Warm Ivory Museum-Matted Portrait Straddling the Blueprint/Navy Seam */
+.hero-portrait-col {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-portrait-btn {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  padding: clamp(16px, 2vw, 24px) clamp(16px, 2vw, 24px) clamp(20px, 2.3vw, 28px);
+  background: linear-gradient(160deg, #F4EFE2 0%, #EAE1CE 100%);
+  border: 1px solid rgba(197, 160, 83, 0.65);
+  box-shadow:
+    0 24px 64px rgba(3, 7, 15, 0.7),
+    0 2px 10px rgba(3, 7, 15, 0.45),
+    inset 0 0 0 1px rgba(255, 252, 244, 0.65);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.24s ease, box-shadow 0.24s ease;
+}
+
+.hero-portrait-btn:hover {
+  border-color: #DEC281;
+  box-shadow:
+    0 28px 72px rgba(3, 7, 15, 0.78),
+    0 0 0 1px rgba(222, 194, 129, 0.45),
+    inset 0 0 0 1px rgba(255, 252, 244, 0.75);
+}
+
+.hero-portrait-window {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #1B1917;
+  border: 1px solid rgba(90, 74, 52, 0.24);
+}
+
+.hero-portrait-window img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 42% 24%;
+}
+
+.hero-portrait-plate {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 12px;
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  color: #463E34;
+}
+
+.hero-portrait-year {
+  font-variant-numeric: tabular-nums;
+  color: #6B5D4A;
+  flex-shrink: 0;
+}
+
+/* Right Monumental Editorial Block */
+.hero-editorial {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(2.65rem, 1.85rem + 2.8vw, 4.45rem);
+  font-weight: 500;
+  line-height: 1.03;
+  letter-spacing: -0.012em;
+  color: #F4EFE6;
+  text-wrap: balance;
+}
+
+.hero-name-ru {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.38rem, 1.05rem + 1.15vw, 2.05rem);
+  line-height: 1.25;
+  color: #D4B76A;
+  margin-top: 0.5rem;
+}
+
+.hero-dates {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.15rem;
+  margin-top: 1.35rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 1.05rem + 0.65vw, 1.6rem);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: #E7E1D5;
+}
+
+.hero-dates-rule {
+  display: inline-block;
+  width: clamp(56px, 7vw, 96px);
+  height: 1px;
+  background: linear-gradient(90deg, rgba(197, 160, 83, 0.35), #C5A053, rgba(197, 160, 83, 0.35));
+}
+
+.hero-titles {
+  margin-top: 1.25rem;
+  font-family: var(--font-ui);
+  font-size: clamp(0.76rem, 0.72rem + 0.22vw, 0.88rem);
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  line-height: 1.72;
+  text-transform: uppercase;
+  color: #B4BECC;
+  max-width: 56ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem 1.45rem;
+  margin-top: 2rem;
+}
+
+.hero-watch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.78rem;
+  min-height: 46px;
+  padding: 0.2rem 0.4rem 0.2rem 0;
+  background: none;
+  border: 0;
+  color: #F2EDE4;
+  font-family: var(--font-ui);
+  font-size: 0.92rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.hero-watch-btn:hover {
+  color: #E0C585;
+}
+
+.hero-play-ring {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1.5px solid #C5A053;
+  background: rgba(197, 160, 83, 0.14);
+  color: #E5CA8A;
+  flex-shrink: 0;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.hero-watch-btn:hover .hero-play-ring {
+  background: #C5A053;
+  border-color: #DEC281;
+  color: #0B111C;
+}
+
+.hero-play-ring svg {
+  width: 15px;
+  height: 15px;
+  margin-left: 2px;
+}
+
+.hero-watch-meta {
+  font-variant-numeric: tabular-nums;
+  color: #9BA7B8;
+  font-weight: 400;
+}
+
+.hero-read-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  min-height: 44px;
+  font-family: var(--font-ui);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #E5DFD3;
+  border-bottom: 1px solid rgba(197, 160, 83, 0.6);
+  padding-bottom: 2px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.hero-read-link:hover {
+  color: #E0C585;
+  border-color: #E0C585;
+}
+.hero-read-link svg {
+  width: 15px;
+  height: 15px;
+  transition: transform 0.2s ease;
+}
+.hero-read-link:hover svg {
+  transform: translateX(3px);
+}
+
+.hero-chapters-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 0.45rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid rgba(215, 224, 238, 0.24);
+  background: rgba(255, 255, 255, 0.04);
+  color: #CFD7E3;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  font-weight: 400;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+.hero-chapters-pill:hover {
+  border-color: #C5A053;
+  background: rgba(197, 160, 83, 0.14);
+  color: #F4EFE6;
+}
+
+/* Right-Edge 1938-2023 Milestone Ruler */
+.hero-rail {
+  position: absolute;
+  top: 2.2rem;
+  bottom: 4.5rem;
+  right: 1.35rem;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-right: 0.85rem;
+  border-right: 1px solid rgba(197, 160, 83, 0.42);
+}
+
+.hero-rail a {
+  position: relative;
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+  color: #93A0B4;
+  padding: 0.15rem 0.25rem;
+  transition: color 0.2s ease;
+}
+.hero-rail a::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: -0.85rem;
+  width: 12px;
+  height: 1px;
+  background: rgba(197, 160, 83, 0.55);
+  transform: scaleX(0.65);
+  transform-origin: right center;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.hero-rail a:hover {
+  color: #E0C585;
+}
+.hero-rail a:hover::after {
+  transform: scaleX(1.1);
+  background: #E0C585;
+}
+
+/* Bottom Fold Bar Bridging Hero to Documentary Theatre */
+.hero-fold-bar {
+  position: relative;
+  z-index: 3;
+  border-top: 1px solid rgba(197, 160, 83, 0.45);
+  background: rgba(11, 17, 28, 0.88);
+  backdrop-filter: blur(8px);
+}
+
+.hero-fold-inner {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 0.85rem clamp(1.25rem, 4vw, 3rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.5rem;
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #B4BECC;
+}
+
+.hero-fold-title strong {
+  color: #F2EDE4;
+  font-weight: 600;
+}
+
+.hero-fold-editions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  letter-spacing: 0.04em;
+  text-transform: none;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-fold-btn {
+  background: none;
+  border: 0;
+  color: #D9BA74;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0.2rem 0.35rem;
+  transition: color 0.2s ease;
+}
+.hero-fold-btn:hover {
+  color: #F4EFE6;
+}
+.hero-fold-sep {
+  color: rgba(197, 160, 83, 0.45);
+}
+
+/* ===== MONOGRAPH READING ROOM ===== */
+.monograph-wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 5.25rem) clamp(1.25rem, 4vw, 3rem) clamp(3.5rem, 7vw, 6rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 338px;
+  gap: clamp(2.5rem, 5vw, 4.75rem);
+  align-items: start;
+}
+
+.article {
+  min-width: 0;
+}
+
+.section {
+  padding-bottom: clamp(2.75rem, 5vw, 4rem);
+  margin-bottom: clamp(2.75rem, 5vw, 4rem);
+  border-bottom: 1px solid var(--border);
+  scroll-margin-top: 5.25rem;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+.section:last-child {
+  border-bottom: 0;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .section.animate {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  .section.animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.section h2 {
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  font-weight: 500;
+  line-height: 1.14;
+  letter-spacing: -0.01em;
+  color: var(--text-heading);
+}
+
+.section-span {
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.1em;
+  color: var(--gold-text);
+  flex-shrink: 0;
+}
+
+.section p {
+  margin-bottom: 1.15rem;
+  max-width: 66ch;
+  color: var(--text);
+}
+.section p:last-child {
+  margin-bottom: 0;
+}
+
+/* Career Chronology Ladder (1960-1995) */
+.career-ladder {
+  margin-top: 2rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--border);
+}
+
+.career-ladder-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.1rem;
+}
+
+.career-ladder h3 {
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  font-weight: 500;
+  color: var(--text-heading);
+}
+
+.career-ladder-axis {
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.ladder-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.ladder-row {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 0.9rem;
+  align-items: center;
+}
+
+.ladder-years {
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  color: var(--gold-text);
+}
+
+.ladder-track {
+  position: relative;
+  padding: 0.48rem 0.8rem;
+  border-radius: 6px;
+  background: var(--bg-plate);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.ladder-bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, rgba(58, 109, 168, 0.24), rgba(197, 160, 83, 0.22));
+  border-right: 1px solid var(--border-brass);
+  pointer-events: none;
+}
+
+.ladder-label {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-ui);
+  font-size: 0.83rem;
+  color: var(--text-heading);
+  line-height: 1.35;
+}
+
+/* Verified Gas Data Plate (Narkhoz 1960-1975 + 1982 Reach) */
+.data-plate {
+  margin-top: 2rem;
+  background: var(--bg-plate);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  overflow: hidden;
+}
+
+.data-plate-chart {
+  padding: 1.5rem 1.6rem;
+  border-right: 1px solid var(--border);
+}
+
+.data-plate-title {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--text-heading);
+  line-height: 1.2;
+}
+
+.data-plate-sub {
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+  margin-bottom: 1.1rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.gas-chart-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.data-plate-source {
+  margin-top: 0.9rem;
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.data-plate-ledger {
+  padding: 1.5rem 1.6rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ledger-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  margin-top: 0.6rem;
+}
+
+.ledger-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding: 0.62rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.ledger-item:last-child {
+  border-bottom: 0;
+}
+
+.ledger-val {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  font-variant-numeric: lining-nums tabular-nums;
+  color: var(--gold-text);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.ledger-desc {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-align: right;
+  line-height: 1.35;
+}
+
+/* Primary Sources Dossier Strip (Germany / DITGAS) */
+.sources-strip {
+  margin-top: 1.65rem;
+  padding: 1.15rem 1.35rem;
+  border-top: 1px solid var(--border-brass);
+  border-bottom: 1px solid var(--border-brass);
+  background: var(--bg-plate);
+  font-family: var(--font-ui);
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
+.sources-strip a {
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--border-brass);
+}
+.sources-strip a:hover {
+  color: var(--gold-text);
+  text-decoration-color: var(--gold);
+}
+
+/* Legacy Editorial Pull Quote (No thick border-left cliché) */
+.monograph-quote {
+  position: relative;
+  margin: 2rem 0 0;
+  padding: 1.75rem 0.5rem 1.65rem;
+  border-top: 1px solid var(--border-brass);
+  border-bottom: 1px solid var(--border-brass);
+  text-align: center;
+}
+
+.quote-glyph {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 3.1rem;
+  line-height: 0.65;
+  color: var(--gold);
+  opacity: 0.72;
+  margin-bottom: 0.45rem;
+  user-select: none;
+}
+
+.monograph-quote p {
+  margin: 0 auto;
+  max-width: 44ch;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.38rem, 1.15rem + 0.75vw, 1.78rem);
+  line-height: 1.42;
+  color: var(--text-heading);
+}
+
+/* Archival Photograph Exhibition (Warm Museum Mats, Zero Hover Zoom) */
+.photos-intro {
+  color: var(--text-muted);
+  margin-bottom: 1.65rem;
+}
+
+.exhibition-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.65rem;
+}
+
+.plate-card {
+  display: flex;
+  flex-direction: column;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.plate-card.is-wide {
+  grid-column: 1 / -1;
+}
+
+.plate-mat {
+  width: 100%;
+  padding: 12px;
+  background: var(--ivory-mat);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.plate-card:hover .plate-mat {
+  border-color: var(--gold);
+  box-shadow: var(--shadow-lg);
+}
+
+.plate-frame {
+  position: relative;
+  overflow: hidden;
+  background: #17181B;
+  aspect-ratio: 4 / 3;
+  border: 1px solid rgba(90, 74, 52, 0.2);
+}
+
+.plate-card.is-wide .plate-frame {
+  aspect-ratio: 16 / 10;
+}
+
+.plate-card.is-portrait .plate-frame {
+  aspect-ratio: 4 / 5;
+}
+
+.plate-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.plate-frame.pos-top img {
+  object-position: 50% 18%;
+}
+
+.plate-placard {
+  margin-top: 0.72rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+}
+
+.plate-meta {
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-text);
+}
+
+.plate-caption {
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+/* ===== STICKY BIOGRAPHICAL DOSSIER (INFOBOX) ===== */
+.infobox {
+  position: sticky;
+  top: 90px;
+  background: var(--bg-dossier);
+  border: 1px solid var(--border-strong);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.infobox-header {
+  padding: 1.45rem 1.35rem 1.2rem;
+  background: linear-gradient(180deg, rgba(19, 43, 82, 0.42) 0%, rgba(16, 25, 40, 0) 100%);
+  border-bottom: 1px solid var(--border-brass);
+  text-align: center;
+}
+
+[data-theme="light"] .infobox-header {
+  background: linear-gradient(180deg, rgba(26, 68, 128, 0.08) 0%, rgba(245, 239, 228, 0) 100%);
+}
+
+.infobox-crest {
+  width: 34px;
+  height: 34px;
+  margin: 0 auto 0.65rem;
+}
+
+.infobox-header h3 {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--text-heading);
+}
+
+.infobox-name-ru {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 0.98rem;
+  color: var(--gold-text);
+  margin-top: 0.2rem;
+}
+
+.infobox-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.infobox-table tr {
+  border-bottom: 1px solid var(--border);
+}
+
+.infobox-table th {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.62rem 0.7rem 0.62rem 1.25rem;
+  width: 36%;
+  font-family: var(--font-ui);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.infobox-table td {
+  padding: 0.62rem 1.25rem 0.62rem 0.5rem;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.48;
+  color: var(--text);
+}
+
+.award-inline {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+}
+.award-inline svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  margin-top: 2px;
+  color: var(--gold);
+}
+
+.infobox-positions {
+  padding: 1.15rem 1.25rem 1.35rem;
+}
+
+.infobox-positions h4 {
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-text);
+  margin-bottom: 0.7rem;
+}
+
+.infobox-positions ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.infobox-positions li {
+  position: relative;
+  padding-left: 0.95rem;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.infobox-positions li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.52em;
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--gold);
+}
+
+/* ===== LIGHTBOX ===== */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(7, 11, 18, 0.95);
+  backdrop-filter: blur(10px);
+  align-items: center;
+  justify-content: center;
+  padding: 4.5rem clamp(1rem, 5vw, 5rem) 5.5rem;
+}
+.lightbox.active {
+  display: flex;
+}
+
+.lightbox-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: min(92vw, 1120px);
+  max-height: 100%;
+}
+
+.lightbox-frame {
+  padding: 12px;
+  background: var(--ivory-mat);
+  border: 1px solid rgba(197, 160, 83, 0.55);
+  box-shadow: 0 28px 80px rgba(2, 5, 10, 0.8);
+}
+
+.lightbox-img {
+  max-width: min(86vw, 1080px);
+  max-height: 72vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.lightbox-caption-bar {
+  margin-top: 1.1rem;
+  max-width: 70ch;
+  text-align: center;
+  font-family: var(--font-ui);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #E4DFD4;
+}
+
+.lightbox-counter {
+  position: fixed;
+  top: 1.35rem;
+  left: 1.75rem;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.1em;
+  color: #B4BECC;
+}
+
+.lightbox-close {
+  position: fixed;
+  top: 1rem;
+  right: 1.25rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid rgba(215, 224, 238, 0.25);
+  background: rgba(16, 25, 40, 0.85);
+  color: #F2EDE4;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.lightbox-close:hover {
+  border-color: #C5A053;
+  background: #1B2A4A;
+}
+.lightbox-close svg {
+  width: 20px;
+  height: 20px;
+}
+
+.lightbox-nav {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 46px;
+  height: 46px;
+  border-radius: 999px;
+  border: 1px solid rgba(215, 224, 238, 0.24);
+  background: rgba(16, 25, 40, 0.85);
+  color: #F2EDE4;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.lightbox-nav:hover {
+  border-color: #C5A053;
+  background: #1B2A4A;
+}
+.lightbox-nav svg {
+  width: 20px;
+  height: 20px;
+}
+.lightbox-nav.prev {
+  left: 1.25rem;
+}
+.lightbox-nav.next {
+  right: 1.25rem;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: var(--bg-alt);
+  border-top: 1px solid var(--border-brass);
+  padding: clamp(2.5rem, 5vw, 3.75rem) clamp(1.25rem, 4vw, 3rem);
+}
+
+.footer-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem 3rem;
+  align-items: start;
+}
+
+.footer-identity {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.footer-seal {
+  width: 42px;
+  height: 42px;
+  flex: none;
+}
+
+.footer-title {
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  font-weight: 500;
+  color: var(--text-heading);
+  line-height: 1.25;
+}
+
+.footer-sub {
+  margin-top: 0.35rem;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.footer-external {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+}
+
+.footer-external a {
+  color: var(--gold-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-related h3 {
+  font-family: var(--font-ui);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-text);
+  margin-bottom: 0.75rem;
+}
+
+.related-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.related-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-ui);
+  font-size: 0.84rem;
+  color: var(--text);
+}
+.related-list a:hover {
+  color: var(--gold-text);
+  border-color: var(--border-brass);
+}
+.related-years {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1120px) {
+  .nav-links {
+    display: none;
+  }
+  .nav-burger {
+    display: inline-flex;
+  }
+  .hero-rail {
+    display: none;
+  }
+  .hero-stage {
+    padding-right: clamp(1.5rem, 4vw, 3rem);
+    grid-template-columns: minmax(250px, 330px) minmax(0, 1fr);
+    gap: 2.25rem;
+  }
+}
+
+@media (max-width: 920px) {
+  .monograph-wrap {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .infobox {
+    position: static;
+    order: -1;
+  }
+  .data-plate {
+    grid-template-columns: 1fr;
+  }
+  .data-plate-chart {
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .footer-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 780px) {
+  .hero {
+    min-height: auto;
+  }
+  .hero-blueprint {
+    width: 100%;
+    height: 205px;
+    bottom: auto;
+    border-right: 0;
+    border-bottom: 1px solid rgba(120, 170, 230, 0.22);
+  }
+  .hero-blueprint [data-map-label] {
+    display: none;
+  }
+  .hero-navy-glow {
+    left: 0;
+    top: 205px;
+  }
+  .hero-stage {
+    grid-template-columns: 1fr;
+    padding: 1.65rem 1.25rem 2rem;
+    gap: 1.35rem;
+    text-align: left;
+  }
+  .hero-portrait-col {
+    justify-content: flex-start;
+  }
+  .hero-portrait-btn {
+    max-width: 228px;
+    padding: 11px 11px 14px;
+  }
+  .nav-chapters {
+    display: none;
+  }
+  .exhibition-grid {
+    grid-template-columns: 1fr;
+  }
+  .plate-card.is-wide .plate-frame {
+    aspect-ratio: 4 / 3;
+  }
+  .ladder-row {
+    grid-template-columns: 76px 1fr;
+    gap: 0.6rem;
+  }
+  .lightbox-nav {
+    top: auto;
+    bottom: 1rem;
+    transform: none;
+  }
+  .lightbox-nav.prev {
+    left: 1.25rem;
+  }
+  .lightbox-nav.next {
+    right: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-brand-text {
+    font-size: 0.74rem;
+    letter-spacing: 0.1em;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+  .hero-fold-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
 </style>
 <link rel="stylesheet" href="/documentary.css">
 <script defer src="/documentary.js"></script>
 </head>
 <body>
+<a class="skip-link" href="#biography">Skip to biography</a>
+
 <!-- Navigation -->
-<nav class="nav">
-  <div class="nav-inner">
-    <a href="#" class="nav-brand" data-i18n="nav_brand">A. R. Atadjanov</a>
-    <div class="nav-links">
-      <a href="#biography" data-i18n="nav_bio">Biography</a>
-      <a href="#gas-industry" data-i18n="nav_gas">Gas Industry</a>
-      <a href="#political" data-i18n="nav_political">Political Career</a>
-      <a href="#international" data-i18n="nav_international">International</a>
-      <a href="#legacy" data-i18n="nav_legacy">Legacy</a>
-      <a href="#photos" data-i18n="nav_photos">Photos</a>
-      <a href="#family" data-i18n="nav_family">Family</a>
-    </div>
+<header class="nav">
+  <nav class="nav-inner" aria-label="Primary navigation">
+    <a href="#" class="nav-brand">
+      <svg class="brand-seal" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.8" style="color:var(--gold)"/>
+        <circle cx="32" cy="32" r="24" fill="none" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.55" style="color:var(--gold)"/>
+        <text x="32" y="42" font-family="'Cormorant Garamond', Georgia, serif" font-size="31" font-weight="600" fill="currentColor" style="color:var(--gold-text)" text-anchor="middle">A</text>
+      </svg>
+      <span class="nav-brand-text" data-i18n="nav_brand">Alikhan Atadjanov</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#documentary" data-i18n="nav_film">Film</a></li>
+      <li><a href="#biography" data-i18n="nav_bio">Biography</a></li>
+      <li><a href="#gas-industry" data-i18n="nav_gas">Gas Industry</a></li>
+      <li><a href="#political" data-i18n="nav_political">Statecraft</a></li>
+      <li><a href="#international" data-i18n="nav_international">Germany</a></li>
+      <li><a href="#photos" data-i18n="nav_photos">Gallery</a></li>
+      <li><a href="#family" data-i18n="nav_family">Family</a></li>
+    </ul>
+
     <div class="nav-controls">
-      <div class="lang-switcher">
-        <button data-lang="en" class="lang-btn active">EN</button>
-        <button data-lang="ru" class="lang-btn">RU</button>
-        <button data-lang="uz" class="lang-btn">UZ</button>
-        <button data-lang="fr" class="lang-btn">FR</button>
-        <button data-lang="es" class="lang-btn">ES</button>
+      <div class="lang-menu-wrap">
+        <button type="button" class="lang-trigger" id="langTrigger" aria-haspopup="true" aria-expanded="false" aria-label="Select language">
+          <span id="langCurrentCode">EN</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="lang-dropdown" id="langDropdown" role="menu">
+          <button type="button" data-lang="en" class="lang-btn active" role="menuitem"><span>English</span><span class="lang-code">EN</span></button>
+          <button type="button" data-lang="ru" class="lang-btn" role="menuitem"><span>Русский</span><span class="lang-code">RU</span></button>
+          <button type="button" data-lang="uz" class="lang-btn" role="menuitem"><span>Oʻzbekcha</span><span class="lang-code">UZ</span></button>
+          <button type="button" data-lang="fr" class="lang-btn" role="menuitem"><span>Français</span><span class="lang-code">FR</span></button>
+          <button type="button" data-lang="es" class="lang-btn" role="menuitem"><span>Español</span><span class="lang-code">ES</span></button>
+        </div>
       </div>
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-        <span class="theme-icon">🌙</span>
+
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+
+      <a href="/film/en/" class="nav-chapters" data-film-chapters-link>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor" stroke="none"/></svg>
+        <span data-i18n="nav_chapters">Chapters</span>
+      </a>
+
+      <button type="button" class="nav-burger" id="navBurger" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
     </div>
-  </div>
-</nav>
+  </nav>
 
-<!-- Hero -->
-<section class="hero">
-  <div class="hero-content">
-    <h1 data-i18n="hero_name">Alikhan Rakhmatovich Atadjanov</h1>
-    <p class="hero-name-ru" data-i18n="hero_name_ru">Алихан Рахматович Атаджанов</p>
-    <p class="hero-dates" data-i18n="hero_dates">1938 — 2023</p>
-    <div class="hero-divider"></div>
-    <p class="hero-titles" data-i18n="hero_titles">Architect of Uzbekistan's Gas Industry · Deputy Prime Minister</p>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <ul class="mobile-drawer-links">
+      <li><a href="#documentary" data-i18n="nav_film">Film</a></li>
+      <li><a href="#biography" data-i18n="nav_bio">Biography</a></li>
+      <li><a href="#gas-industry" data-i18n="nav_gas">Gas Industry</a></li>
+      <li><a href="#political" data-i18n="nav_political">Statecraft</a></li>
+      <li><a href="#international" data-i18n="nav_international">Germany</a></li>
+      <li><a href="#photos" data-i18n="nav_photos">Gallery</a></li>
+      <li><a href="#family" data-i18n="nav_family">Family</a></li>
+      <li><a href="/film/en/" data-film-chapters-link data-i18n="nav_chapters">Chapters</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- Hero: The Pipeline Monograph -->
+<section class="hero" aria-label="Introduction">
+  <div class="hero-blueprint" aria-hidden="true">
+    <svg class="hero-blueprint-svg" viewBox="0 0 460 760" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <pattern id="bpGrid" width="46" height="46" patternUnits="userSpaceOnUse">
+          <path d="M 46 0 L 0 0 0 46" fill="none" stroke="#6CA0DC" stroke-opacity="0.11" stroke-width="0.7"/>
+        </pattern>
+        <linearGradient id="pipeGold" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#E5CA8A" stop-opacity="0.95"/>
+          <stop offset="100%" stop-color="#C5A053" stop-opacity="0.72"/>
+        </linearGradient>
+      </defs>
+      <rect width="460" height="760" fill="url(#bpGrid)"/>
+      <!-- Cartographic latitude / longitude arcs -->
+      <g fill="none" stroke="#85B6EB" stroke-opacity="0.14" stroke-width="0.8">
+        <path d="M -20 130 Q 220 105 480 140"/>
+        <path d="M -20 310 Q 230 285 480 320"/>
+        <path d="M -20 490 Q 230 465 480 500"/>
+        <path d="M -20 660 Q 230 638 480 672"/>
+        <path d="M 92 -10 Q 75 380 112 770"/>
+        <path d="M 248 -10 Q 236 380 264 770"/>
+        <path d="M 392 -10 Q 386 380 408 770"/>
+      </g>
+      <!-- Topographic desert / basin contour lines -->
+      <g fill="none" stroke="#7AAAE0" stroke-opacity="0.18" stroke-width="0.9">
+        <path d="M -15 80 C 65 110, 125 65, 195 115 C 260 160, 220 240, 295 275 C 350 300, 410 260, 470 290"/>
+        <path d="M -15 165 C 55 185, 110 155, 165 215 C 215 270, 190 345, 250 390 C 310 435, 395 405, 470 435"/>
+        <path d="M -15 535 C 75 505, 140 555, 210 595 C 280 635, 360 585, 470 618"/>
+        <path d="M 35 695 C 120 660, 210 705, 315 675 C 385 655, 435 685, 475 675"/>
+      </g>
+      <!-- Bukhara-Urals & Central Asia-Center northern trunk lines -->
+      <g fill="none" stroke="#6FA6E0" stroke-opacity="0.46" stroke-width="1.35" stroke-dasharray="5 4">
+        <path d="M 84 426 C 60 345, 42 250, 24 95 L 12 -10"/>
+        <path d="M 84 426 C 78 315, 98 210, 114 70 L 126 -10"/>
+      </g>
+      <!-- Main Uzbek Trunk Pipeline Network (Gazli -> Bukhara -> Mubarek/Shurtan -> Tashkent) -->
+      <g fill="none" stroke="url(#pipeGold)" stroke-width="1.75" stroke-linecap="round">
+        <!-- Gazli to Bukhara to Tashkent -->
+        <path d="M 84 426 Q 94 468 96 492 Q 186 456 286 392"/>
+        <!-- Bukhara to Mubarek to Shurtan -->
+        <path d="M 96 492 Q 108 548 118 574 Q 144 614 166 642"/>
+        <!-- Shurtan to Syrdarya / Tashkent line -->
+        <path d="M 166 642 Q 238 542 286 392"/>
+        <!-- Eastern spur toward Fergana Valley -->
+        <path d="M 286 392 Q 352 404 420 420" stroke-opacity="0.55" stroke-dasharray="4 4"/>
+      </g>
+      <!-- Compressor & Field Nodes -->
+      <g>
+        <circle cx="84" cy="426" r="4.5" fill="#E5CA8A"/>
+        <circle cx="84" cy="426" r="9.5" fill="none" stroke="#E5CA8A" stroke-opacity="0.42" stroke-width="1"/>
+        <circle cx="96" cy="492" r="3.8" fill="#E5CA8A"/>
+        <circle cx="118" cy="574" r="3.6" fill="#E5CA8A"/>
+        <circle cx="166" cy="642" r="4.2" fill="#E5CA8A"/>
+        <circle cx="166" cy="642" r="8.5" fill="none" stroke="#E5CA8A" stroke-opacity="0.38" stroke-width="1"/>
+        <circle cx="286" cy="392" r="4.5" fill="#8CC0F5"/>
+        <circle cx="286" cy="392" r="9.5" fill="none" stroke="#8CC0F5" stroke-opacity="0.4" stroke-width="1"/>
+      </g>
+      <!-- Blueprint Cartographic Labels (positioned in clear left & bottom blueprint margins) -->
+      <g font-family="'IBM Plex Sans', sans-serif" font-size="10.5" fill="#DCE8F8" fill-opacity="0.9" letter-spacing="0.06em">
+        <text x="68" y="421" text-anchor="end" data-map-label="gazli">GAZLI</text>
+        <text x="84" y="497" text-anchor="end" data-map-label="bukhara">BUKHARA</text>
+        <text x="104" y="579" text-anchor="end" data-map-label="mubarek">MUBAREK</text>
+        <text x="166" y="666" text-anchor="middle" data-map-label="shurtan">SHURTAN</text>
+        <text x="282" y="378" text-anchor="middle" data-map-label="tashkent">TASHKENT</text>
+      </g>
+      <text x="24" y="732" font-family="'IBM Plex Sans', sans-serif" font-size="9.5" fill="#7EAEE0" fill-opacity="0.52" letter-spacing="0.16em">40°08'N · 63°27'E · KYZYLKUM–KASHKADARYA</text>
+    </svg>
+  </div>
+  <div class="hero-navy-glow" aria-hidden="true"></div>
+
+  <div class="hero-stage">
+    <div class="hero-portrait-col">
+      <button type="button" class="hero-portrait-btn" data-lightbox="photos/office-1979-desk.jpg" data-caption-key="photo_cap_2" aria-label="View full archival desk portrait of Alikhan Atadjanov">
+        <div class="hero-portrait-window">
+          <img src="photos/office-1979-desk.jpg" alt="Alikhan Rakhmatovich Atadjanov seated at his office desk, early 1980s">
+        </div>
+        <div class="hero-portrait-plate">
+          <span data-i18n="hero_plate_loc">Soyuzuzbekgazprom, Tashkent</span>
+          <span class="hero-portrait-year" data-i18n="hero_plate_yr">c. 1979–82</span>
+        </div>
+      </button>
+    </div>
+
+    <div class="hero-editorial">
+      <h1 data-i18n="hero_name">Alikhan Rakhmatovich Atadjanov</h1>
+      <p class="hero-name-ru" data-i18n="hero_name_ru">Алихан Рахматович Атаджанов</p>
+      <p class="hero-dates" aria-label="1938 to 2023">
+        <span>1938</span>
+        <span class="hero-dates-rule" aria-hidden="true"></span>
+        <span>2023</span>
+      </p>
+      <p class="hero-titles" data-i18n="hero_titles">Architect of Uzbekistan's Gas Industry · Head of Soyuzuzbekgazprom · Deputy Prime Minister</p>
+
+      <div class="hero-actions">
+        <button type="button" class="hero-watch-btn" data-watch-film="">
+          <span class="hero-play-ring" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="7 5 20 12 7 19 7 5"/></svg>
+          </span>
+          <span>
+            <span data-i18n="hero_watch">Watch the film</span>
+            <span class="hero-watch-meta" data-i18n="hero_watch_dur"> · 22 min</span>
+          </span>
+        </button>
+
+        <a href="#biography" class="hero-read-link">
+          <span data-i18n="hero_read">Read his life</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+
+        <a href="/film/en/" class="hero-chapters-pill" data-film-chapters-link data-i18n="hero_chapters">Chapters &amp; transcript</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right-Edge Chronology Milestone Rail -->
+  <nav class="hero-rail" aria-label="Life milestones">
+    <a href="#biography" title="1938 · Born in Tashkent">1938</a>
+    <a href="#biography" title="1960 · Central Asian Polytechnic Institute">1960</a>
+    <a href="#gas-industry" title="1970 · Main Directorate for Gasification">1970</a>
+    <a href="#gas-industry" title="1979 · Head of Soyuzuzbekgazprom">1979</a>
+    <a href="#political" title="1988 · Deputy Chairman, Council of Ministers">1988</a>
+    <a href="#political" title="1989 · Gosplan & Kashkadarya First Secretary">1989</a>
+    <a href="#political" title="1991 · Deputy Prime Minister & Minister of Labour">1991</a>
+    <a href="#legacy" title="2023 · Legacy">2023</a>
+  </nav>
+
+  <!-- Fold Bridge into Embedded Documentary -->
+  <div class="hero-fold-bar">
+    <div class="hero-fold-inner">
+      <span class="hero-fold-title"><span data-i18n="fold_label">Embedded Documentary</span> · <strong data-i18n="fold_film">The Blue Fuel</strong></span>
+      <div class="hero-fold-editions">
+        <button type="button" class="hero-fold-btn" data-watch-film="en">English · 22 min</button>
+        <span class="hero-fold-sep" aria-hidden="true">/</span>
+        <button type="button" class="hero-fold-btn" data-watch-film="ru" lang="ru">Русский · 24 мин</button>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- Documentary -->
-<section class="documentary" id="documentary" aria-labelledby="documentaryTitle">
-  <div class="documentary-heading">
-    <div>
-      <p class="documentary-kicker" data-documentary-label="kicker">The documentary</p>
-      <h2 id="documentaryTitle" data-documentary-label="title">Blue Fuel</h2>
-      <p class="documentary-intro" data-documentary-label="intro">The life and work of Alikhan Rakhmatovich Atadjanov, told through family photographs, archival documents and the history of Uzbekistan’s gas industry.</p>
+<!-- Documentary Screening Room -->
+<section class="documentary-band" id="documentary" aria-labelledby="documentaryTitle">
+  <div class="documentary">
+    <div class="documentary-heading">
+      <div class="documentary-title-wrap">
+        <h2 id="documentaryTitle" data-documentary-label="title">The Blue Fuel</h2>
+        <p class="documentary-intro" data-documentary-label="intro">The life and work of Alikhan Rakhmatovich Atadjanov, told through family photographs, archival documents and the history of Uzbekistan’s gas industry.</p>
+      </div>
+      <div class="documentary-editions" role="group" aria-label="Film language" data-documentary-editions>
+        <button type="button" data-film-lang="en" aria-pressed="true" lang="en">English · 22 min</button>
+        <button type="button" data-film-lang="ru" aria-pressed="false" lang="ru">Русский · 24 мин</button>
+      </div>
     </div>
-    <div class="documentary-editions" role="group" aria-label="Film language" data-documentary-editions>
-      <button type="button" data-film-lang="en" aria-pressed="true" lang="en">English</button>
-      <button type="button" data-film-lang="ru" aria-pressed="false" lang="ru">Русский</button>
+
+    <div class="documentary-screen">
+      <video controls playsinline preload="metadata" width="1920" height="1080"
+        src="https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/6add1a71-d437-43c5-b408-7859727c3ea9.mp4"
+        poster="/posters/blue-fuel-en.jpg" lang="en" aria-label="The Blue Fuel — English documentary">
+        Your browser does not support this video player. Open the film using the link below.
+      </video>
     </div>
-  </div>
-  <div class="documentary-screen">
-    <video controls playsinline preload="metadata" width="1920" height="1080"
-      src="https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/50c4b9ff-a54f-467c-81ee-fd42f9287060.mp4"
-      poster="/posters/blue-fuel-en.jpg" lang="en" aria-label="The Blue Fuel — English documentary">
-      Your browser does not support this video player. Open the film using the link below.
-    </video>
-  </div>
-  <div class="documentary-caption">
-    <div>
-      <p data-documentary-selected aria-live="polite">English narration · 22 min · Full documentary</p>
-      <p class="documentary-credits" data-documentary-label="credit">A documentary film by Alida &amp; Sardor Umarov.</p>
+
+    <div class="documentary-meta-bar">
+      <div class="documentary-caption">
+        <p class="documentary-selected" data-documentary-selected aria-live="polite">English narration · 22 min · Full documentary</p>
+        <p class="documentary-credits" data-documentary-label="credit">A documentary film by Alida &amp; Sardor Umarov.</p>
+      </div>
+
+      <div class="documentary-actions">
+        <a class="documentary-page-btn" data-documentary-page href="/film/en/" hreflang="en">
+          <span data-documentary-label="openPage">Chapters &amp; synchronized transcript</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+        </a>
+        <button type="button" class="documentary-copy-btn" data-documentary-copy>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+          <span data-documentary-copy-label>Copy shareable link</span>
+        </button>
+        <a class="documentary-direct" data-documentary-direct
+          href="https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/6add1a71-d437-43c5-b408-7859727c3ea9.mp4"
+          target="_blank" rel="noopener" hreflang="en">Direct video file (EN) ↗</a>
+      </div>
     </div>
-    <a class="documentary-direct" data-documentary-direct
-      href="https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/50c4b9ff-a54f-467c-81ee-fd42f9287060.mp4"
-      target="_blank" rel="noopener" hreflang="en">Direct video file (EN) ↗</a>
+    <p class="documentary-status" data-documentary-status role="status"></p>
   </div>
-  <div class="documentary-actions">
-    <a class="documentary-page-btn" data-documentary-page href="/film/en/" hreflang="en">
-      <span data-documentary-label="openPage">Chapters &amp; synchronized transcript</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-    </a>
-    <button type="button" class="documentary-copy-btn" data-documentary-copy>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-      <span data-documentary-copy-label>Copy shareable link</span>
-    </button>
-  </div>
-  <p class="documentary-status" data-documentary-status role="status"></p>
 </section>
 
-<!-- Main Content -->
-<div class="main-content">
+<!-- Archival Monograph Reading Room -->
+<main class="monograph-wrap">
   <article class="article">
 
     <!-- Biography -->
     <section class="section" id="biography">
-      <h2 data-i18n="bio_title">From Gas Engineer to Deputy Prime Minister</h2>
-      <p data-i18n="bio_p1">Alikhan Rakhmatovich Atadjanov was born on 29 September 1938 in Tashkent, Uzbek SSR. In 1960, he graduated from the Central Asian Polytechnic Institute and began his career as a master at Tadzhikvzryvprom in Dushanbe. It was the start of a trajectory that would take him from the workshop floor to the highest corridors of Soviet and Uzbek power — a journey defined by gas, governance, and an unwavering commitment to building infrastructure that would outlast any political era.</p>
-      <p data-i18n="bio_p2">Rising steadily through the ranks of Tashgaz and Uzbekgaz, Atadjanov became the head of Soyuzubekgazprom — the All-Union Industrial Association responsible for managing every Soviet gas operation in Uzbekistan. His mastery of both the technical and administrative dimensions of the gas industry propelled him into politics: he served as Deputy Chairman of the Council of Ministers, Chairman of Gosplan, and succeeded Islam Karimov himself as First Secretary of Kashkadarya Oblast. From 1991 to 1995, he served as Deputy Prime Minister and Minister of Labour of independent Uzbekistan.</p>
-      <p data-i18n="bio_p3">Over a career spanning more than three decades in government, Atadjanov held positions in gasification, regional leadership and the government of Uzbekistan. According to his family, he later worked in Berlin on behalf of Gazprom. He passed away on 20 April 2023 at the age of 84.</p>
+      <div class="section-head">
+        <h2 data-i18n="bio_title">Life and Career</h2>
+        <span class="section-span">1938–2023</span>
+      </div>
+      <p data-i18n="bio_p1">Alikhan Rakhmatovich Atadjanov was born on September 29, 1938 in Tashkent, Uzbek SSR. After graduating from the Central Asian Polytechnic Institute in 1960 with an engineering degree, he began his career as an engineer at Tashgaz, quickly rising through the ranks of Uzbekistan's nascent gas industry. He joined the Communist Party of the Soviet Union in 1963, a step that would open the door to decades of public service at the highest levels of government.</p>
+      <p data-i18n="bio_p2">Throughout the 1960s, Atadjanov gained deep expertise in gas infrastructure and distribution, advancing from Tashgaz to leadership roles within Uzbekgaz. In 1975 he completed the Higher Party School under the CPSU Central Committee by correspondence, and in 1983 he defended his dissertation to earn the degree of Candidate of Economic Sciences — a testament to his commitment to combining practical industry knowledge with rigorous academic study.</p>
+      <p data-i18n="bio_p3">Over a career spanning more than three decades in government, Atadjanov held a remarkable range of positions — from heading the republic's gasification efforts to serving as Deputy Prime Minister and First Secretary of one of Uzbekistan's most important regions. He passed away on April 20, 2023, at the age of 84 — his contributions far outlasting the headlines that never came.</p>
+
+      <div class="career-ladder">
+        <div class="career-ladder-head">
+          <h3 data-i18n="ladder_title">Three Decades of Public Service</h3>
+          <span class="career-ladder-axis">1960 — 1995</span>
+        </div>
+        <div class="ladder-rows">
+          <div class="ladder-row">
+            <span class="ladder-years">1960–1967</span>
+            <div class="ladder-track"><span class="ladder-bar" style="left:0%;width:21%"></span><span class="ladder-label" data-i18n="lad_1">Tadzhikvzryvprom, Tashgaz, Uzbekgaz, Uzgaznadzor &amp; Tashpromkommungaz</span></div>
+          </div>
+          <div class="ladder-row">
+            <span class="ladder-years">1970–1978</span>
+            <div class="ladder-track"><span class="ladder-bar" style="left:28%;width:24%"></span><span class="ladder-label" data-i18n="lad_2">Head, Main Directorate for Gasification of the Uzbek SSR</span></div>
+          </div>
+          <div class="ladder-row">
+            <span class="ladder-years">1978–1979</span>
+            <div class="ladder-track"><span class="ladder-bar" style="left:51%;width:6%"></span><span class="ladder-label" data-i18n="lad_3">Chairman, State Committee for Gas Supply</span></div>
+          </div>
+          <div class="ladder-row">
+            <span class="ladder-years">1979–1988</span>
+            <div class="ladder-track"><span class="ladder-bar" style="left:54%;width:27%"></span><span class="ladder-label" data-i18n="lad_4">Head of Soyuzuzbekgazprom — All-Union Gas Association</span></div>
+          </div>
+          <div class="ladder-row">
+            <span class="ladder-years">1988–1989</span>
+            <div class="ladder-track"><span class="ladder-bar" style="left:80%;width:7%"></span><span class="ladder-label" data-i18n="lad_5">Deputy Chairman, Council of Ministers · Chairman of Gosplan</span></div>
+          </div>
+          <div class="ladder-row">
+            <span class="ladder-years">1989–1991</span>
+            <div class="ladder-track"><span class="ladder-bar" style="left:83%;width:7%"></span><span class="ladder-label" data-i18n="lad_6">First Secretary, Kashkadarya Oblast (succeeded Islam Karimov)</span></div>
+          </div>
+          <div class="ladder-row">
+            <span class="ladder-years">1991–1995</span>
+            <div class="ladder-track"><span class="ladder-bar" style="left:88%;width:12%"></span><span class="ladder-label" data-i18n="lad_7">Deputy Prime Minister &amp; Minister of Labour of Independent Uzbekistan</span></div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- Gas Industry -->
     <section class="section" id="gas-industry">
-      <h2 data-i18n="gas_title">Building Uzbekistan's Gas Infrastructure</h2>
-      <p data-i18n="gas_p1">Atadjanov's career in the gas industry was a three-decade ascent through every level of Uzbekistan's energy infrastructure. After his start at Tadzhikvzryvprom, he moved to Tashgaz as an engineer, then rose through Uzbekgaz and Uzgaznadzor — the gas safety inspectorate — gaining intimate knowledge of the republic's sprawling pipeline network. He served at Tashpromkommungaz before being appointed to lead the Main Directorate for Gasification of the Uzbek SSR in 1970.</p>
-      <p data-i18n="gas_p2">In 1978, the directorate was elevated to a State Committee, reflecting the growing strategic importance of gas in Soviet Central Asia. Then, in 1979, Atadjanov was appointed Head of Soyuzubekgazprom — the All-Union Industrial Association that managed all Soviet gas operations within Uzbekistan. This was the apex of the republic's gas hierarchy: every well, every pipeline, every compressor station fell under his authority. For over a decade, he was the single most important figure in Uzbek gas.</p>
-      <div class="stats-grid">
-        <div class="stat-card">
-          <span class="stat-number" data-i18n="stat_years">30+</span>
-          <span class="stat-label" data-i18n="stat_years_label">years building gas infrastructure</span>
+      <div class="section-head">
+        <h2 data-i18n="gas_title">Pioneer of Uzbek Gas Infrastructure</h2>
+        <span class="section-span">1960–1988</span>
+      </div>
+      <p data-i18n="gas_p1">Atadjanov's most consequential work began in 1970 when he was appointed Head of the Main Directorate for Gasification under the Council of Ministers of the Uzbek SSR. In this role, he oversaw the massive expansion of natural gas pipelines and distribution networks across the republic, bringing gas service to millions of households and fueling industrial growth throughout Uzbekistan.</p>
+      <p data-i18n="gas_p2">In 1978 he became Chairman of the State Committee for Gas Supply, and just a year later, in 1979, he was named Head of Soyuzubekgazprom — the all-union association responsible for Uzbekistan's entire gas production and distribution system. Under his leadership, Uzbekistan became one of the Soviet Union's most important gas-producing republics, with output and infrastructure expanding dramatically throughout the 1980s.</p>
+      <p data-i18n="gas_p3">His nearly two decades at the helm of Uzbekistan's gas sector left an enduring mark. The pipelines, processing facilities, and distribution networks built under his watch formed the backbone of the country's energy infrastructure — much of which remains in use to this day.</p>
+
+      <!-- Real Archival Data Plate -->
+      <div class="data-plate">
+        <div class="data-plate-chart">
+          <div class="data-plate-title" data-i18n="chart_title">Uzbek SSR Natural Gas Output</div>
+          <p class="data-plate-sub" data-i18n="chart_sub">Billion cubic metres per year · 1960–1975</p>
+          <svg class="gas-chart-svg" viewBox="0 0 360 198" role="img" aria-label="Uzbek SSR natural gas output rising from 0.45 billion cubic meters in 1960 to 16.5 in 1965, 32.1 in 1970, and 37.2 in 1975">
+            <!-- Horizontal gridlines (0, 10, 20, 30, 40 bn m3) -->
+            <g stroke="var(--chart-grid)" stroke-width="1">
+              <line x1="34" y1="164" x2="346" y2="164"/>
+              <line x1="34" y1="128" x2="346" y2="128"/>
+              <line x1="34" y1="92" x2="346" y2="92"/>
+              <line x1="34" y1="56" x2="346" y2="56"/>
+              <line x1="34" y1="20" x2="346" y2="20"/>
+            </g>
+            <!-- Y axis labels -->
+            <g font-family="'IBM Plex Sans', sans-serif" font-size="10.5" fill="var(--text-muted)" text-anchor="end">
+              <text x="26" y="168">0</text>
+              <text x="26" y="132">10</text>
+              <text x="26" y="96">20</text>
+              <text x="26" y="60">30</text>
+              <text x="26" y="24">40</text>
+            </g>
+            <!-- Bars: scale = 3.6px per bn m3, baseline y=164 -->
+            <!-- 1960: 0.45 -> 3px visible minimum -->
+            <rect x="64" y="160" width="44" height="4" rx="2" fill="var(--chart-bar)"/>
+            <!-- 1965: 16.5 -> 59.4px -->
+            <rect x="136" y="104.6" width="44" height="59.4" rx="2" fill="var(--chart-bar)"/>
+            <!-- 1970: 32.1 -> 115.6px -->
+            <rect x="208" y="48.4" width="44" height="115.6" rx="2" fill="var(--chart-bar)"/>
+            <!-- 1975: 37.2 -> 133.9px -->
+            <rect x="280" y="30.1" width="44" height="133.9" rx="2" fill="var(--chart-bar-peak)"/>
+            <!-- Value labels -->
+            <g font-family="'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="600" fill="var(--text-heading)" text-anchor="middle">
+              <text x="86" y="152">0.45</text>
+              <text x="158" y="97">16.5</text>
+              <text x="230" y="41">32.1</text>
+              <text x="302" y="22" fill="var(--gold-text)">37.2</text>
+            </g>
+            <!-- Year labels -->
+            <g font-family="'IBM Plex Sans', sans-serif" font-size="11" fill="var(--text-muted)" text-anchor="middle">
+              <text x="86" y="184">1960</text>
+              <text x="158" y="184">1965</text>
+              <text x="230" y="184">1970</text>
+              <text x="302" y="184">1975</text>
+            </g>
+          </svg>
+          <p class="data-plate-source" data-i18n="chart_src">Source: Narkhoz SSSR (1965, 1970, 1975 official statistical yearbooks).</p>
         </div>
-        <div class="stat-card">
-          <span class="stat-number" data-i18n="stat_role">#1</span>
-          <span class="stat-label" data-i18n="stat_role_label">head of all Soviet gas operations in Uzbekistan</span>
+
+        <div class="data-plate-ledger">
+          <div>
+            <div class="data-plate-title" data-i18n="reach_title">Republic Reach by 1982</div>
+            <p class="data-plate-sub" data-i18n="reach_sub">Documented scale under Soyuzuzbekgazprom</p>
+            <ul class="ledger-list">
+              <li class="ledger-item">
+                <span class="ledger-val">2.5M</span>
+                <span class="ledger-desc" data-i18n="reach_homes">Homes heated by gas</span>
+              </li>
+              <li class="ledger-item">
+                <span class="ledger-val">20,000+ km</span>
+                <span class="ledger-desc" data-i18n="reach_pipe">Distribution &amp; trunk pipelines</span>
+              </li>
+              <li class="ledger-item">
+                <span class="ledger-val">80+</span>
+                <span class="ledger-desc" data-i18n="reach_cities">Cities &amp; towns connected</span>
+              </li>
+              <li class="ledger-item">
+                <span class="ledger-val">134</span>
+                <span class="ledger-desc" data-i18n="reach_districts">District centers served</span>
+              </li>
+              <li class="ledger-item">
+                <span class="ledger-val">1,480</span>
+                <span class="ledger-desc" data-i18n="reach_farms">State &amp; collective farms</span>
+              </li>
+            </ul>
+          </div>
+          <p class="data-plate-source" data-i18n="reach_src">Source: A. R. Atadjanov interview, Ekonomika i zhizn', Dec. 1982 (JPRS 83870).</p>
         </div>
       </div>
     </section>
 
     <!-- Political Career -->
     <section class="section" id="political">
-      <h2 data-i18n="political_title">Political Career</h2>
-      <p data-i18n="political_p1">Atadjanov's transition from industry to politics was a natural extension of his authority over one of the republic's most critical sectors. In 1988, he was appointed Deputy Chairman of the Council of Ministers of the Uzbek SSR — effectively Deputy Prime Minister. The following year, he simultaneously took on the role of Chairman of Gosplan, the state planning committee, giving him oversight of the entire Uzbek economy.</p>
-      <p data-i18n="political_p2">He then served as First Secretary of Kashkadarya Oblast — notably succeeding Islam Karimov in this position — and as Chairman of the regional council of people's deputies. After Uzbekistan's independence in 1991, he continued at the highest levels of government as Deputy Prime Minister and Minister of Labour, serving until 1995.</p>
-      <p data-i18n="political_p3">Throughout his career, Atadjanov held significant positions within the Communist Party and Soviet legislative bodies. He was elected deputy of the Supreme Soviet of the Uzbek SSR in both the 10th and 11th convocations, served as a People's Deputy of the USSR, and was a member of the Central Control Commission of the CPSU — the party's internal oversight body.</p>
+      <div class="section-head">
+        <h2 data-i18n="political_title">At the Heights of Power</h2>
+        <span class="section-span">1988–1995</span>
+      </div>
+      <p data-i18n="political_p1">In 1988, Atadjanov was elevated to Deputy Prime Minister of the Uzbek SSR, and in 1989 he briefly served as Chairman of Gosplan — the State Planning Committee responsible for the republic's entire economy. These appointments reflected the deep trust placed in him by the Soviet leadership and his reputation as a capable administrator who could manage complex, large-scale systems.</p>
+      <p data-i18n="political_p2">Later in 1989, he was appointed First Secretary of the Kashkadarya Regional Committee of the Communist Party, directly succeeding Islam Karimov, who had moved on to lead the republic. Kashkadarya was a strategically vital region — home to major gas fields and a large population — and Atadjanov's appointment there underscored his stature within the party hierarchy.</p>
+      <p data-i18n="political_p3">Following Uzbekistan's independence in 1991, Atadjanov served as Deputy Prime Minister and simultaneously as Minister of Labour from 1991 to 1995. In this dual role, he navigated the turbulent transition from a planned to a market economy, working to maintain social stability during a period of profound upheaval. He was eventually removed from his positions, reportedly due to what was characterized as a "pro-Russian position."</p>
     </section>
 
-    <!-- International -->
+    <!-- International / Germany -->
     <section class="section" id="international">
-      <h2 data-i18n="intl_title">Germany · Gas and industrial cooperation</h2>
+      <div class="section-head">
+        <h2 data-i18n="intl_title">Germany · Gas and industrial cooperation</h2>
+        <span class="section-span">1990s</span>
+      </div>
       <p data-i18n="intl_p1">According to his family’s recollections, Alikhan Atadjanov worked in Berlin on behalf of Gazprom during the 1990s. This chapter of his life is presented as a family account, alongside contemporary records of German–Russian industrial cooperation.</p>
       <p data-i18n="intl_p2">Daimler-Benz’s 1992 annual report describes a joint venture between Gazprom and debis International Trading, agreed in 1991 and expanded the following year. Its 1995 report records investment programmes by the DITGAS trading company to expand and modernise industrial enterprises in Russia. In an April 1999 interview in Za Rulem, DaimlerChrysler’s chief representative in Russia, Andreas Meyer-Landrut, identified DITGAS as Gazprom’s partner in technological equipment for gas transportation. These sources document the company’s activities; they do not establish Atadjanov’s exact position or responsibility for a particular pipeline route.</p>
-      <p class="international-sources" data-i18n="intl_sources">Contemporary sources: <a href="https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1992.pdf#page=40" target="_blank" rel="noopener">Daimler-Benz 1992</a> · <a href="https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1995.pdf#page=32" target="_blank" rel="noopener">Daimler-Benz 1995</a> · <a href="https://www.zr.ru/archive/zr/1999/04/partniery" target="_blank" rel="noopener">За рулём, April 1999, p. 60</a>.</p>
+      <p data-i18n="intl_p3">Family memory preserves this German chapter of his life; contemporary corporate records illuminate its wider industrial setting.</p>
+      <div class="sources-strip" data-i18n="intl_sources">Contemporary sources: <a href="https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1992.pdf#page=40" target="_blank" rel="noopener">Daimler-Benz 1992</a> · <a href="https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1995.pdf#page=32" target="_blank" rel="noopener">Daimler-Benz 1995</a> · <a href="https://www.zr.ru/archive/zr/1999/04/partniery" target="_blank" rel="noopener">За рулём, April 1999, p. 60</a>.</div>
     </section>
 
     <!-- Legacy -->
     <section class="section" id="legacy">
-      <h2 data-i18n="legacy_title">Legacy</h2>
-      <p data-i18n="legacy_p1">Alikhan Rakhmatovich Atadjanov died on 20 April 2023, at the age of 84. His passing received little public attention — yet the infrastructure he built, the institutions he shaped, and the decisions he made continue to serve millions across Uzbekistan. The men who laid the physical foundations of a modern nation deserve to be remembered.</p>
-      <p data-i18n="legacy_p2">Removed from power for his "cautious pro-Russian position" during the early years of independence, Atadjanov never sought the spotlight in his later years. Yet the infrastructure he built — the pipelines, the gasification networks, the institutional frameworks — continues to serve millions of people across Uzbekistan to this day. His legacy is not in monuments or memorials, but in the invisible flow of energy that powers homes, factories, and cities.</p>
-      <div class="highlight-box">
-        <p data-i18n="legacy_quote">"He left quietly — as quietly as gas flows through the pipelines he built."</p>
+      <div class="section-head">
+        <h2 data-i18n="legacy_title">A Life of Quiet Service</h2>
+        <span class="section-span">2023</span>
       </div>
+      <p data-i18n="legacy_p1">Alikhan Atadjanov passed away on April 20, 2023 at the age of 84. His passing received little public attention — yet the infrastructure he built, the institutions he shaped, and the decisions he made continue to serve millions across Uzbekistan. The men who laid the physical foundations of a modern nation deserve to be remembered.</p>
+      <p data-i18n="legacy_p2">His trajectory — from engineer to Deputy Prime Minister, from regional party leader to international energy diplomat — traces the arc of an entire era. He was a product of the Soviet system who successfully navigated the transition to independence, and then to the global stage. Few figures in Uzbek history can claim such a breadth of experience across industry, government, and international affairs.</p>
+      <blockquote class="monograph-quote">
+        <span class="quote-glyph" aria-hidden="true">“</span>
+        <p data-i18n="legacy_quote">He built the pipelines that warmed a nation, led through times of change, and served quietly until the very end.</p>
+      </blockquote>
     </section>
 
-    <!-- Photos -->
+    <!-- Archival Photograph Exhibition -->
     <section class="section" id="photos">
-      <h2 data-i18n="photos_title">Photo Gallery</h2>
-      <p data-i18n="photos_intro">Moments from the life and career of Alikhan Atadjanov.</p>
-      <div class="gallery-grid">
-        <div class="gallery-item" data-lightbox="photos/chernomyrdin-atadjanov-1985.jpg">
-          <img src="photos/chernomyrdin-atadjanov-1985.jpg" alt="Atadjanov with Viktor Chernomyrdin at a gas industry leadership event, c. 1985–1989" loading="lazy">
-          <div class="gallery-caption" data-i18n="photo_cap_3">With Viktor Chernomyrdin, USSR Minister of Gas Industry, at an official gas industry leadership event, c. 1985–1989. From the personal archive of V. S. Chernomyrdin.</div>
-        </div>
-        <div class="gallery-item portrait" data-lightbox="photos/windsor-castle-1985.jpg">
-          <img src="photos/windsor-castle-1985.jpg" alt="Three Soviet gas industry leaders at Windsor Castle, c. 1985–1986" loading="lazy">
-          <div class="gallery-caption" data-i18n="photo_cap_6">With Vasily Dinkov and Khadzhak Drampyan at the World Gas Industry Congress, Windsor Castle, England, c. 1985–1986. Left to right: Dinkov (Lithuania), Drampyan (Armenia), Atadjanov (Uzbekistan).</div>
-        </div>
-        <div class="gallery-item" data-lightbox="photos/rashidov-atadjanov-field.jpg">
-          <img src="photos/rashidov-atadjanov-field.jpg" alt="With Sharaf Rashidov at a field site" loading="lazy">
-          <div class="gallery-caption" data-i18n="photo_cap_4">With Sharaf Rashidov, First Secretary of the Communist Party of Uzbekistan (center, in hat), at a field inspection. Atadjanov is on the far right.</div>
-        </div>
-        <div class="gallery-item portrait" data-lightbox="photos/young-atadjanov-gas-equipment.jpg">
-          <img src="photos/young-atadjanov-gas-equipment.jpg" alt="Young Atadjanov inspecting gas equipment" loading="lazy">
-          <div class="gallery-caption" data-i18n="photo_cap_5">A young Alikhan Atadjanov at the Conference on the Use of Gas in the National Economy. Saratov, April 1, 1964.</div>
-        </div>
-        <div class="gallery-item" data-lightbox="photos/office-1979-map.jpg">
-          <img src="photos/office-1979-map.jpg" alt="Atadjanov in his office, 1979" loading="lazy">
-          <div class="gallery-caption" data-i18n="photo_cap_1">In his office as Head of Soyuzubekgazprom, 1979. The gas pipeline map of Uzbekistan on the wall behind him.</div>
-        </div>
-        <div class="gallery-item" data-lightbox="photos/office-1979-desk.jpg">
-          <img src="photos/office-1979-desk.jpg" alt="Atadjanov at his desk, early 1980s" loading="lazy">
-          <div class="gallery-caption" data-i18n="photo_cap_2">In his office, early 1980s</div>
-        </div>
+      <div class="section-head">
+        <h2 data-i18n="photos_title">Photo Gallery</h2>
+        <span class="section-span">1964–1989</span>
+      </div>
+      <p class="photos-intro" data-i18n="photos_intro">Moments from the life and career of Alikhan Atadjanov.</p>
+
+      <div class="exhibition-grid">
+        <button type="button" class="plate-card is-wide" data-lightbox="photos/office-1979-map.jpg" data-caption-key="photo_cap_1">
+          <div class="plate-mat">
+            <div class="plate-frame">
+              <img src="photos/office-1979-map.jpg" alt="Alikhan Atadjanov in his office as Head of Soyuzuzbekgazprom with the Uzbekistan gas pipeline map behind him, 1979" loading="lazy">
+            </div>
+          </div>
+          <div class="plate-placard">
+            <span class="plate-meta">Plate I · c. 1979</span>
+            <span class="plate-caption" data-i18n="photo_cap_1">In his office as Head of Soyuzuzbekgazprom, 1979. The gas pipeline map of Uzbekistan on the wall behind him.</span>
+          </div>
+        </button>
+
+        <button type="button" class="plate-card" data-lightbox="photos/chernomyrdin-atadjanov-1985.jpg" data-caption-key="photo_cap_3">
+          <div class="plate-mat">
+            <div class="plate-frame pos-top">
+              <img src="photos/chernomyrdin-atadjanov-1985.jpg" alt="Atadjanov with Viktor Chernomyrdin at a gas industry leadership event, c. 1985–1989" loading="lazy">
+            </div>
+          </div>
+          <div class="plate-placard">
+            <span class="plate-meta">Plate II · c. 1985–1989</span>
+            <span class="plate-caption" data-i18n="photo_cap_3">With Viktor Chernomyrdin, USSR Minister of Gas Industry, at an official gas industry leadership event, c. 1985–1989. From the personal archive of V. S. Chernomyrdin.</span>
+          </div>
+        </button>
+
+        <button type="button" class="plate-card" data-lightbox="photos/rashidov-atadjanov-field.jpg" data-caption-key="photo_cap_4">
+          <div class="plate-mat">
+            <div class="plate-frame pos-top">
+              <img src="photos/rashidov-atadjanov-field.jpg" alt="With Sharaf Rashidov at a field inspection" loading="lazy">
+            </div>
+          </div>
+          <div class="plate-placard">
+            <span class="plate-meta">Plate III · Field Inspection</span>
+            <span class="plate-caption" data-i18n="photo_cap_4">With Sharaf Rashidov, First Secretary of the Communist Party of Uzbekistan (center, in hat), at a field inspection. Atadjanov is on the far right.</span>
+          </div>
+        </button>
+
+        <button type="button" class="plate-card is-portrait" data-lightbox="photos/windsor-castle-1985.jpg" data-caption-key="photo_cap_6">
+          <div class="plate-mat">
+            <div class="plate-frame pos-top">
+              <img src="photos/windsor-castle-1985.jpg" alt="Three Soviet gas industry leaders at Windsor Castle, c. 1985–1986" loading="lazy">
+            </div>
+          </div>
+          <div class="plate-placard">
+            <span class="plate-meta">Plate IV · c. 1985–1986</span>
+            <span class="plate-caption" data-i18n="photo_cap_6">With Vasily Dinkov and Khadzhak Drampyan at the World Gas Industry Congress, Windsor Castle, England, c. 1985–1986. Left to right: Dinkov (Lithuania), Drampyan (Armenia), Atadjanov (Uzbekistan).</span>
+          </div>
+        </button>
+
+        <button type="button" class="plate-card is-portrait" data-lightbox="photos/young-atadjanov-gas-equipment.jpg" data-caption-key="photo_cap_5">
+          <div class="plate-mat">
+            <div class="plate-frame pos-top">
+              <img src="photos/young-atadjanov-gas-equipment.jpg" alt="Young Atadjanov inspecting gas equipment in Saratov, April 1, 1964" loading="lazy">
+            </div>
+          </div>
+          <div class="plate-placard">
+            <span class="plate-meta">Plate V · April 1, 1964</span>
+            <span class="plate-caption" data-i18n="photo_cap_5">A young Alikhan Atadjanov at the Conference on the Use of Gas in the National Economy. Saratov, April 1, 1964.</span>
+          </div>
+        </button>
+
+        <button type="button" class="plate-card is-wide" data-lightbox="photos/office-1979-desk.jpg" data-caption-key="photo_cap_2">
+          <div class="plate-mat">
+            <div class="plate-frame">
+              <img src="photos/office-1979-desk.jpg" alt="Atadjanov at his desk, early 1980s" loading="lazy">
+            </div>
+          </div>
+          <div class="plate-placard">
+            <span class="plate-meta">Plate VI · Early 1980s</span>
+            <span class="plate-caption" data-i18n="photo_cap_2">In his office, early 1980s. Atadjanov family archive.</span>
+          </div>
+        </button>
       </div>
     </section>
 
     <!-- Family -->
     <section class="section" id="family">
-      <h2 data-i18n="family_title">Family</h2>
+      <div class="section-head">
+        <h2 data-i18n="family_title">Family &amp; Personal Life</h2>
+      </div>
       <p data-i18n="family_p1">Alikhan Rakhmatovich shared his life with his wife, Matlyuba Khaidarovna Karaeva, who stood beside him through decades of service — from the gas fields of Uzbekistan to the halls of government and the capitals of Europe. Together they built not only a career but a family rooted in the values of education, integrity, and quiet dedication.</p>
       <p data-i18n="family_p2">Their beloved daughter, Umida Atadjanova, carried forward her parents' spirit of purpose and warmth. Through Umida, the Atadjanov legacy grew into a new generation: three grandchildren — Alida, Yasmin, and Amirzod — each forging their own paths while carrying the family name with pride.</p>
       <p data-i18n="family_p3">Alida, married to Sardor Umarov, unites the Atadjanov heritage with the Umarov family — whose own roots run deep through Uzbek scholarship and public life. Their daughter Aliana, Alikhan Rakhmatovich's great-granddaughter, inherits a rich legacy from both sides: statesmen, scientists, and builders who shaped modern Uzbekistan. Yasmin, married to Diyor Mustafaev, continues the family tradition of building bridges across cultures and communities.</p>
@@ -354,24 +2266,30 @@ footer .footer-links{margin-top:.8rem;display:flex;justify-content:center;gap:1.
 
   </article>
 
-  <!-- Infobox -->
-  <aside class="infobox">
+  <!-- Sticky Archival Dossier (Infobox) -->
+  <aside class="infobox" aria-label="Biographical dossier">
     <div class="infobox-header">
-      <h3 data-i18n="ib_name">Alikhan R. Atadjanov</h3>
+      <svg class="infobox-crest" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.6" style="color:var(--gold)"/>
+        <circle cx="32" cy="32" r="23.5" fill="none" stroke="currentColor" stroke-width="0.85" stroke-opacity="0.55" style="color:var(--gold)"/>
+        <text x="32" y="42" font-family="'Cormorant Garamond', Georgia, serif" font-size="30" font-weight="600" fill="currentColor" style="color:var(--gold-text)" text-anchor="middle">A</text>
+      </svg>
+      <h3 data-i18n="ib_name">Alikhan Atadjanov</h3>
       <p class="infobox-name-ru" data-i18n="ib_name_ru">Алихан Рахматович Атаджанов</p>
     </div>
+
     <table class="infobox-table">
       <tr>
         <th data-i18n="ib_born">Born</th>
-        <td data-i18n="ib_born_v">29 September 1938<br>Tashkent, Uzbek SSR</td>
+        <td data-i18n="ib_born_v">September 29, 1938, Tashkent, Uzbek SSR</td>
       </tr>
       <tr>
         <th data-i18n="ib_died">Died</th>
-        <td data-i18n="ib_died_v">20 April 2023 (aged 84)</td>
+        <td data-i18n="ib_died_v">April 20, 2023 (aged 84)</td>
       </tr>
       <tr>
         <th data-i18n="ib_nationality">Nationality</th>
-        <td data-i18n="ib_nationality_v">Uzbek</td>
+        <td data-i18n="ib_nationality_v">Uzbek SSR → Uzbekistan</td>
       </tr>
       <tr>
         <th data-i18n="ib_party">Party</th>
@@ -379,107 +2297,183 @@ footer .footer-links{margin-top:.8rem;display:flex;justify-content:center;gap:1.
       </tr>
       <tr>
         <th data-i18n="ib_education">Education</th>
-        <td data-i18n="ib_education_v">Central Asian Polytechnic Institute (1960)<br>Higher Party School (1975)</td>
+        <td data-i18n="ib_education_v">Central Asian Polytechnic Institute (1960); Higher Party School under CPSU CC (1975, correspondence)</td>
       </tr>
       <tr>
-        <th data-i18n="ib_degree">Academic degree</th>
+        <th data-i18n="ib_degree">Academic Degree</th>
         <td data-i18n="ib_degree_v">Candidate of Economic Sciences (1983)</td>
       </tr>
       <tr>
         <th data-i18n="ib_awards">Awards</th>
-        <td data-i18n="ib_aw1">Order of the Red Banner of Labour</td>
+        <td>
+          <span class="award-inline">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8.5" r="5.5"/><path d="M8.5 13.5 7 22l5-2.6L17 22l-1.5-8.5"/></svg>
+            <span data-i18n="ib_aw1">Order of the Red Banner of Labour</span>
+          </span>
+        </td>
       </tr>
     </table>
+
     <div class="infobox-positions">
-      <h4 data-i18n="ib_positions">Positions held</h4>
+      <h4 data-i18n="ib_positions">Positions Held</h4>
       <ul>
-        <li data-i18n="ib_pos1">Head of Main Directorate for Gasification of Uzbek SSR (1970)</li>
-        <li data-i18n="ib_pos2">Chairman of State Committee for Gas (1978)</li>
+        <li data-i18n="ib_pos1">Head of Main Gasification Directorate, Uzbek SSR (1970)</li>
+        <li data-i18n="ib_pos2">Chairman, State Committee for Gas Supply (1978)</li>
         <li data-i18n="ib_pos3">Head of Soyuzubekgazprom (1979)</li>
-        <li data-i18n="ib_pos4">Deputy Chairman, Council of Ministers (1988)</li>
+        <li data-i18n="ib_pos4">Deputy Prime Minister, Uzbek SSR (1988)</li>
         <li data-i18n="ib_pos5">Chairman of Gosplan, Uzbek SSR (1989)</li>
-        <li data-i18n="ib_pos6">First Secretary, Kashkadarya Oblast (succeeded I. Karimov)</li>
-        <li data-i18n="ib_pos7">Deputy Prime Minister & Minister of Labour (1991–1995)</li>
+        <li data-i18n="ib_pos6">First Secretary, Kashkadarya Regional Committee (1989)</li>
+        <li data-i18n="ib_pos7">Deputy Prime Minister &amp; Minister of Labour (1991–1995)</li>
       </ul>
     </div>
   </aside>
-</div>
+</main>
 
 <!-- Lightbox -->
-<div class="lightbox" id="lightbox">
-  <button class="lightbox-close" aria-label="Close">&times;</button>
-  <img class="lightbox-img" src="" alt="">
-  <p class="lightbox-caption"></p>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Archival photograph viewer">
+  <span class="lightbox-counter" id="lbCounter">1 / 6</span>
+  <button type="button" class="lightbox-close" id="lbClose" aria-label="Close photograph">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  </button>
+  <button type="button" class="lightbox-nav prev" id="lbPrev" aria-label="Previous photograph">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+  </button>
+  <div class="lightbox-stage">
+    <div class="lightbox-frame">
+      <img class="lightbox-img" id="lbImg" src="photos/office-1979-map.jpg" alt="Archival photograph" loading="lazy">
+    </div>
+    <p class="lightbox-caption-bar" id="lbCap"></p>
+  </div>
+  <button type="button" class="lightbox-nav next" id="lbNext" aria-label="Next photograph">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+  </button>
 </div>
 
 <!-- Footer -->
 <footer class="footer">
-  <p data-i18n="footer_text">In memory of Alikhan Rakhmatovich Atadjanov (1938–2023)</p>
-  <p><a href="https://en.wikipedia.org/wiki/Alikhan_Atadjanov" target="_blank" rel="noopener" data-i18n="footer_wiki">Wikipedia article</a></p>
+  <div class="footer-inner">
+    <div class="footer-identity">
+      <svg class="footer-seal" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="1.7" style="color:var(--gold)"/>
+        <circle cx="32" cy="32" r="23.5" fill="none" stroke="currentColor" stroke-width="0.9" stroke-opacity="0.55" style="color:var(--gold)"/>
+        <text x="32" y="42" font-family="'Cormorant Garamond', Georgia, serif" font-size="30" font-weight="600" fill="currentColor" style="color:var(--gold-text)" text-anchor="middle">A</text>
+      </svg>
+      <div>
+        <p class="footer-title" data-i18n="footer_text">In memory of Alikhan Rakhmatovich Atadjanov (1938–2023)</p>
+        <p class="footer-sub" data-i18n="footer_copy">© Atadjanov Family Archive. Photographs and documentary preserved by family.</p>
+        <div class="footer-external">
+          <a href="https://en.wikipedia.org/wiki/Alikhan_Atadjanov" target="_blank" rel="noopener" data-i18n="footer_wiki">Wikipedia</a>
+          <a href="/film/en/" data-film-chapters-link data-i18n="footer_film_link">The Blue Fuel · Chapters &amp; Transcript</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-related">
+      <h3 data-i18n="family_related">Related Memorials</h3>
+      <ul class="related-list">
+        <li>
+          <a href="https://amin-niyazov.com" target="_blank" rel="noopener">
+            <span>Amin Niyazov</span>
+            <span class="related-years">1903–1973</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://giyas-umarov.com" target="_blank" rel="noopener">
+            <span>Giyas Umarov</span>
+            <span class="related-years">1921–1988</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://gulam-babodjanov.com" target="_blank" rel="noopener">
+            <span>Gulam Babodjanov</span>
+            <span class="related-years">1907–1955</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
 </footer>
+
 <script>
 const T = {
   en: {
     nav_brand: "Alikhan Atadjanov",
+    nav_film: "Film",
     nav_bio: "Biography",
     nav_gas: "Gas Industry",
-    nav_political: "Political Career",
-    nav_international: "International Work",
-    nav_legacy: "Legacy",
-    nav_photos: "Photos",
+    nav_political: "Statecraft",
+    nav_international: "Germany",
+    nav_photos: "Gallery",
     nav_family: "Family",
+    nav_chapters: "Chapters",
 
-    hero_name: "Alikhan Atadjanov",
-    hero_name_ru: "Алихан Атаджанов",
-    hero_dates: "1938 — 2023",
-    hero_titles: "Statesman · Gas Industry Pioneer · Candidate of Economic Sciences",
+    hero_name: "Alikhan Rakhmatovich Atadjanov",
+    hero_name_ru: "Алихан Рахматович Атаджанов",
+    hero_titles: "Architect of Uzbekistan's Gas Industry · Head of Soyuzuzbekgazprom · Deputy Prime Minister",
+    hero_plate_loc: "Soyuzuzbekgazprom, Tashkent",
+    hero_plate_yr: "c. 1979–82",
+    hero_watch: "Watch the film",
+    hero_watch_dur: " · 22 min",
+    hero_read: "Read his life",
+    hero_chapters: "Chapters & transcript",
+    fold_label: "Embedded Documentary",
+    fold_film: "The Blue Fuel",
 
-    label_biography: "Biography",
     bio_title: "Life and Career",
     bio_p1: "Alikhan Rakhmatovich Atadjanov was born on September 29, 1938 in Tashkent, Uzbek SSR. After graduating from the Central Asian Polytechnic Institute in 1960 with an engineering degree, he began his career as an engineer at Tashgaz, quickly rising through the ranks of Uzbekistan's nascent gas industry. He joined the Communist Party of the Soviet Union in 1963, a step that would open the door to decades of public service at the highest levels of government.",
     bio_p2: "Throughout the 1960s, Atadjanov gained deep expertise in gas infrastructure and distribution, advancing from Tashgaz to leadership roles within Uzbekgaz. In 1975 he completed the Higher Party School under the CPSU Central Committee by correspondence, and in 1983 he defended his dissertation to earn the degree of Candidate of Economic Sciences — a testament to his commitment to combining practical industry knowledge with rigorous academic study.",
     bio_p3: "Over a career spanning more than three decades in government, Atadjanov held a remarkable range of positions — from heading the republic's gasification efforts to serving as Deputy Prime Minister and First Secretary of one of Uzbekistan's most important regions. He passed away on April 20, 2023, at the age of 84 — his contributions far outlasting the headlines that never came.",
 
-    label_gas: "Gas Industry",
+    ladder_title: "Three Decades of Public Service",
+    lad_1: "Tadzhikvzryvprom, Tashgaz, Uzbekgaz, Uzgaznadzor & Tashpromkommungaz",
+    lad_2: "Head, Main Directorate for Gasification of the Uzbek SSR",
+    lad_3: "Chairman, State Committee for Gas Supply",
+    lad_4: "Head of Soyuzuzbekgazprom — All-Union Gas Association",
+    lad_5: "Deputy Chairman, Council of Ministers · Chairman of Gosplan",
+    lad_6: "First Secretary, Kashkadarya Oblast (succeeded Islam Karimov)",
+    lad_7: "Deputy Prime Minister & Minister of Labour of Independent Uzbekistan",
+
     gas_title: "Pioneer of Uzbek Gas Infrastructure",
     gas_p1: "Atadjanov's most consequential work began in 1970 when he was appointed Head of the Main Directorate for Gasification under the Council of Ministers of the Uzbek SSR. In this role, he oversaw the massive expansion of natural gas pipelines and distribution networks across the republic, bringing gas service to millions of households and fueling industrial growth throughout Uzbekistan.",
     gas_p2: "In 1978 he became Chairman of the State Committee for Gas Supply, and just a year later, in 1979, he was named Head of Soyuzubekgazprom — the all-union association responsible for Uzbekistan's entire gas production and distribution system. Under his leadership, Uzbekistan became one of the Soviet Union's most important gas-producing republics, with output and infrastructure expanding dramatically throughout the 1980s.",
     gas_p3: "His nearly two decades at the helm of Uzbekistan's gas sector left an enduring mark. The pipelines, processing facilities, and distribution networks built under his watch formed the backbone of the country's energy infrastructure — much of which remains in use to this day.",
-    stat_years: "1970–1988",
-    stat_years_label: "Leading Gas Industry",
-    stat_role: "Head",
-    stat_role_label: "Soyuzubekgazprom",
+    chart_title: "Uzbek SSR Natural Gas Output",
+    chart_sub: "Billion cubic metres per year · 1960–1975",
+    chart_src: "Source: Narkhoz SSSR (1965, 1970, 1975 official statistical yearbooks).",
+    reach_title: "Republic Reach by 1982",
+    reach_sub: "Documented scale under Soyuzuzbekgazprom",
+    reach_homes: "Homes heated by gas",
+    reach_pipe: "Distribution & trunk pipelines",
+    reach_cities: "Cities & towns connected",
+    reach_districts: "District centers served",
+    reach_farms: "State & collective farms",
+    reach_src: "Source: A. R. Atadjanov interview, Ekonomika i zhizn', Dec. 1982 (JPRS 83870).",
 
-    label_political: "Political Career",
     political_title: "At the Heights of Power",
     political_p1: "In 1988, Atadjanov was elevated to Deputy Prime Minister of the Uzbek SSR, and in 1989 he briefly served as Chairman of Gosplan — the State Planning Committee responsible for the republic's entire economy. These appointments reflected the deep trust placed in him by the Soviet leadership and his reputation as a capable administrator who could manage complex, large-scale systems.",
     political_p2: "Later in 1989, he was appointed First Secretary of the Kashkadarya Regional Committee of the Communist Party, directly succeeding Islam Karimov, who had moved on to lead the republic. Kashkadarya was a strategically vital region — home to major gas fields and a large population — and Atadjanov's appointment there underscored his stature within the party hierarchy.",
     political_p3: "Following Uzbekistan's independence in 1991, Atadjanov served as Deputy Prime Minister and simultaneously as Minister of Labour from 1991 to 1995. In this dual role, he navigated the turbulent transition from a planned to a market economy, working to maintain social stability during a period of profound upheaval. He was eventually removed from his positions, reportedly due to what was characterized as a \"pro-Russian position.\"",
 
-    label_international: "International Work",
     intl_title: "Germany · Gas and industrial cooperation",
     intl_p1: "According to his family’s recollections, Alikhan Atadjanov worked in Berlin on behalf of Gazprom during the 1990s. This chapter of his life is presented as a family account, alongside contemporary records of German–Russian industrial cooperation.",
     intl_p2: "Daimler-Benz’s 1992 annual report describes a joint venture between Gazprom and debis International Trading, agreed in 1991 and expanded the following year. Its 1995 report records investment programmes by the DITGAS trading company to expand and modernise industrial enterprises in Russia. In an April 1999 interview in Za Rulem, DaimlerChrysler’s chief representative in Russia, Andreas Meyer-Landrut, identified DITGAS as Gazprom’s partner in technological equipment for gas transportation. These sources document the company’s activities; they do not establish Atadjanov’s exact position or responsibility for a particular pipeline route.",
-    intl_sources: "Contemporary sources: <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1992.pdf#page=40\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1992</a> · <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1995.pdf#page=32\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1995</a> · <a href=\"https://www.zr.ru/archive/zr/1999/04/partniery\" target=\"_blank\" rel=\"noopener\">За рулём, April 1999, p. 60</a>.",
     intl_p3: "Family memory preserves this German chapter of his life; contemporary corporate records illuminate its wider industrial setting.",
+    intl_sources: "Contemporary sources: <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1992.pdf#page=40\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1992</a> · <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1995.pdf#page=32\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1995</a> · <a href=\"https://www.zr.ru/archive/zr/1999/04/partniery\" target=\"_blank\" rel=\"noopener\">За рулём, April 1999, p. 60</a>.",
 
-    label_legacy: "Legacy",
     legacy_title: "A Life of Quiet Service",
     legacy_p1: "Alikhan Atadjanov passed away on April 20, 2023 at the age of 84. His passing received little public attention — yet the infrastructure he built, the institutions he shaped, and the decisions he made continue to serve millions across Uzbekistan. The men who laid the physical foundations of a modern nation deserve to be remembered.",
     legacy_p2: "His trajectory — from engineer to Deputy Prime Minister, from regional party leader to international energy diplomat — traces the arc of an entire era. He was a product of the Soviet system who successfully navigated the transition to independence, and then to the global stage. Few figures in Uzbek history can claim such a breadth of experience across industry, government, and international affairs.",
-    legacy_quote: "\"He built the pipelines that warmed a nation, led through times of change, and served quietly until the very end.\"",
+    legacy_quote: "He built the pipelines that warmed a nation, led through times of change, and served quietly until the very end.",
 
-    label_photos: "Photos",
     photos_title: "Photo Gallery",
-    photos_intro: "Moments from the life and career of Alikhan Atadjanov.",
-    photo_cap_1: "Alikhan Atadjanov during his years in government service",
-    photo_cap_2: "At work in the gas industry",
+    photos_intro: "Six preserved photographs from the family and archival record of Alikhan Rakhmatovich Atadjanov.",
+    photo_cap_1: "In his office as Head of Soyuzuzbekgazprom, 1979. The gas pipeline map of Uzbekistan hangs on the wall behind him.",
+    photo_cap_2: "In his office, early 1980s. Atadjanov family archive.",
     photo_cap_3: "With Viktor Chernomyrdin, USSR Minister of Gas Industry, at an official gas industry leadership event, c. 1985–1989. From the personal archive of V. S. Chernomyrdin.",
     photo_cap_4: "With Sharaf Rashidov, First Secretary of the Communist Party of Uzbekistan (center, in hat), at a field inspection. Atadjanov is on the far right.",
     photo_cap_5: "A young Alikhan Atadjanov at the Conference on the Use of Gas in the National Economy. Saratov, April 1, 1964.",
     photo_cap_6: "With Vasily Dinkov and Khadzhak Drampyan at the World Gas Industry Congress, Windsor Castle, England, c. 1985–1986. Left to right: Dinkov (Lithuania), Drampyan (Armenia), Atadjanov (Uzbekistan).",
 
-    label_family: "Family",
     family_title: "Family & Personal Life",
     family_p1: "Alikhan Rakhmatovich shared his life with his wife, Matlyuba Khaidarovna Karaeva, who stood beside him through decades of service — from the gas fields of Uzbekistan to the halls of government and the capitals of Europe. Together they built not only a career but a family rooted in the values of education, integrity, and quiet dedication.",
     family_p2: "Their beloved daughter, Umida Atadjanova, carried forward her parents' spirit of purpose and warmth. Through Umida, the Atadjanov legacy grew into a new generation: three grandchildren — Alida, Yasmin, and Amirzod — each forging their own paths while carrying the family name with pride.",
@@ -512,72 +2506,89 @@ const T = {
     ib_aw1: "Order of the Red Banner of Labour",
 
     family_related: "Related Memorials",
-    family_link_home: "Umarov Family Memorials",
     footer_text: "In memory of Alikhan Rakhmatovich Atadjanov (1938–2023)",
     footer_wiki: "Wikipedia",
-    footer_copy: "© 2025 Atadjanov Family. All rights reserved."
+    footer_film_link: "The Blue Fuel · Chapters & Transcript",
+    footer_copy: "© Atadjanov Family Archive. All rights reserved."
   },
   ru: {
     nav_brand: "Алихан Атаджанов",
+    nav_film: "Фильм",
     nav_bio: "Биография",
     nav_gas: "Газовая отрасль",
-    nav_political: "Политическая карьера",
-    nav_international: "Международная работа",
-    nav_legacy: "Наследие",
-    nav_photos: "Фотографии",
+    nav_political: "Госслужба",
+    nav_international: "Германия",
+    nav_photos: "Галерея",
     nav_family: "Семья",
+    nav_chapters: "Главы",
 
-    hero_name: "Алихан Атаджанов",
-    hero_name_ru: "Алихан Рахматович Атаджанов",
-    hero_dates: "1938 — 2023",
-    hero_titles: "Государственный деятель · Пионер газовой промышленности · Кандидат экономических наук",
+    hero_name: "Алихан Рахматович Атаджанов",
+    hero_name_ru: "Архивная монография · 1938–2023",
+    hero_titles: "Архитектор газовой отрасли Узбекистана · Руководитель «Союзузбекгазпрома» · Заместитель премьер-министра",
+    hero_plate_loc: "«Союзузбекгазпром», Ташкент",
+    hero_plate_yr: "ок. 1979–82",
+    hero_watch: "Смотреть фильм",
+    hero_watch_dur: " · 24 мин",
+    hero_read: "Читать биографию",
+    hero_chapters: "Главы и стенограмма",
+    fold_label: "Документальный фильм",
+    fold_film: "Голубое топливо",
 
-    label_biography: "Биография",
     bio_title: "Жизнь и карьера",
     bio_p1: "Алихан Рахматович Атаджанов родился 29 сентября 1938 года в Ташкенте, Узбекская ССР. После окончания Среднеазиатского политехнического института в 1960 году по инженерной специальности он начал карьеру инженером в «Ташгазе», быстро продвигаясь по служебной лестнице в зарождающейся газовой отрасли Узбекистана. В 1963 году он вступил в КПСС — шаг, открывший путь к десятилетиям государственной службы на высшем уровне.",
     bio_p2: "На протяжении 1960-х годов Атаджанов приобрёл глубокие знания в области газовой инфраструктуры и газоснабжения, продвигаясь от «Ташгаза» к руководящим должностям в «Узбекгазе». В 1975 году он окончил заочное отделение Высшей партийной школы при ЦК КПСС, а в 1983 году защитил диссертацию и получил степень кандидата экономических наук — свидетельство его стремления сочетать практический опыт с серьёзной академической подготовкой.",
     bio_p3: "За более чем тридцатилетнюю карьеру на государственной службе Атаджанов занимал поразительное множество должностей — от руководства газификацией республики до заместителя председателя Совета Министров и первого секретаря одной из важнейших областей Узбекистана. Он тихо скончался 20 апреля 2023 года, и его уход остался практически незамеченным средствами массовой информации.",
 
-    label_gas: "Газовая отрасль",
+    ladder_title: "Три десятилетия государственного служения",
+    lad_1: "«Таджиквзрывпром», «Ташгаз», «Узбекгаз», «Узгазнадзор» и «Ташпромкоммунгаз»",
+    lad_2: "Начальник Главного управления по газификации Узбекской ССР",
+    lad_3: "Председатель Государственного комитета по газоснабжению",
+    lad_4: "Руководитель всесоюзного объединения «Союзузбекгазпром»",
+    lad_5: "Заместитель председателя Совета Министров · Председатель Госплана",
+    lad_6: "Первый секретарь Кашкадарьинского обкома (сменил Ислама Каримова)",
+    lad_7: "Заместитель премьер-министра и министр труда независимого Узбекистана",
+
     gas_title: "Пионер газовой инфраструктуры Узбекистана",
     gas_p1: "Наиболее значимая работа Атаджанова началась в 1970 году, когда он был назначен начальником Главного управления по газификации при Совете Министров Узбекской ССР. На этом посту он руководил масштабным расширением газопроводов и распределительных сетей по всей республике, обеспечивая газоснабжение миллионов домохозяйств и стимулируя промышленный рост Узбекистана.",
     gas_p2: "В 1978 году он стал председателем Государственного комитета по газоснабжению, а всего год спустя, в 1979 году, был назначен руководителем «Союзузбекгазпрома» — всесоюзного объединения, отвечавшего за всю систему добычи и распределения газа в Узбекистане. Под его руководством Узбекистан стал одной из важнейших газодобывающих республик Советского Союза, добыча и инфраструктура значительно выросли на протяжении 1980-х годов.",
     gas_p3: "Почти два десятилетия во главе газового сектора Узбекистана оставили неизгладимый след. Газопроводы, перерабатывающие объекты и распределительные сети, построенные под его руководством, составили основу энергетической инфраструктуры страны — большая часть которой продолжает работать по сей день.",
-    stat_years: "1970–1988",
-    stat_years_label: "Во главе газовой отрасли",
-    stat_role: "Руководитель",
-    stat_role_label: "Союзузбекгазпром",
+    chart_title: "Добыча природного газа в Узбекской ССР",
+    chart_sub: "Миллиардов кубометров в год · 1960–1975",
+    chart_src: "Источник: статистические ежегодники «Нархоз СССР» (1965, 1970, 1975).",
+    reach_title: "Масштаб газификации к 1982 году",
+    reach_sub: "Официальные показатели «Союзузбекгазпрома»",
+    reach_homes: "Домов отапливаются газом",
+    reach_pipe: "Распределительных и магистральных сетей",
+    reach_cities: "Газифицированных городов и посёлков",
+    reach_districts: "Районных центров",
+    reach_farms: "Совхозов и колхозов",
+    reach_src: "Источник: интервью А. Р. Атаджанова, «Экономика и жизнь», декабрь 1982 (JPRS 83870).",
 
-    label_political: "Политическая карьера",
     political_title: "На вершинах власти",
     political_p1: "В 1988 году Атаджанов был назначен заместителем председателя Совета Министров Узбекской ССР, а в 1989 году непродолжительное время занимал должность председателя Госплана — государственного планового комитета, ответственного за всю экономику республики. Эти назначения отражали глубокое доверие со стороны советского руководства и его репутацию способного администратора, умеющего управлять сложными масштабными системами.",
     political_p2: "Позднее в 1989 году он был назначен первым секретарём Кашкадарьинского областного комитета партии, непосредственно сменив Ислама Каримова, перешедшего на руководство республикой. Кашкадарья была стратегически важным регионом — с крупными газовыми месторождениями и большим населением — и назначение Атаджанова подчёркивало его положение в партийной иерархии.",
-    political_p3: "После обретения Узбекистаном независимости в 1991 году Атаджанов занимал должность заместителя премьер-министра и одновременно министра труда с 1991 по 1995 год. В этой двойной роли он преодолевал бурный переход от плановой к рыночной экономике, работая над поддержанием социальной стабильности в период ��лубоких потрясений. В итоге он был снят с должностей, как сообщается, из-за «пророссийской позиции».",
+    political_p3: "После обретения Узбекистаном независимости в 1991 году Атаджанов занимал должность заместителя премьер-министра и одновременно министра труда с 1991 по 1995 год. В этой двойной роли он преодолевал бурный переход от плановой к рыночной экономике, работая над поддержанием социальной стабильности в период глубоких потрясений. В итоге он был снят с должностей, как сообщается, из-за «пророссийской позиции».",
 
-    label_international: "Международная работа",
     intl_title: "Германия · Газ и промышленное сотрудничество",
     intl_p1: "По воспоминаниям семьи, в 1990-е годы Алихан Атаджанов работал в Берлине от имени «Газпрома». Эта глава его жизни представлена как семейное свидетельство — рядом с документами той эпохи о промышленном сотрудничестве Германии и России.",
     intl_p2: "В годовом отчёте Daimler-Benz за 1992 год описано совместное предприятие «Газпрома» и debis International Trading: о нём договорились в 1991 году, а в следующем году сотрудничество расширилось. Отчёт за 1995 год сообщает об инвестиционных программах торговой компании DITGAS по развитию и модернизации промышленных предприятий в России. В апрельском номере журнала «За рулём» за 1999 год генеральный представитель DaimlerChrysler в России Андреас Майер-Ландрут назвал DITGAS партнёром «Газпрома» по технологическому оборудованию для транспортировки газа. Эти источники подтверждают деятельность компании; точную должность Атаджанова и его ответственность за конкретный маршрут газопровода они не определяют.",
-    intl_sources: "Источники того времени: <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1992.pdf#page=40\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1992</a> · <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1995.pdf#page=32\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1995</a> · <a href=\"https://www.zr.ru/archive/zr/1999/04/partniery\" target=\"_blank\" rel=\"noopener\">«За рулём», апрель 1999, с. 60</a>.",
     intl_p3: "Семейная память сохраняет эту немецкую главу его жизни, а документы того времени раскрывают её промышленный контекст.",
+    intl_sources: "Источники того времени: <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1992.pdf#page=40\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1992</a> · <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1995.pdf#page=32\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1995</a> · <a href=\"https://www.zr.ru/archive/zr/1999/04/partniery\" target=\"_blank\" rel=\"noopener\">«За рулём», апрель 1999, с. 60</a>.",
 
-    label_legacy: "Наследие",
     legacy_title: "Жизнь тихого служения",
     legacy_p1: "Алихан Атаджанов скончался 20 апреля 2023 года в возрасте 84 лет. Его уход остался практически незамеченным СМИ — тихий финал, достойный человека, который всю карьеру строил инфраструктуру, а не гнался за заголовками. И всё же газопроводы, которые он построил, продолжают работать, институты, которые он формировал, продолжают функционировать, а решения, которые он принимал, по-прежнему влияют на энергетический ландшафт Узбекистана.",
     legacy_p2: "Его путь — от инженера до заместителя премьер-министра, от регионального партийного лидера до международного энергетического дипломата — прочерчивает дугу целой эпохи. Он был порождением советской системы, успешно прошедшим через переход к независимости, а затем — на мировую арену. Немногие фигуры в истории Узбекистана могут похвастаться таким широким опытом в промышленности, государственном управлении и международных делах.",
-    legacy_quote: "«Он строил газопроводы, согревавшие целую страну, руководил в эпоху перемен и тихо служил до самого конца.»",
+    legacy_quote: "Он строил газопроводы, согревавшие целую страну, руководил в эпоху перемен и тихо служил до самого конца.",
 
-    label_photos: "Фотографии",
     photos_title: "Фотогалерея",
-    photos_intro: "Моменты из жизни и карьеры Алихана Атаджанова.",
-    photo_cap_1: "Алихан Атаджанов в годы государственной службы",
-    photo_cap_2: "На работе в газовой отрасли",
+    photos_intro: "Шесть сохранённых фотографий из семейного и архивного наследия Алихана Рахматовича Атаджанова.",
+    photo_cap_1: "В рабочем кабинете руководителя «Союзузбекгазпрома», около 1979 г. На стене — карта газопроводов Узбекистана.",
+    photo_cap_2: "В рабочем кабинете, начало 1980-х гг. Семейный архив Атаджановых.",
     photo_cap_3: "С Виктором Степановичем Черномырдиным, министром газовой промышленности СССР, на официальном мероприятии руководителей газовой отрасли, ок. 1985–1989 гг. Из личного архива В. С. Черномырдина.",
     photo_cap_4: "С Шарафом Рашидовым, первым секретарём ЦК Компартии Узбекистана (в центре, в шляпе), на выездном осмотре. Атаджанов — крайний справа.",
     photo_cap_5: "Молодой Алихан Рахматович на конференции по использованию газа в народном хозяйстве. Саратов, 1 апреля 1964 г.",
     photo_cap_6: "С Василием Динковым и Хаджаком Дрампяном на Всемирном конгрессе работников газовой промышленности в Виндзорском дворце, Англия, ок. 1985–1986 гг. Слева направо: Динков (Литва), Дрампян (Армения), Атаджанов (Узбекистан).",
 
-    label_family: "Семья",
     family_title: "Семья и личная жизнь",
     family_p1: "Алихан Рахматович разделил свою жизнь с супругой — Караевой Матлюбой Хайдаровной, которая была рядом с ним на протяжении десятилетий служения — от газовых месторождений Узбекистана до коридоров власти и столиц Европы. Вместе они создали не только карьеру, но и семью, основанную на ценностях образования, порядочности и тихой преданности делу.",
     family_p2: "Их любимая дочь, Умида Атаджанова, унаследовала дух целеустремлённости и сердечности своих родителей. Через Умиду наследие Атаджановых выросло в новое поколение: трое внуков — Алида, Ясмин и Амирзод — каждый идёт своим путём, с гордостью неся фамилию семьи.",
@@ -610,67 +2621,95 @@ const T = {
     ib_aw1: "Орден Трудового Красного Знамени",
 
     family_related: "Связанные мемориалы",
-    family_link_home: "Мемориалы семьи Умаровых",
     footer_text: "Памяти Алихана Рахматовича Атаджанова (1938–2023)",
     footer_wiki: "Википедия",
-    footer_copy: "© 2025 Семья Атаджановых. Все права защищены."
+    footer_film_link: "Голубое топливо · Главы и стенограмма",
+    footer_copy: "© Семейный архив Атаджановых. Все права защищены."
   },
   uz: {
     nav_brand: "Alixon Atajanov",
+    nav_film: "Film",
     nav_bio: "Tarjimai hol",
     nav_gas: "Gaz sanoati",
-    nav_political: "Siyosiy faoliyat",
-    nav_international: "Xalqaro faoliyat",
-    nav_legacy: "Meros",
+    nav_political: "Davlat xizmati",
+    nav_international: "Germaniya",
     nav_photos: "Suratlar",
     nav_family: "Oila",
+    nav_chapters: "Boblar",
+
     hero_name: "Alixon Rahmatovich Atajanov",
     hero_name_ru: "Алихан Рахматович Атаджанов",
-    hero_dates: "1938 — 2023",
-    hero_titles: "Oʻzbekiston gaz sanoati meʼmori · Bosh vazir oʻrinbosari",
-    label_biography: "Tarjimai hol",
+    hero_titles: "Oʻzbekiston gaz sanoati meʼmori · Soyuzuzbekgazprom rahbari · Bosh vazir oʻrinbosari",
+    hero_plate_loc: "Soyuzuzbekgazprom, Toshkent",
+    hero_plate_yr: "taxm. 1979–82",
+    hero_watch: "Filmni tomosha qilish",
+    hero_watch_dur: " · 22 daq",
+    hero_read: "Tarjimai hol",
+    hero_chapters: "Boblar va matn",
+    fold_label: "Hujjatli film",
+    fold_film: "Moviy yoqilgʻi",
+
     bio_title: "Tarjimai hol",
     bio_p1: "Alixon Rahmatovich Atajanov 1938-yil 29-sentabrda Toshkentda tugʻilgan. U oʻz hayotini Oʻzbekiston gaz infrastrukturasini yaratishga bagʻishladi va oddiy muhandislikdan mamlakatning eng yirik sanoat tarmoqlaridan birini boshqarishgacha boʻlgan yoʻlni bosib oʻtdi. Uning faoliyati butun bir davrni qamrab oldi — Sovet davridan mustaqillik yillarigacha.",
     bio_p2: "Toshkent Politexnika institutini tugatgach, Atajanov Toshgazda muhandis sifatida ish boshladi. Oʻzining iqtidori va tashkilotchilik qobiliyati tufayli u tezda rahbarlik lavozimlariga koʻtarildi. Uning texnik bilimlari va strategik tafakkuri uni nafaqat gaz sohasida, balki davlat boshqaruvida ham ajralib turuvchi shaxsga aylantirdi.",
     bio_p3: "Atajanov 84 yoshida, 2023-yil 20-aprelda vafot etdi. Uning vafoti ommaviy axborot vositalarida eʼtibordan chetda qoldi, ammo u qoldirgan meros — millionlab oilalarga gaz yetkazib bergan infrastruktura, xalqaro energetika hamkorligi va davlat boshqaruvidagi xizmatlari — avlodlar xotirasida saqlanib qoladi.",
-    label_gas: "Gaz sanoati",
+
+    ladder_title: "Uch oʻn yillik davlat xizmati",
+    lad_1: "Tojikvzrivprom, Toshgaz, Oʻzbekgaz, Oʻzgaznazorat va Toshpromkommungaz",
+    lad_2: "Oʻzbekiston SSR Gazlashtirish bosh boshqarmasi boshligʻi",
+    lad_3: "Gaz taʼminoti davlat qoʻmitasi raisi",
+    lad_4: "«Soyuzuzbekgazprom» butunittifoq birlashmasi rahbari",
+    lad_5: "Vazirlar Kengashi raisi oʻrinbosari · Gosplan raisi",
+    lad_6: "Qashqadaryo viloyati Birinchi kotibi (Islom Karimov oʻrniga)",
+    lad_7: "Mustaqil Oʻzbekiston Bosh vaziri oʻrinbosari va Mehnat vaziri",
+
     gas_title: "Oʻzbekiston gaz sanoati meʼmori",
     gas_p1: "Alixon Atajanov 30 yildan ortiq vaqt davomida Oʻzbekiston gaz sanoatini noldan yaratdi. U Toshgazda oddiy muhandis sifatida boshlab, bosqichma-bosqich butun respublika gaz tizimini boshqarishgacha koʻtarildi. Uning rahbarligi ostida Oʻzbekistonning gaz quvurlari tarmogʻi barpo etildi, shaharu qishloqlarga tabiiy gaz yetkazib berildi.",
     gas_p2: "Soyuzubekgazprom rahbari sifatida Atajanov Oʻzbekistondagi barcha Sovet gaz operatsiyalarini boshqardi. Bu lavozim ulkan masʼuliyatni talab qilardi — gaz qazib olishdan tortib, uni iste'molchilarga yetkazib berishgacha boʻlgan barcha jarayonlar uning nazorati ostida edi. U zamonaviy texnologiyalarni joriy etdi va soha uchun yuqori malakali kadrlar tayyorladi.",
     gas_p3: "Atajanovning gaz sohasidagi xizmatlari shunchaki texnik yutuqlar bilan cheklanmadi. U butun bir tarmoqni tizimli ravishda tashkil etdi, mintaqalararo gaz quvurlari loyihalarini amalga oshirdi va Oʻzbekistonni Markaziy Osiyoning yetakchi gaz ishlab chiqaruvchilaridan biriga aylantirish uchun asos yaratdi.",
-    stat_years: "30+",
-    stat_years_label: "yil gaz sohasida",
-    stat_role: "Rahbar",
-    stat_role_label: "Soyuzubekgazprom boshligʻi",
-    label_political: "Siyosiy faoliyat",
+    chart_title: "Oʻzbekiston SSR tabiiy gaz qazib olish",
+    chart_sub: "Yiliga milliard kub metr · 1960–1975",
+    chart_src: "Manba: Narxoz SSSR (1965, 1970, 1975 rasmiy statistika toʻplamlari).",
+    reach_title: "1982-yilga kelib gazlashtirish koʻlami",
+    reach_sub: "Soyuzuzbekgazprom davridagi rasmiy koʻrsatkichlar",
+    reach_homes: "Gaz bilan isitiladigan uylar",
+    reach_pipe: "Taqsimlovchi va magistral quvurlar",
+    reach_cities: "Ulangan shahar va shaharchalar",
+    reach_districts: "Tuman markazlari",
+    reach_farms: "Sovxoz va kolxozlar",
+    reach_src: "Manba: A. R. Atajanov intervyusi, «Ekonomika i jizn», 1982-yil dekabr (JPRS 83870).",
+
     political_title: "Davlat boshqaruvida",
     political_p1: "Alixon Atajanov gaz sohasidagi muvaffaqiyatlaridan soʻng davlat boshqaruvining eng yuqori lavozimlariga tayinlandi. U Oʻzbekiston Bosh vaziri oʻrinbosari va Gosplan raisi lavozimlarida ishladi. Bu lavozimlarda u mamlakatning iqtisodiy siyosatini shakllantirishda bevosita ishtirok etdi va strategik qarorlar qabul qildi.",
     political_p2: "Qashqadaryo viloyati Birinchi kotibi lavozimida Atajanov Islom Karimovning oʻrniga keldi. Bu lavozimda u viloyat iqtisodiyotini rivojlantirish, ijtimoiy soha masalalarini hal qilish va mahalliy infratuzilmani yaxshilash boʻyicha keng koʻlamli ishlarni amalga oshirdi. Uning rahbarligi davrida viloyatda sezilarli ijobiy oʻzgarishlar yuz berdi.",
     political_p3: "Mehnat vaziri lavozimida Atajanov mamlakatning mehnat siyosatini shakllantirdi, bandlik masalalarini hal qildi va mehnat qonunchiligini takomillashtirish ustida ishladi. Uning davlat xizmatidagi koʻp qirrali tajribasi — gaz sanoatidan tortib, iqtisodiy rejalashtirish va ijtimoiy siyosatgacha — uni oʻsha davrning eng tajribali davlat arboblaridan biriga aylantirdi.",
-    label_international: "Xalqaro faoliyat",
+
     intl_title: "Germaniya · Gaz va sanoat hamkorligi",
     intl_p1: "Oila xotiralariga koʻra, Alixon Atajanov 1990-yillarda Berlinda Gazprom nomidan ishlagan. Uning hayotidagi bu davr oilaviy xotiralar asosida, Germaniya va Rossiya oʻrtasidagi sanoat hamkorligiga oid oʻsha davr hujjatlari bilan birga yoritiladi.",
     intl_p2: "Daimler-Benz kompaniyasining 1992-yilgi yillik hisobotida Gazprom va debis International Trading qoʻshma korxonasi haqida yozilgan: uni tuzish boʻyicha 1991-yilda kelishuvga erishilgan, keyingi yili esa hamkorlik kengaygan. 1995-yilgi hisobotda DITGAS savdo kompaniyasining Rossiyadagi sanoat korxonalarini rivojlantirish va modernizatsiya qilish dasturlari qayd etilgan. «За рулём» jurnalining 1999-yil aprel sonidagi intervyuda DaimlerChrysler kompaniyasining Rossiyadagi bosh vakili Andreas Mayer-Landrut DITGASni Gazpromning gaz tashish uchun texnologik uskunalar boʻyicha hamkori deb taʼriflagan. Bu manbalar kompaniya faoliyatini tasdiqlaydi; ular Atajanovning aniq lavozimi yoki muayyan gaz quvuri yoʻnalishi uchun masʼuliyatini belgilamaydi.",
-    intl_sources: "Oʻsha davr manbalari: <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1992.pdf#page=40\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1992</a> · <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1995.pdf#page=32\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1995</a> · <a href=\"https://www.zr.ru/archive/zr/1999/04/partniery\" target=\"_blank\" rel=\"noopener\">«За рулём», 1999-yil aprel, 60-bet</a>.",
     intl_p3: "Oila xotiralari uning Germaniyadagi faoliyatini saqlab qolgan; oʻsha davr kompaniya hujjatlari esa bu faoliyatning kengroq sanoat muhitini yoritadi.",
-    label_legacy: "Meros",
+    intl_sources: "Oʻsha davr manbalari: <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1992.pdf#page=40\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1992</a> · <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1995.pdf#page=32\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1995</a> · <a href=\"https://www.zr.ru/archive/zr/1999/04/partniery\" target=\"_blank\" rel=\"noopener\">«За рулём», 1999-yil aprel, 60-bet</a>.",
+
     legacy_title: "Abadiy meros",
     legacy_p1: "Alixon Atajanovning merosi koʻp qirrali va chuqurdir. U Oʻzbekiston gaz sanoatini noldan yaratdi, millionlab oilalarga tabiiy gaz yetkazib berdi va mamlakatning energetika mustaqilligiga asos soldi. Uning davlat boshqaruvidagi xizmatlari — Bosh vazir oʻrinbosaridan Gosplan raisigacha — mamlakatning iqtisodiy taraqqiyotiga bevosita taʼsir koʻrsatdi.",
     legacy_p2: "Atajanovning hayoti Oʻzbekiston gaz sanoatining rivojlanishi bilan chambarchas bogʻliq edi. Ammo uning eng katta merosi — odamlar hayotini yaxshilash uchun qilgan sokin, izchil va samarali mehnatidadir. U shov-shuvsiz ishladi, eʼtirof kutmadi va oʻz ishini oxirigacha vijdonan bajarganlar safida turdi.",
-    legacy_quote: "\"U gaz quvurlarini emas, balki millionlab oilalar uchun issiqlik va yorugʻlik yaratdi.\"",
-    label_photos: "Suratlar",
+    legacy_quote: "U gaz quvurlarini emas, balki millionlab oilalar uchun issiqlik va yorugʻlik yaratdi.",
+
     photos_title: "Fotogalereya",
-    photos_intro: "Alixon Rahmatovich Atajanovning hayoti va faoliyatidan lavhalar.",
-    photo_cap_1: "Alixon Atajanov rasmiy lavozimda",
-    photo_cap_2: "Gaz infrastrukturasi qurilishi davrida",
+    photos_intro: "Alixon Rahmatovich Atajanovning hayoti va faoliyatidan olti arxiv lavhasi.",
+    photo_cap_1: "Alixon Atajanov «Soyuzuzbekgazprom» rahbari kabinetida, 1979-yil. Orqa devorda Oʻzbekiston gaz quvurlari xaritasi.",
+    photo_cap_2: "Ish kabinetida, 1980-yillar boshi. Atajanovlar oilaviy arxivi.",
     photo_cap_3: "SSSR gaz sanoati vaziri Viktor Chernomirdin bilan gaz sanoati rahbarlarining rasmiy tadbirida, taxm. 1985–1989 yy. V. S. Chernomirdinning shaxsiy arxividan.",
     photo_cap_4: "Oʻzbekiston Kommunistik partiyasi Markaziy Qoʻmitasining birinchi kotibi Sharof Rashidov bilan (markazda, shlyapada) dala tekshiruvida. Atajanov — eng oʻngda.",
     photo_cap_5: "Yosh Alixon Rahmatovich xalq xoʻjaligida gazdan foydalanish boʻyicha konferensiyada. Saratov, 1964-yil 1-aprel.",
     photo_cap_6: "Vasiliy Dinkov va Xadjak Drampyan bilan Jahon gaz sanoati kongressida, Vindzor saroyida, Angliya, taxm. 1985–1986 yy. Chapdan oʻngga: Dinkov (Litva), Drampyan (Armaniston), Atajanov (Oʻzbekiston).",
-    label_family: "Oila",
+
     family_title: "Oila va avlodlar",
-    family_p1: "Alixon Rahmatovich Atajanov nafaqat buyuk davlat arbobi, balki mehribon oila boshligʻi ham edi. U oʻz oilasiga chuqur sadoqat bilan bagʻlangan boʻlib, professional muvaffaqiyatlari bilan bir qatorda oilaviy qadriyatlarni ham eʼzozlardi. Uning oilasi uning eng katta tayanchi va ilhom manbai boʻlgan.",
-    family_p2: "Atajanov oilasi avlodlar davomida uning merosini davom ettirmoqda. Uning nabirasi Alida Umarova (qizlik familiyasi Atajanova) bobosining xotirasini ardoqlab, uning hayoti va xizmatlari haqidagi hikoyalarni kelajak avlodlarga yetkazib bermoqda.",
+    family_p1: "Alixon Rahmatovich oʻz hayotini turmush oʻrtogʻi Matlyuba Haydarovna Karayeva bilan baham koʻrdi — u Oʻzbekiston gaz konlaridan tortib davlat idoralari va Yevropa poytaxtlarigacha boʻlgan oʻnlab yillik xizmat davomida uning yonida turdi. Ular birgalikda bilim, halollik va kamtarona sadoqat qadriyatlariga asoslangan oila qurdilar.",
+    family_p2: "Sevimli qizlari Umida Atajanova ota-onasining qatʼiyati va samimiyligini davom ettirdi. Umida orqali Atajanovlar merosi yangi avlodda davom etdi: uch nabira — Alida, Yasmin va Amirzod — har biri oʻz yoʻlini topib, oila nomini faxr bilan olib bormoqda.",
+    family_p3: "Sardor Umarovning rafiqasi Alida Atajanovlar merosini Oʻzbekiston ilm-fani va jamoat hayotida chuqur ildizlarga ega Umarovlar oilasi bilan birlashtirdi. Ularning qizi — Alixon Rahmatovichning evarasi Aliana — ikki tomondan ham boy merosni oʻzida mujassam etgan. Diyor Mustafoyevning rafiqasi Yasmin madaniyatlar va jamoalar oʻrtasida koʻpriklar qurish anʼanasini davom ettirmoqda.",
+    family_p4: "Alixon Rahmatovich qurgan gaz quvurlari gaz tashiydi; u tarbiyalagan oila esa undan ham boqiyroq narsani — uning qadriyatlari, hikoyalari va bir insonning mehnati butun bir xalqni isita olishiga boʻlgan sokin ishonchini avlodlarga yetkazadi.",
+
     ib_name: "Alixon Rahmatovich Atajanov",
     ib_name_ru: "Алихан Рахматович Атаджанов",
     ib_born: "Tugʻilgan sanasi",
@@ -680,269 +2719,441 @@ const T = {
     ib_nationality: "Millati",
     ib_nationality_v: "Oʻzbek",
     ib_party: "Partiyasi",
-    ib_party_v: "Sovet Ittifoqi Kommunistik partiyasi",
+    ib_party_v: "KPSS (1963-yildan)",
     ib_education: "Maʼlumoti",
-    ib_education_v: "Toshkent Politexnika instituti",
+    ib_education_v: "Oʻrta Osiyo Politexnika instituti (1960); Oliy partiya maktabi (1975)",
     ib_degree: "Ilmiy darajasi",
-    ib_degree_v: "Muhandis",
+    ib_degree_v: "Iqtisod fanlari nomzodi (1983)",
     ib_positions: "Egallagan lavozimlar",
-    ib_pos1: "Soyuzubekgazprom rahbari",
-    ib_pos2: "Oʻzbekiston Bosh vaziri oʻrinbosari",
-    ib_pos3: "Oʻzbekiston Gosplan raisi",
-    ib_pos4: "Qashqadaryo viloyati Birinchi kotibi",
-    ib_pos5: "Oʻzbekiston Mehnat vaziri",
-    ib_pos6: "Berlindagi faoliyat (1990-yillar; oila xotiralariga koʻra)",
-    ib_pos7: "Gazprom bilan hamkorlik (oila xotiralariga koʻra)",
+    ib_pos1: "Oʻzbekiston SSR Gazlashtirish bosh boshqarmasi boshligʻi (1970)",
+    ib_pos2: "Gaz taʼminoti davlat qoʻmitasi raisi (1978)",
+    ib_pos3: "Soyuzuzbekgazprom rahbari (1979)",
+    ib_pos4: "Oʻzbekiston SSR Bosh vaziri oʻrinbosari (1988)",
+    ib_pos5: "Oʻzbekiston SSR Gosplan raisi (1989)",
+    ib_pos6: "Qashqadaryo viloyati Birinchi kotibi (1989)",
+    ib_pos7: "Bosh vazir oʻrinbosari va Mehnat vaziri (1991–1995)",
     ib_awards: "Mukofotlar",
     ib_aw1: "Mehnat Qizil Bayrogʻi ordeni",
-    family_related: "Bogʻliq xotira sahifalari",
-    family_link_home: "Umarov oilasi xotira sahifalari",
-    footer_text: "Alixon Rahmatovich Atajanov xotirasiga bagʻishlanadi",
-    footer_wiki: "Vikipediya",
-    footer_copy: "© 2024 Atajanov oilasi. Barcha huquqlar himoyalangan."
-  },
 
+    family_related: "Bogʻliq xotira sahifalari",
+    footer_text: "Alixon Rahmatovich Atajanov xotirasiga bagʻishlanadi (1938–2023)",
+    footer_wiki: "Vikipediya",
+    footer_film_link: "Moviy yoqilgʻi · Boblar va matn",
+    footer_copy: "© Atajanovlar oilaviy arxivi. Barcha huquqlar himoyalangan."
+  },
   fr: {
     nav_brand: "Alikhan Atadjanov",
+    nav_film: "Film",
     nav_bio: "Biographie",
     nav_gas: "Industrie gazière",
-    nav_political: "Carrière politique",
-    nav_international: "International",
-    nav_legacy: "Héritage",
-    nav_photos: "Photos",
+    nav_political: "État",
+    nav_international: "Allemagne",
+    nav_photos: "Galerie",
     nav_family: "Famille",
+    nav_chapters: "Chapitres",
+
     hero_name: "Alikhan Rakhmatovitch Atadjanov",
     hero_name_ru: "Алихан Рахматович Атаджанов",
-    hero_dates: "1938 — 2023",
-    hero_titles: "Architecte de l'industrie gazière ouzbèke · Vice-Premier ministre",
-    label_biography: "Biographie",
+    hero_titles: "Architecte de l'industrie gazière ouzbèke · Directeur de Soyouzoubekgazprom · Vice-Premier ministre",
+    hero_plate_loc: "Soyouzoubekgazprom, Tachkent",
+    hero_plate_yr: "v. 1979–82",
+    hero_watch: "Voir le film",
+    hero_watch_dur: " · 22 min",
+    hero_read: "Lire sa vie",
+    hero_chapters: "Chapitres et transcription",
+    fold_label: "Documentaire intégré",
+    fold_film: "L'Or bleu",
+
     bio_title: "Biographie",
     bio_p1: "Alikhan Rakhmatovitch Atadjanov est né le 29 septembre 1938 à Tachkent. Il a consacré sa vie à l'édification de l'infrastructure gazière de l'Ouzbékistan, passant du statut de simple ingénieur à celui de dirigeant de la plus grande industrie énergétique du pays. Sa carrière a couvert toute une époque — de la période soviétique aux années d'indépendance.",
     bio_p2: "Diplômé de l'Institut polytechnique de Tachkent, Atadjanov a commencé sa carrière comme ingénieur à Tachgaz. Grâce à ses talents exceptionnels et à ses capacités d'organisation, il a rapidement gravi les échelons jusqu'aux postes de direction. Ses connaissances techniques et sa vision stratégique ont fait de lui une figure éminente non seulement dans le secteur gazier, mais aussi dans la gouvernance de l'État.",
     bio_p3: "Atadjanov s'est éteint le 20 avril 2023, à l'âge de 84 ans. Sa disparition est passée largement inaperçue dans les médias, mais l'héritage qu'il a laissé — une infrastructure fournissant du gaz à des millions de foyers, des partenariats énergétiques internationaux et ses services à la gouvernance de l'État — restera gravé dans la mémoire des générations à venir.",
-    label_gas: "Industrie gazière",
+
+    ladder_title: "Trois décennies au service de l'État",
+    lad_1: "Tadjikvzryvprom, Tachgaz, Ouzbekgaz, Ouzgaznadzor et Tachpromkommoungaz",
+    lad_2: "Chef de la Direction principale de gazéification de la RSS d'Ouzbékistan",
+    lad_3: "Président du Comité d'État pour l'approvisionnement en gaz",
+    lad_4: "Directeur de Soyouzoubekgazprom — Association gazière pansoviétique",
+    lad_5: "Vice-président du Conseil des ministres · Président du Gosplan",
+    lad_6: "Premier secrétaire de l'oblast de Kachkadaria (succédant à Islam Karimov)",
+    lad_7: "Vice-Premier ministre et ministre du Travail de l'Ouzbékistan indépendant",
+
     gas_title: "Architecte de l'industrie gazière ouzbèke",
     gas_p1: "Pendant plus de 30 ans, Alikhan Atadjanov a bâti de toutes pièces l'industrie gazière de l'Ouzbékistan. Commençant comme simple ingénieur à Tachgaz, il s'est élevé progressivement jusqu'à diriger l'ensemble du système gazier de la république. Sous sa direction, le réseau de gazoducs de l'Ouzbékistan a été construit, apportant le gaz naturel aux villes et aux villages.",
     gas_p2: "En tant que directeur de Soyouzoubekgazprom, Atadjanov supervisait l'ensemble des opérations gazières soviétiques en Ouzbékistan. Ce poste exigeait une responsabilité immense — de l'extraction du gaz à sa distribution aux consommateurs, tous les processus étaient sous sa supervision. Il a introduit des technologies modernes et formé des cadres hautement qualifiés pour le secteur.",
     gas_p3: "Les contributions d'Atadjanov au secteur gazier ne se limitaient pas aux réalisations techniques. Il a organisé systématiquement toute une industrie, mis en œuvre des projets de gazoducs interrégionaux et posé les fondements qui ont fait de l'Ouzbékistan l'un des principaux producteurs de gaz d'Asie centrale.",
-    stat_years: "30+",
-    stat_years_label: "ans dans l'industrie gazière",
-    stat_role: "Directeur",
-    stat_role_label: "Chef de Soyouzoubekgazprom",
-    label_political: "Carrière politique",
+    chart_title: "Production de gaz naturel en RSS d'Ouzbékistan",
+    chart_sub: "Milliards de mètres cubes par an · 1960–1975",
+    chart_src: "Source : annuaires statistiques Narkhoz SSSR (1965, 1970, 1975).",
+    reach_title: "Couverture de la république en 1982",
+    reach_sub: "Échelle documentée sous Soyouzoubekgazprom",
+    reach_homes: "Foyers chauffés au gaz",
+    reach_pipe: "Conduites de transport et distribution",
+    reach_cities: "Villes et bourgs raccordés",
+    reach_districts: "Chefs-lieux de district desservis",
+    reach_farms: "Fermes d'État et kolkhozes",
+    reach_src: "Source : entretien d'A. R. Atadjanov, Ekonomika i jizn, déc. 1982 (JPRS 83870).",
+
     political_title: "Au service de l'État",
     political_p1: "Fort de ses succès dans le secteur gazier, Alikhan Atadjanov a été nommé aux plus hautes fonctions de l'État. Il a occupé les postes de Vice-Premier ministre de l'Ouzbékistan et de président du Gosplan. Dans ces fonctions, il a directement participé à l'élaboration de la politique économique du pays et pris des décisions stratégiques majeures.",
     political_p2: "En tant que Premier secrétaire de la région de Kachkadaria, Atadjanov a succédé à Islam Karimov. À ce poste, il a mené un vaste programme de développement économique régional, résolu des problèmes sociaux et amélioré les infrastructures locales. Sous sa direction, la région a connu des changements positifs significatifs.",
     political_p3: "Au poste de ministre du Travail, Atadjanov a façonné la politique du travail du pays, traité les questions d'emploi et œuvré à l'amélioration de la législation du travail. Son expérience multidimensionnelle au service de l'État — de l'industrie gazière à la planification économique et à la politique sociale — a fait de lui l'un des hommes d'État les plus expérimentés de son époque.",
-    label_international: "International",
+
     intl_title: "Allemagne · Gaz et coopération industrielle",
     intl_p1: "Selon les souvenirs de sa famille, Alikhan Atadjanov travaillait à Berlin pour le compte de Gazprom dans les années 1990. Ce chapitre de sa vie est présenté comme un témoignage familial, aux côtés de documents de l’époque sur la coopération industrielle germano-russe.",
     intl_p2: "Le rapport annuel 1992 de Daimler-Benz décrit une coentreprise entre Gazprom et debis International Trading, convenue en 1991 et développée l’année suivante. Son rapport de 1995 fait état de programmes d’investissement menés par la société de négoce DITGAS pour développer et moderniser des entreprises industrielles en Russie. Dans un entretien publié en avril 1999 par Za Rulem, Andreas Meyer-Landrut, représentant général de DaimlerChrysler en Russie, présente DITGAS comme le partenaire de Gazprom pour les équipements technologiques de transport du gaz. Ces sources documentent les activités de la société ; elles n’établissent ni la fonction exacte d’Atadjanov ni sa responsabilité dans le tracé d’un gazoduc particulier.",
-    intl_sources: "Sources contemporaines: <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1992.pdf#page=40\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1992</a> · <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1995.pdf#page=32\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1995</a> · <a href=\"https://www.zr.ru/archive/zr/1999/04/partniery\" target=\"_blank\" rel=\"noopener\">За рулём, avril 1999, p. 60</a>.",
     intl_p3: "La mémoire familiale conserve ce chapitre allemand de sa vie ; les archives d’entreprise de l’époque en éclairent le contexte industriel.",
-    label_legacy: "Héritage",
+    intl_sources: "Sources contemporaines : <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1992.pdf#page=40\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1992</a> · <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1995.pdf#page=32\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1995</a> · <a href=\"https://www.zr.ru/archive/zr/1999/04/partniery\" target=\"_blank\" rel=\"noopener\">За рулём, avril 1999, p. 60</a>.",
+
     legacy_title: "Un héritage durable",
     legacy_p1: "L'héritage d'Alikhan Atadjanov est multidimensionnel et profond. Il a créé l'industrie gazière de l'Ouzbékistan à partir de rien, approvisionné des millions de foyers en gaz naturel et posé les fondements de l'indépendance énergétique du pays. Ses services dans la gouvernance de l'État — du poste de Vice-Premier ministre à celui de président du Gosplan — ont directement influencé le développement économique du pays.",
     legacy_p2: "La vie d’Atadjanov fut étroitement liée au développement de l’industrie gazière ouzbèke. Mais son plus grand héritage réside dans son travail calme, constant et efficace pour améliorer la vie des gens. Il a travaillé sans faire de bruit, sans attendre de reconnaissance, et figure parmi ceux qui ont accompli leur devoir jusqu'au bout avec conscience et dévouement.",
-    legacy_quote: "« Il n'a pas seulement construit des gazoducs — il a apporté chaleur et lumière à des millions de foyers. »",
-    label_photos: "Photos",
+    legacy_quote: "Il n'a pas seulement construit des gazoducs — il a apporté chaleur et lumière à des millions de foyers.",
+
     photos_title: "Galerie photos",
-    photos_intro: "Moments de la vie et de la carrière d'Alikhan Rakhmatovitch Atadjanov.",
-    photo_cap_1: "Alikhan Atadjanov en fonction officielle",
-    photo_cap_2: "Durant la construction de l'infrastructure gazière",
+    photos_intro: "Six photographies d'archives retraçant la vie et la carrière d'Alikhan Rakhmatovitch Atadjanov.",
+    photo_cap_1: "Dans son bureau de directeur de Soyouzoubekgazprom, 1979. Derrière lui, la carte des gazoducs d'Ouzbékistan.",
+    photo_cap_2: "Dans son bureau, début des années 1980. Archives familiales Atadjanov.",
     photo_cap_3: "Avec Viktor Tchernomyrdine, ministre de l'Industrie gazière de l'URSS, lors d'un événement officiel des dirigeants de l'industrie gazière, v. 1985–1989. Archives personnelles de V. S. Tchernomyrdine.",
     photo_cap_4: "Avec Charaf Rachidov, Premier secrétaire du Parti communiste d'Ouzbékistan (au centre, coiffé d'un chapeau), lors d'une inspection sur le terrain. Atadjanov est à l'extrême droite.",
     photo_cap_5: "Le jeune Alikhan Atadjanov à la Conférence sur l'utilisation du gaz dans l'économie nationale. Saratov, 1er avril 1964.",
     photo_cap_6: "Avec Vassili Dinkov et Khadzhak Drampian au Congrès mondial de l'industrie gazière, château de Windsor, Angleterre, v. 1985–1986. De g. à dr. : Dinkov (Lituanie), Drampian (Arménie), Atadjanov (Ouzbékistan).",
-    label_family: "Famille",
+
     family_title: "Famille et générations",
     family_p1: "Alikhan Rakhmatovitch a partagé sa vie avec son épouse, Matliuba Khaïdarovna Karaïeva, qui l'a accompagné durant des décennies de service — des gisements de gaz d'Ouzbékistan aux couloirs du pouvoir et aux capitales d'Europe. Ensemble, ils ont construit non seulement une carrière, mais une famille enracinée dans les valeurs d'éducation, d'intégrité et de dévouement discret.",
-    family_p2: "Leur fille bien-aimée, Oumida Atadjanova, a hérité de l'esprit de détermination et de chaleur de ses parents. À travers Oumida, l'héritage des Atadjanov s'est épanui dans une nouvelle génération : trois petits-enfants — Alida, Yasmine et Amirzod — chacun traçant son propre chemin tout en portant fièrement le nom familial.",
-    family_p3: "Alida, épouse de Sardor Oumarov, unit l'héritage des Atadjanov à la famille Oumarov — dont les propres racines plongent profondément dans l'érudition et la vie publique ouzbeks. Leur fille Aliana, arrière-petite-fille d'Alikhan Rakhmatovitch, hérite d'un riche patrimoine des deux côtés : hommes d'État, scientifiques et bâtisseurs qui ont façonné l'Ouzbékistan moderne. Yasmine, épouse de Diyor Mustafaïev, perpétue la tradition familiale de construction de ponts entre les cultures et les communautés.",
+    family_p2: "Leur fille bien-aimée, Oumida Atadjanova, a hérité de l'esprit de détermination et de chaleur de ses parents. À travers Oumida, l'héritage des Atadjanov s'est épanoui dans une nouvelle génération : trois petits-enfants — Alida, Yasmine et Amirzod — chacun traçant son propre chemin tout en portant fièrement le nom familial.",
+    family_p3: "Alida, épouse de Sardor Oumarov, unit l'héritage des Atadjanov à la famille Oumarov — dont les propres racines plongent profondément dans l'érudition et la vie publique ouzbèkes. Leur fille Aliana, arrière-petite-fille d'Alikhan Rakhmatovitch, hérite d'un riche patrimoine des deux côtés : hommes d'État, scientifiques et bâtisseurs qui ont façonné l'Ouzbékistan moderne. Yasmine, épouse de Diyor Mustafaïev, perpétue la tradition familiale de construction de ponts entre les cultures et les communautés.",
     family_p4: "Les gazoducs qu'Alikhan Rakhmatovitch a construits transportent du gaz ; la famille qu'il a élevée porte quelque chose de plus durable — ses valeurs, ses récits et la conviction tranquille qu'une seule vie de labeur peut réchauffer toute une nation.",
+
     ib_name: "Alikhan Rakhmatovitch Atadjanov",
     ib_name_ru: "Алихан Рахматович Атаджанов",
-    ib_born: "Date de naissance",
+    ib_born: "Naissance",
     ib_born_v: "29 septembre 1938, Tachkent",
-    ib_died: "Date de décès",
+    ib_died: "Décès",
     ib_died_v: "20 avril 2023 (84 ans)",
     ib_nationality: "Nationalité",
     ib_nationality_v: "Ouzbek",
     ib_party: "Parti",
-    ib_party_v: "Parti communiste de l'Union soviétique",
+    ib_party_v: "PCUS (depuis 1963)",
     ib_education: "Formation",
-    ib_education_v: "Institut polytechnique de Tachkent",
-    ib_degree: "Diplôme",
-    ib_degree_v: "Ingénieur",
+    ib_education_v: "Institut polytechnique d'Asie centrale (1960) ; École supérieure du Parti (1975)",
+    ib_degree: "Grade",
+    ib_degree_v: "Candidat ès sciences économiques (1983)",
     ib_positions: "Fonctions occupées",
-    ib_pos1: "Directeur de Soyouzoubekgazprom",
-    ib_pos2: "Vice-Premier ministre d'Ouzbékistan",
-    ib_pos3: "Président du Gosplan d'Ouzbékistan",
-    ib_pos4: "Premier secrétaire de Kachkadaria",
-    ib_pos5: "Ministre du Travail d'Ouzbékistan",
-    ib_pos6: "Activité à Berlin dans les années 1990 (souvenirs familiaux)",
-    ib_pos7: "Collaboration avec Gazprom (souvenirs familiaux)",
+    ib_pos1: "Chef de la Direction principale de gazéification (1970)",
+    ib_pos2: "Président du Comité d'État pour le gaz (1978)",
+    ib_pos3: "Directeur de Soyouzoubekgazprom (1979)",
+    ib_pos4: "Vice-Premier ministre de la RSS d'Ouzbékistan (1988)",
+    ib_pos5: "Président du Gosplan d'Ouzbékistan (1989)",
+    ib_pos6: "Premier secrétaire de Kachkadaria (1989)",
+    ib_pos7: "Vice-Premier ministre et ministre du Travail (1991–1995)",
     ib_awards: "Distinctions",
     ib_aw1: "Ordre du Drapeau rouge du Travail",
-    family_related: "Mémoriaux associés",
-    family_link_home: "Mémoriaux de la famille Oumarov",
-    footer_text: "À la mémoire d'Alikhan Rakhmatovitch Atadjanov",
-    footer_wiki: "Wikipédia",
-    footer_copy: "© 2024 Famille Atadjanov. Tous droits réservés."
-  },
 
+    family_related: "Mémoriaux associés",
+    footer_text: "À la mémoire d'Alikhan Rakhmatovitch Atadjanov (1938–2023)",
+    footer_wiki: "Wikipédia",
+    footer_film_link: "L'Or bleu · Chapitres et transcription",
+    footer_copy: "© Archives familiales Atadjanov. Tous droits réservés."
+  },
   es: {
     nav_brand: "Alikhan Atadjanov",
+    nav_film: "Documental",
     nav_bio: "Biografía",
     nav_gas: "Industria gasística",
-    nav_political: "Carrera política",
-    nav_international: "Internacional",
-    nav_legacy: "Legado",
-    nav_photos: "Fotos",
+    nav_political: "Estado",
+    nav_international: "Alemania",
+    nav_photos: "Galería",
     nav_family: "Familia",
+    nav_chapters: "Capítulos",
+
     hero_name: "Alikhan Rajmátovich Atadjánov",
     hero_name_ru: "Алихан Рахматович Атаджанов",
-    hero_dates: "1938 — 2023",
-    hero_titles: "Arquitecto de la industria gasística de Uzbekistán · Viceprimer ministro",
-    label_biography: "Biografía",
+    hero_titles: "Arquitecto de la industria gasística de Uzbekistán · Director de Soyuzuzbekgazprom · Viceprimer ministro",
+    hero_plate_loc: "Soyuzuzbekgazprom, Taskent",
+    hero_plate_yr: "c. 1979–82",
+    hero_watch: "Ver el documental",
+    hero_watch_dur: " · 22 min",
+    hero_read: "Leer su biografía",
+    hero_chapters: "Capítulos y transcripción",
+    fold_label: "Documental integrado",
+    fold_film: "Combustible azul",
+
     bio_title: "Biografía",
     bio_p1: "Alikhan Rajmátovich Atadjánov nació el 29 de septiembre de 1938 en Taskent. Dedicó su vida a la construcción de la infraestructura gasística de Uzbekistán, ascendiendo desde el puesto de simple ingeniero hasta dirigir la mayor industria energética del país. Su carrera abarcó toda una época: desde el período soviético hasta los años de independencia.",
     bio_p2: "Graduado del Instituto Politécnico de Taskent, Atadjánov comenzó su carrera como ingeniero en Tashgaz. Gracias a su talento excepcional y sus habilidades organizativas, ascendió rápidamente a puestos de dirección. Sus conocimientos técnicos y su pensamiento estratégico lo convirtieron en una figura destacada no solo en el sector gasístico, sino también en la gobernanza del Estado.",
     bio_p3: "Atadjánov falleció el 20 de abril de 2023, a la edad de 84 años. Su muerte pasó en gran medida desapercibida por los medios de comunicación, pero el legado que dejó — una infraestructura que suministra gas a millones de hogares, asociaciones energéticas internacionales y sus servicios a la gobernanza del Estado — perdurará en la memoria de las generaciones venideras.",
-    label_gas: "Industria gasística",
+
+    ladder_title: "Tres décadas de servicio público",
+    lad_1: "Tadzhikvzryvprom, Tashgaz, Uzbekgaz, Uzgaznadzor y Tashpromkommungaz",
+    lad_2: "Jefe de la Dirección Principal de Gasificación de la RSS de Uzbekistán",
+    lad_3: "Presidente del Comité Estatal de Suministro de Gas",
+    lad_4: "Director de Soyuzuzbekgazprom — Asociación Gasística de la Unión",
+    lad_5: "Vicepresidente del Consejo de Ministros · Presidente del Gosplán",
+    lad_6: "Primer secretario de Kashkadaria (sucediendo a Islam Karímov)",
+    lad_7: "Viceprimer ministro y ministro de Trabajo del Uzbekistán independiente",
+
     gas_title: "Arquitecto de la industria gasística uzbeka",
     gas_p1: "Durante más de 30 años, Alikhan Atadjánov construyó desde cero la industria gasística de Uzbekistán. Comenzando como simple ingeniero en Tashgaz, ascendió paso a paso hasta dirigir todo el sistema gasístico de la república. Bajo su liderazgo se construyó la red de gasoductos de Uzbekistán, llevando gas natural a ciudades y pueblos.",
     gas_p2: "Como director de Soyuzubekgazprom, Atadjánov supervisaba todas las operaciones gasísticas soviéticas en Uzbekistán. Este cargo exigía una enorme responsabilidad: desde la extracción del gas hasta su distribución a los consumidores, todos los procesos estaban bajo su supervisión. Introdujo tecnologías modernas y formó cuadros altamente cualificados para el sector.",
     gas_p3: "Las contribuciones de Atadjánov al sector gasístico no se limitaron a logros técnicos. Organizó sistemáticamente toda una industria, implementó proyectos de gasoductos interregionales y sentó las bases que convirtieron a Uzbekistán en uno de los principales productores de gas de Asia Central.",
-    stat_years: "30+",
-    stat_years_label: "años en la industria gasística",
-    stat_role: "Director",
-    stat_role_label: "Jefe de Soyuzubekgazprom",
-    label_political: "Carrera política",
+    chart_title: "Producción de gas natural en la RSS de Uzbekistán",
+    chart_sub: "Miles de millones de m³ al año · 1960–1975",
+    chart_src: "Fuente: anuarios estadísticos oficiales Narjoz SSSR (1965, 1970, 1975).",
+    reach_title: "Alcance en la república hacia 1982",
+    reach_sub: "Escala documentada bajo Soyuzuzbekgazprom",
+    reach_homes: "Hogares calefaccionados con gas",
+    reach_pipe: "Redes troncales y de distribución",
+    reach_cities: "Ciudades y pueblos conectados",
+    reach_districts: "Centros distritales atendidos",
+    reach_farms: "Granjas estatales y colectivas",
+    reach_src: "Fuente: entrevista a A. R. Atadjánov, Ekonomika i zhizn, dic. 1982 (JPRS 83870).",
+
     political_title: "Al servicio del Estado",
     political_p1: "Tras sus éxitos en el sector gasístico, Alikhan Atadjánov fue nombrado para los más altos cargos del Estado. Ocupó los puestos de Viceprimer ministro de Uzbekistán y presidente del Gosplán. En estas funciones, participó directamente en la formulación de la política económica del país y tomó decisiones estratégicas de gran envergadura.",
     political_p2: "Como Primer secretario de la región de Kashkadaria, Atadjánov sucedió a Islam Karímov. En este cargo, llevó a cabo un amplio programa de desarrollo económico regional, resolvió problemas sociales y mejoró la infraestructura local. Bajo su liderazgo, la región experimentó cambios positivos significativos.",
     political_p3: "Como ministro de Trabajo, Atadjánov configuró la política laboral del país, abordó las cuestiones de empleo y trabajó en la mejora de la legislación laboral. Su experiencia multifacética en el servicio público — desde la industria gasística hasta la planificación económica y la política social — lo convirtió en uno de los estadistas más experimentados de su época.",
-    label_international: "Internacional",
+
     intl_title: "Alemania · Gas y cooperación industrial",
     intl_p1: "Según los recuerdos de su familia, Alikhan Atadjánov trabajó en Berlín en nombre de Gazprom durante la década de 1990. Este capítulo de su vida se presenta como un testimonio familiar, junto a documentos de la época sobre la cooperación industrial entre Alemania y Rusia.",
     intl_p2: "El informe anual de Daimler-Benz de 1992 describe una empresa conjunta entre Gazprom y debis International Trading, acordada en 1991 y ampliada al año siguiente. Su informe de 1995 recoge programas de inversión de la sociedad comercial DITGAS para ampliar y modernizar empresas industriales en Rusia. En una entrevista publicada en abril de 1999 en Za Rulem, Andreas Meyer-Landrut, representante general de DaimlerChrysler en Rusia, identificó a DITGAS como socio de Gazprom para el equipamiento tecnológico destinado al transporte de gas. Estas fuentes documentan las actividades de la empresa; no establecen el cargo exacto de Atadjánov ni su responsabilidad sobre una ruta concreta de gasoducto.",
-    intl_sources: "Fuentes de la época: <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1992.pdf#page=40\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1992</a> · <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1995.pdf#page=32\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1995</a> · <a href=\"https://www.zr.ru/archive/zr/1999/04/partniery\" target=\"_blank\" rel=\"noopener\">За рулём, abril de 1999, p. 60</a>.",
     intl_p3: "La memoria familiar conserva este capítulo alemán de su vida; los documentos empresariales de la época permiten comprender su contexto industrial.",
-    label_legacy: "Legado",
+    intl_sources: "Fuentes de la época: <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1992.pdf#page=40\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1992</a> · <a href=\"https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1995.pdf#page=32\" target=\"_blank\" rel=\"noopener\">Daimler-Benz 1995</a> · <a href=\"https://www.zr.ru/archive/zr/1999/04/partniery\" target=\"_blank\" rel=\"noopener\">За рулём, abril de 1999, p. 60</a>.",
+
     legacy_title: "Un legado perdurable",
     legacy_p1: "El legado de Alikhan Atadjánov es multidimensional y profundo. Creó la industria gasística de Uzbekistán desde cero, abasteció de gas natural a millones de hogares y sentó las bases de la independencia energética del país. Sus servicios en la gobernanza del Estado — desde Viceprimer ministro hasta presidente del Gosplán — influyeron directamente en el desarrollo económico del país.",
     legacy_p2: "La vida de Atadjánov estuvo estrechamente ligada al desarrollo de la industria gasística de Uzbekistán. Pero su mayor legado reside en su trabajo silencioso, constante y eficaz para mejorar la vida de las personas. Trabajó sin aspavientos, sin esperar reconocimiento, y figura entre aquellos que cumplieron su deber hasta el final con conciencia y dedicación.",
-    legacy_quote: "«No solo construyó gasoductos — llevó calor y luz a millones de hogares.»",
-    label_photos: "Fotos",
+    legacy_quote: "No solo construyó gasoductos — llevó calor y luz a millones de hogares.",
+
     photos_title: "Galería de fotos",
-    photos_intro: "Momentos de la vida y carrera de Alikhan Rajmátovich Atadjánov.",
-    photo_cap_1: "Alikhan Atadjánov en funciones oficiales",
-    photo_cap_2: "Durante la construcción de la infraestructura gasística",
+    photos_intro: "Seis fotografías de archivo de la vida y carrera de Alikhan Rajmátovich Atadjánov.",
+    photo_cap_1: "En su despacho como director de Soyuzuzbekgazprom, 1979. Al fondo, el mapa de los gasoductos de Uzbekistán.",
+    photo_cap_2: "En su despacho, principios de la década de 1980. Archivo familiar Atadjánov.",
     photo_cap_3: "Con Víktor Chernomirdin, ministro de la Industria Gasística de la URSS, en un evento oficial de líderes de la industria gasística, c. 1985–1989. Del archivo personal de V. S. Chernomirdin.",
     photo_cap_4: "Con Sharaf Rashídov, Primer secretario del Partido Comunista de Uzbekistán (centro, con sombrero), en una inspección de campo. Atadjánov está en el extremo derecho.",
     photo_cap_5: "El joven Alikhan Atadjánov en la Conferencia sobre el Uso del Gas en la Economía Nacional. Sarátov, 1 de abril de 1964.",
     photo_cap_6: "Con Vasili Dinkov y Khadzhak Drampián en el Congreso Mundial de la Industria Gasística, Castillo de Windsor, Inglaterra, c. 1985–1986. De izq. a der.: Dinkov (Lituania), Drampián (Armenia), Atadjánov (Uzbekistán).",
-    label_family: "Familia",
+
     family_title: "Familia y generaciones",
     family_p1: "Alikhan Rajmátovich compartió su vida con su esposa, Matliuba Jaidárovna Karáieva, quien lo acompañó durante décadas de servicio — desde los campos de gas de Uzbekistán hasta los pasillos del poder y las capitales de Europa. Juntos construyeron no solo una carrera, sino una familia arraigada en los valores de la educación, la integridad y la dedicación silenciosa.",
     family_p2: "Su querida hija, Umida Atadjánova, heredó el espíritu de determinación y calidez de sus padres. A través de Umida, el legado de los Atadjánov floreció en una nueva generación: tres nietos — Alida, Yasmín y Amirzod — cada uno forjando su propio camino mientras lleva el apellido familiar con orgullo.",
     family_p3: "Alida, esposa de Sardor Umárov, une la herencia de los Atadjánov con la familia Umárov — cuyas propias raíces se hunden profundamente en la erudición y la vida pública uzbekas. Su hija Aliana, bisnieta de Alikhan Rajmátovich, hereda un rico legado de ambos lados: estadistas, científicos y constructores que dieron forma al Uzbekistán moderno. Yasmín, esposa de Diyor Mustafáiev, continúa la tradición familiar de tender puentes entre culturas y comunidades.",
     family_p4: "Los gasoductos que Alikhan Rajmátovich construyó transportan gas; la familia que crió lleva algo más perdurable — sus valores, sus historias y la convicción silenciosa de que el trabajo de una sola persona puede calentar a toda una nación.",
+
     ib_name: "Alikhan Rajmátovich Atadjánov",
     ib_name_ru: "Алихан Рахматович Атаджанов",
-    ib_born: "Fecha de nacimiento",
+    ib_born: "Nacimiento",
     ib_born_v: "29 de septiembre de 1938, Taskent",
-    ib_died: "Fecha de fallecimiento",
+    ib_died: "Fallecimiento",
     ib_died_v: "20 de abril de 2023 (84 años)",
     ib_nationality: "Nacionalidad",
     ib_nationality_v: "Uzbeko",
     ib_party: "Partido",
-    ib_party_v: "Partido Comunista de la Unión Soviética",
+    ib_party_v: "PCUS (desde 1963)",
     ib_education: "Formación",
-    ib_education_v: "Instituto Politécnico de Taskent",
-    ib_degree: "Título",
-    ib_degree_v: "Ingeniero",
+    ib_education_v: "Instituto Politécnico de Asia Central (1960); Escuela Superior del Partido (1975)",
+    ib_degree: "Grado",
+    ib_degree_v: "Candidato a Ciencias Económicas (1983)",
     ib_positions: "Cargos ocupados",
-    ib_pos1: "Director de Soyuzubekgazprom",
-    ib_pos2: "Viceprimer ministro de Uzbekistán",
-    ib_pos3: "Presidente del Gosplán de Uzbekistán",
-    ib_pos4: "Primer secretario de Kashkadaria",
-    ib_pos5: "Ministro de Trabajo de Uzbekistán",
-    ib_pos6: "Actividad en Berlín en los años 1990 (recuerdos familiares)",
-    ib_pos7: "Colaboración con Gazprom (recuerdos familiares)",
+    ib_pos1: "Jefe de la Dirección Principal de Gasificación (1970)",
+    ib_pos2: "Presidente del Comité Estatal de Gas (1978)",
+    ib_pos3: "Director de Soyuzuzbekgazprom (1979)",
+    ib_pos4: "Viceprimer ministro de la RSS de Uzbekistán (1988)",
+    ib_pos5: "Presidente del Gosplán de Uzbekistán (1989)",
+    ib_pos6: "Primer secretario de Kashkadaria (1989)",
+    ib_pos7: "Viceprimer ministro y ministro de Trabajo (1991–1995)",
     ib_awards: "Condecoraciones",
     ib_aw1: "Orden de la Bandera Roja del Trabajo",
+
     family_related: "Memoriales relacionados",
-    family_link_home: "Memoriales de la familia Umárov",
-    footer_text: "En memoria de Alikhan Rajmátovich Atadjánov",
+    footer_text: "En memoria de Alikhan Rajmátovich Atadjánov (1938–2023)",
     footer_wiki: "Wikipedia",
-    footer_copy: "© 2024 Familia Atadjánov. Todos los derechos reservados."
+    footer_film_link: "Combustible azul · Capítulos y transcripción",
+    footer_copy: "© Archivo familiar Atadjánov. Todos los derechos reservados."
   }
 };
+
+const MAP_LABELS = {
+  latin: { gazli: 'GAZLI', bukhara: 'BUKHARA', mubarek: 'MUBAREK', shurtan: 'SHURTAN', tashkent: 'TASHKENT' },
+  ru: { gazli: 'ГАЗЛИ', bukhara: 'БУХАРА', mubarek: 'МУБАРЕК', shurtan: 'ШУРТАН', tashkent: 'ТАШКЕНТ' }
+};
+
 // ===== THEME =====
-const themeBtn=document.getElementById('themeToggle');
-const stored_theme=localStorage.getItem('theme')||(window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');
-document.documentElement.setAttribute('data-theme',stored_theme);
-themeBtn.textContent=stored_theme==='dark'?'🌙':'☀️';
-themeBtn.addEventListener('click',()=>{
-const curr=document.documentElement.getAttribute('data-theme');
-const next=curr==='dark'?'light':'dark';
-document.documentElement.setAttribute('data-theme',next);
-localStorage.setItem('theme',next);
-themeBtn.textContent=next==='dark'?'🌙':'☀️';
+const themeBtn = document.getElementById('themeToggle');
+const iconSun = themeBtn.querySelector('.icon-sun');
+const iconMoon = themeBtn.querySelector('.icon-moon');
+
+function applyTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  iconSun.style.display = theme === 'dark' ? 'block' : 'none';
+  iconMoon.style.display = theme === 'dark' ? 'none' : 'block';
+  themeBtn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+}
+
+applyTheme(document.documentElement.getAttribute('data-theme') || 'dark');
+themeBtn.addEventListener('click', () => {
+  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  applyTheme(next);
+  try { localStorage.setItem('theme', next); } catch (e) {}
 });
 
-// ===== LANGUAGE =====
-function setLang(lang){
-document.documentElement.setAttribute('data-lang',lang);
-localStorage.setItem('lang',lang);
-document.querySelectorAll('.lang-btn').forEach(b=>{b.classList.toggle('active',b.dataset.lang===lang)});
-const t=T[lang]||T.en;
-document.querySelectorAll('[data-i18n]').forEach(el=>{
-const key=el.dataset.i18n;
-if(t[key]!==undefined){
-if(el.children.length===0||el.closest('.infobox')){el.innerHTML=t[key]}
-else{
-// For elements with children, only set text of text nodes or use innerHTML if safe
-el.innerHTML=t[key];
-}
-}
-});
-document.documentElement.lang=lang==='uz'?'uz':lang==='ru'?'ru':lang==='fr'?'fr':lang==='es'?'es':'en';
-document.dispatchEvent(new CustomEvent('site:languagechange',{detail:{lang}}));
-}
-document.querySelectorAll('.lang-btn').forEach(b=>{b.addEventListener('click',()=>setLang(b.dataset.lang))});
-const query_lang=new URLSearchParams(location.search).get('lang');
-const stored_lang=(query_lang&&T[query_lang]?query_lang:null)||localStorage.getItem('lang')||'en';
-if(stored_lang!=='en')setLang(stored_lang);
+// ===== LANGUAGE MENU & I18N =====
+const langTrigger = document.getElementById('langTrigger');
+const langDropdown = document.getElementById('langDropdown');
+const langCurrentCode = document.getElementById('langCurrentCode');
+let currentLang = 'en';
 
-// ===== SCROLL ANIMATIONS =====
-const sections=document.querySelectorAll('.section');
-sections.forEach(s=>s.classList.add('animate'));
-const observer=new IntersectionObserver((entries)=>{
-entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}});
-},{threshold:0.05,rootMargin:'50px'});
-sections.forEach(s=>observer.observe(s));
-setTimeout(()=>{sections.forEach(s=>s.classList.add('visible'))},2000);
+function closeLangMenu() {
+  langDropdown.classList.remove('open');
+  langTrigger.setAttribute('aria-expanded', 'false');
+}
 
-// ===== LIGHTBOX =====
-const lightbox=document.getElementById('lightbox');
-const lbImg=lightbox?.querySelector('.lightbox-img');
-const lbCap=lightbox?.querySelector('.lightbox-caption');
-const lbClose=lightbox?.querySelector('.lightbox-close');
-document.querySelectorAll('[data-lightbox]').forEach(el=>{
-el.addEventListener('click',()=>{
-if(!lightbox)return;
-lbImg.src=el.dataset.lightbox;
-const cap=el.querySelector('.photo-caption,.gallery-caption');
-lbCap.textContent=cap?cap.textContent:'';
-lightbox.classList.add('active');
+langTrigger.addEventListener('click', e => {
+  e.stopPropagation();
+  const isOpen = langDropdown.classList.toggle('open');
+  langTrigger.setAttribute('aria-expanded', String(isOpen));
 });
+
+document.addEventListener('click', e => {
+  if (!langDropdown.contains(e.target) && e.target !== langTrigger) closeLangMenu();
 });
-if(lbClose)lbClose.addEventListener('click',()=>lightbox.classList.remove('active'));
-if(lightbox)lightbox.addEventListener('click',e=>{if(e.target===lightbox)lightbox.classList.remove('active')});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lightbox)lightbox.classList.remove('active')});
+
+function setLang(lang) {
+  currentLang = T[lang] ? lang : 'en';
+  document.documentElement.setAttribute('data-lang', currentLang);
+  document.documentElement.lang = currentLang;
+  try { localStorage.setItem('lang', currentLang); } catch (e) {}
+  langCurrentCode.textContent = currentLang.toUpperCase();
+  document.querySelectorAll('.lang-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.lang === currentLang);
+  });
+  const t = T[currentLang];
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.dataset.i18n;
+    if (t[key] !== undefined) el.innerHTML = t[key];
+  });
+  const ml = currentLang === 'ru' ? MAP_LABELS.ru : MAP_LABELS.latin;
+  document.querySelectorAll('[data-map-label]').forEach(el => {
+    const k = el.dataset.mapLabel;
+    if (ml[k]) el.textContent = ml[k];
+  });
+  document.dispatchEvent(new CustomEvent('site:languagechange', { detail: { lang: currentLang } }));
+  closeLangMenu();
+}
+
+document.querySelectorAll('.lang-btn').forEach(b => {
+  b.addEventListener('click', () => setLang(b.dataset.lang));
+});
+
+const queryLang = new URLSearchParams(location.search).get('lang');
+let storedLang = 'en';
+try { storedLang = localStorage.getItem('lang') || 'en'; } catch (e) {}
+const initLang = (queryLang && T[queryLang]) ? queryLang : (T[storedLang] ? storedLang : 'en');
+if (initLang !== 'en') setLang(initLang);
+
+// ===== MOBILE MENU =====
+const navBurger = document.getElementById('navBurger');
+const mobileDrawer = document.getElementById('mobileDrawer');
+if (navBurger && mobileDrawer) {
+  navBurger.addEventListener('click', () => {
+    const open = mobileDrawer.classList.toggle('open');
+    navBurger.setAttribute('aria-expanded', String(open));
+  });
+  mobileDrawer.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mobileDrawer.classList.remove('open');
+      navBurger.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
+
+// ===== SCROLL ANIMATIONS & ACTIVE NAV =====
+const sections = [...document.querySelectorAll('.section')];
+sections.forEach(s => s.classList.add('animate'));
+const revealObserver = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      revealObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.05, rootMargin: '60px' });
+sections.forEach(s => revealObserver.observe(s));
+setTimeout(() => sections.forEach(s => s.classList.add('visible')), 1800);
+
+const navAnchorMap = new Map();
+document.querySelectorAll('.nav-links a[href^="#"]').forEach(a => {
+  navAnchorMap.set(a.getAttribute('href').slice(1), a);
+});
+const spyTargets = ['documentary', 'biography', 'gas-industry', 'political', 'international', 'photos', 'family']
+  .map(id => document.getElementById(id))
+  .filter(Boolean);
+const spyObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      navAnchorMap.forEach(a => a.classList.remove('is-active'));
+      const link = navAnchorMap.get(entry.target.id);
+      if (link) link.classList.add('is-active');
+    }
+  });
+}, { rootMargin: '-28% 0px -58% 0px' });
+spyTargets.forEach(el => spyObserver.observe(el));
+
+// ===== LIGHTBOX (KEYBOARD + PREV/NEXT) =====
+const lightbox = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCap = document.getElementById('lbCap');
+const lbCounter = document.getElementById('lbCounter');
+const lbClose = document.getElementById('lbClose');
+const lbPrev = document.getElementById('lbPrev');
+const lbNext = document.getElementById('lbNext');
+
+const galleryTriggers = [...document.querySelectorAll('#photos [data-lightbox]')];
+let lbIndex = 0;
+
+function showLightboxAt(index) {
+  lbIndex = (index + galleryTriggers.length) % galleryTriggers.length;
+  const item = galleryTriggers[lbIndex];
+  const src = item.dataset.lightbox;
+  const key = item.dataset.captionKey;
+  const t = T[currentLang] || T.en;
+  const imgEl = item.querySelector('img');
+  lbImg.src = src;
+  lbImg.alt = imgEl ? imgEl.alt : '';
+  lbCap.textContent = (key && t[key]) ? t[key] : (item.querySelector('.plate-caption')?.textContent || '');
+  lbCounter.textContent = `${lbIndex + 1} / ${galleryTriggers.length}`;
+  lightbox.classList.add('active');
+}
+
+galleryTriggers.forEach((el, idx) => {
+  el.addEventListener('click', () => showLightboxAt(idx));
+});
+
+const heroPortraitBtn = document.querySelector('.hero-portrait-btn');
+if (heroPortraitBtn) {
+  heroPortraitBtn.addEventListener('click', () => {
+    const matchIdx = galleryTriggers.findIndex(g => g.dataset.lightbox === heroPortraitBtn.dataset.lightbox);
+    showLightboxAt(matchIdx >= 0 ? matchIdx : 0);
+  });
+}
+
+function closeLightbox() {
+  lightbox.classList.remove('active');
+}
+
+lbClose.addEventListener('click', closeLightbox);
+lbPrev.addEventListener('click', e => { e.stopPropagation(); showLightboxAt(lbIndex - 1); });
+lbNext.addEventListener('click', e => { e.stopPropagation(); showLightboxAt(lbIndex + 1); });
+lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    closeLangMenu();
+    closeLightbox();
+  } else if (lightbox.classList.contains('active')) {
+    if (e.key === 'ArrowLeft') showLightboxAt(lbIndex - 1);
+    if (e.key === 'ArrowRight') showLightboxAt(lbIndex + 1);
+  }
+});
 </script>
 </body>
 </html>

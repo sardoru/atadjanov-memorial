@@ -104,18 +104,27 @@
   function renderLabels() {
     const text = labels[pageLanguage] || labels.en;
     root.querySelectorAll('[data-documentary-label]').forEach(el => {
-      el.textContent = text[el.dataset.documentaryLabel];
+      if (text[el.dataset.documentaryLabel] !== undefined) {
+        el.textContent = text[el.dataset.documentaryLabel];
+      }
     });
-    root.querySelector('[data-documentary-editions]').setAttribute('aria-label', text.editions);
+    const edGroup = root.querySelector('[data-documentary-editions]');
+    if (edGroup) edGroup.setAttribute('aria-label', text.editions);
     buttons.forEach(button => {
       button.textContent = text[button.dataset.filmLang];
       button.setAttribute('aria-pressed', String(button.dataset.filmLang === filmLanguage));
     });
-    root.querySelector('[data-documentary-selected]').textContent = filmLanguage === 'ru' ? text.selectedRu : text.selectedEn;
+    const selEl = root.querySelector('[data-documentary-selected]');
+    if (selEl) selEl.textContent = filmLanguage === 'ru' ? text.selectedRu : text.selectedEn;
     if (direct) direct.textContent = filmLanguage === 'ru' ? text.directRu : text.directEn;
     if (copyLabel && (!copyBtn || !copyBtn.classList.contains('is-copied'))) {
       copyLabel.textContent = text.copyLink;
     }
+    // Also sync hero & nav chapter links and hero watch CTA when film language switches
+    document.querySelectorAll('[data-film-chapters-link]').forEach(a => {
+      a.href = editions[filmLanguage].path;
+      a.hreflang = filmLanguage;
+    });
   }
   function selectFilm(lang) {
     filmLanguage = lang === 'ru' ? 'ru' : 'en';
@@ -165,6 +174,18 @@
       }
     });
   }
+  document.querySelectorAll('[data-watch-film]').forEach(btn => {
+    btn.addEventListener('click', e => {
+      const targetLang = btn.dataset.watchFilm;
+      if (targetLang === 'en' || targetLang === 'ru') selectFilm(targetLang);
+      const sec = document.getElementById('documentary');
+      if (sec) {
+        e.preventDefault();
+        sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(() => { try { video.play().catch(() => {}); } catch {} }, 420);
+      }
+    });
+  });
   document.addEventListener('site:languagechange', event => syncPageLanguage(event.detail.lang));
   video.addEventListener('error', () => { status.textContent = (labels[pageLanguage] || labels.en).error; });
   syncPageLanguage(document.documentElement.getAttribute('data-lang') || 'en');
