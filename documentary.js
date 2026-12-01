@@ -11,13 +11,13 @@
   const buttons = [...root.querySelectorAll('[data-film-lang]')];
   const editions = {
     en: {
-      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/50c4b9ff-a54f-467c-81ee-fd42f9287060.mp4',
+      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/6add1a71-d437-43c5-b408-7859727c3ea9.mp4',
       poster: '/posters/blue-fuel-en.jpg',
       title: 'The Blue Fuel — English documentary',
       path: '/film/en/',
     },
     ru: {
-      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/af67f1c4-349d-422e-b8cc-baf021a32cbf.mp4',
+      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/425b85f0-1b2f-4186-aa24-d5176cf108f9.mp4',
       poster: '/posters/blue-fuel-ru.jpg',
       title: 'Голубое топливо — документальный фильм на русском языке',
       path: '/film/ru/',
