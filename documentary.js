@@ -11,13 +11,13 @@
   const buttons = [...root.querySelectorAll('[data-film-lang]')];
   const editions = {
     en: {
-      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/6add1a71-d437-43c5-b408-7859727c3ea9.mp4',
+      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/b971f4c1-2d94-47be-81ec-163c08555459.mp4',
       poster: '/posters/blue-fuel-en.jpg',
       title: 'The Blue Fuel — English documentary',
       path: '/film/en/',
     },
     ru: {
-      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/425b85f0-1b2f-4186-aa24-d5176cf108f9.mp4',
+      src: 'https://d2ol7oe51mr4n9.cloudfront.net/user_3DNAZXDOkIMfSZFDtMpE2N86TGI/ec7ab258-cae1-4ec4-989b-03954c5f7d12.mp4',
       poster: '/posters/blue-fuel-ru.jpg',
       title: 'Голубое топливо — документальный фильм на русском языке',
       path: '/film/ru/',
@@ -27,8 +27,8 @@
     en: {
       kicker: 'The documentary', title: 'The Blue Fuel',
       intro: 'The life and work of Alikhan Rakhmatovich Atadjanov, told through family photographs, archival documents and the history of Uzbekistan’s gas industry.',
-      editions: 'Film language', en: 'English · 22 min', ru: 'Русский · 24 мин',
-      selectedEn: 'English narration · 22 min · Full documentary', selectedRu: 'Russian narration · 24 min · Full documentary',
+      editions: 'Film language', en: 'English · 22 min', ru: 'Русский · 23 мин',
+      selectedEn: 'English narration · 22 min · Full documentary', selectedRu: 'Russian narration · 23 min · Full documentary',
       credit: 'A documentary film by Alida & Sardor Umarov.',
       openPage: 'Chapters & synchronized transcript',
       copyLink: 'Copy shareable link',
@@ -39,8 +39,8 @@
     ru: {
       kicker: 'Документальный фильм', title: 'Голубое топливо',
       intro: 'Жизнь и дело Алихана Рахматовича Атаджанова — в семейных фотографиях, архивных документах и истории газовой отрасли Узбекистана.',
-      editions: 'Язык фильма', en: 'English · 22 min', ru: 'Русский · 24 мин',
-      selectedEn: 'Английская версия · 22 мин · Полный фильм', selectedRu: 'Русская версия · 24 мин · Полный фильм',
+      editions: 'Язык фильма', en: 'English · 22 min', ru: 'Русский · 23 мин',
+      selectedEn: 'Английская версия · 22 мин · Полный фильм', selectedRu: 'Русская версия · 23 мин · Полный фильм',
       credit: 'Документальный фильм Алиды и Сардора Умаровых.',
       openPage: 'Главы и синхронная стенограмма',
       copyLink: 'Копировать ссылку',
@@ -51,8 +51,8 @@
     uz: {
       kicker: 'Hujjatli film', title: 'Moviy yoqilg‘i',
       intro: 'Alixon Rahmatovich Atajonovning hayoti va faoliyati: oilaviy suratlar, arxiv hujjatlari va O‘zbekiston gaz sanoati tarixi. Film ingliz va rus tillarida taqdim etiladi.',
-      editions: 'Film tili', en: 'English · 22 min', ru: 'Русский · 24 мин',
-      selectedEn: 'Ingliz tilidagi to‘liq film · 22 daqiqa', selectedRu: 'Rus tilidagi to‘liq film · 24 daqiqa',
+      editions: 'Film tili', en: 'English · 22 min', ru: 'Русский · 23 мин',
+      selectedEn: 'Ingliz tilidagi to‘liq film · 22 daqiqa', selectedRu: 'Rus tilidagi to‘liq film · 23 daqiqa',
       credit: 'Alida va Sardor Umarovning hujjatli filmi.',
       openPage: 'Boblar va sinxron matn',
       copyLink: 'Film havolasini nusxalash',
@@ -63,8 +63,8 @@
     fr: {
       kicker: 'Le documentaire', title: 'L’Or bleu',
       intro: 'La vie et l’œuvre d’Alikhan Rakhmatovitch Atadjanov, à travers les photographies de famille, les archives et l’histoire de l’industrie gazière ouzbèke. Film disponible en anglais et en russe.',
-      editions: 'Langue du film', en: 'English · 22 min', ru: 'Русский · 24 мин',
-      selectedEn: 'Version anglaise · 22 min · Film intégral', selectedRu: 'Version russe · 24 min · Film intégral',
+      editions: 'Langue du film', en: 'English · 22 min', ru: 'Русский · 23 мин',
+      selectedEn: 'Version anglaise · 22 min · Film intégral', selectedRu: 'Version russe · 23 min · Film intégral',
       credit: 'Un documentaire d’Alida et Sardor Umarov.',
       openPage: 'Chapitres et transcription synchronisée',
       copyLink: 'Copier le lien du film',
@@ -75,8 +75,8 @@
     es: {
       kicker: 'El documental', title: 'Combustible azul',
       intro: 'La vida y la obra de Alikhan Rajmátovich Atadjánov, a través de fotografías familiares, documentos de archivo y la historia de la industria gasística de Uzbekistán. Disponible en inglés y ruso.',
-      editions: 'Idioma del documental', en: 'English · 22 min', ru: 'Русский · 24 мин',
-      selectedEn: 'Versión inglesa · 22 min · Documental completo', selectedRu: 'Versión rusa · 24 min · Documental completo',
+      editions: 'Idioma del documental', en: 'English · 22 min', ru: 'Русский · 23 мин',
+      selectedEn: 'Versión inglesa · 22 min · Documental completo', selectedRu: 'Versión rusa · 23 min · Documental completo',
       credit: 'Un documental de Alida y Sardor Umarov.',
       openPage: 'Capítulos y transcripción sincronizada',
       copyLink: 'Copiar enlace del documental',
